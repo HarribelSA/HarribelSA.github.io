@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 40 240 240">
-  <defs><filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.5"></feDisplacementMap></filter></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="95 50 210 210">
+  
   <rect width="400" height="480" fill="#D8231B"></rect>
-  <g filter="url(#wob)" stroke="#0E0D0C" stroke-linejoin="round" stroke-linecap="round">
+  <g stroke="#0E0D0C" stroke-linejoin="round" stroke-linecap="round">
     <path d="M44.0 237.0L47.8 244.7L56.4 246.0L50.2 252.0L51.6 260.5L44.0 256.5L36.4 260.5L37.8 252.0L31.6 246.0L40.2 244.7Z" fill="#EEEAE1" stroke="#0E0D0C" stroke-width="3" stroke-linejoin="round"></path><path d="M358.0 252.0L360.9 258.0L367.5 258.9L362.8 263.5L363.9 270.1L358.0 267.0L352.1 270.1L353.2 263.5L348.5 258.9L355.1 258.0Z" fill="#EEEAE1" stroke="#0E0D0C" stroke-width="3" stroke-linejoin="round"></path><circle cx="30" cy="292" r="4" fill="#EEEAE1" stroke-width="2"></circle><circle cx="372" cy="232" r="4" fill="#EEEAE1" stroke-width="2"></circle>
     <g><g transform="rotate(-12 66 104)">
       <path d="M14 104C4 104 4 126 16 128M118 104C128 104 128 126 116 128" fill="none" stroke-width="6"></path>
