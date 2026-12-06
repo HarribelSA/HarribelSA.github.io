@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Golden Book · Makar Al-Shiyaheen — Rana Vol. 01</title>
+<meta name="description" content="The Golden Book: Makar Al-Shiyaheen, a Saudi VR story game for Meta Quest by GABŌ Studio, from the Kharareef series. Coming soon.">
+<meta property="og:title" content="The Golden Book · Makar Al-Shiyaheen (VR)">
+<meta property="og:description" content="A Saudi VR tale for Meta Quest, from the Kharareef series by GABŌ Studio. Coming soon.">
+<meta property="og:image" content="https://harribelsa.github.io/golden-book/media/poster-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Archivo:wght@400;600;800&family=Space+Mono:wght@400;700&family=Noto+Sans+JP:wght@900&display=swap">
+<style>
+/* Same book as the portfolio: paper, ink and one red, laid out as manga panels. This page is a "special chapter". */
+:root{
+  --paper:#EEEAE1; --paper2:#E2DDD1; --ink:#0E0D0C; --ink2:#3A3733; --red:#D8231B; --red-deep:#9E140F; --gold:#E8B53A;
+  --f-display:"Anton","Impact","Arial Narrow Bold",sans-serif;
+  --f-body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"Space Mono",ui-monospace,Consolas,monospace;
+  --f-jp:"Noto Sans JP","Hiragino Kaku Gothic Pro",sans-serif;
+  --border:4px solid var(--ink);
+}
+html[lang=ar]{--f-display:"Lalezar","Anton",sans-serif;--f-body:"IBM Plex Sans Arabic","Archivo",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:1.04rem;line-height:1.65;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;opacity:.16;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;font-weight:400;line-height:.95}
+p{margin:0}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.jp{font-family:var(--f-jp);font-weight:900}
+.mono{font-family:var(--f-mono)}
+/* bilingual: show the span that matches the page language */
+html[lang=en] [lang=ar], html[lang=ar] [lang=en]{display:none!important}
+.halftone{background-image:radial-gradient(var(--ink) 1.1px,transparent 1.4px);background-size:7px 7px}
+
+/* ---- top bar ---- */
+.bar{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:var(--border)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.back{font:700 .8rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:3px solid var(--ink);padding:6px 12px;box-shadow:3px 3px 0 var(--ink);background:var(--paper)}
+.back:hover{background:var(--ink);color:var(--paper)}
+.lang{font:700 .8rem var(--f-mono);border:3px solid var(--ink);background:var(--red);color:var(--paper);padding:6px 12px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.vol{font:700 .72rem var(--f-mono);letter-spacing:.14em}
+
+/* ---- hero ---- */
+.hero{position:relative;border-bottom:var(--border);overflow:hidden;background:#120d0a;color:var(--paper)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;filter:saturate(1.1) contrast(1.05)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,12,.15),rgba(14,13,12,.85) 85%);z-index:1}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;opacity:.25;background-image:radial-gradient(var(--ink) 1.2px,transparent 1.6px);background-size:8px 8px}
+.hero .wrap{position:relative;z-index:2;min-height:min(86vh,760px);display:flex;flex-direction:column;justify-content:flex-end;padding-block:64px 48px}
+.kicker{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{font:700 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;border:2px solid var(--paper);padding:4px 10px}
+.chip.red{background:var(--red);border-color:var(--red)}
+.hero h1{font-family:var(--f-display);font-size:clamp(3.4rem,11vw,9rem);text-transform:uppercase;letter-spacing:.01em;color:var(--gold);text-shadow:5px 5px 0 var(--ink)}
+.hero .sub{font-family:var(--f-display);font-size:clamp(1.6rem,4.4vw,3rem);margin-top:8px;text-transform:uppercase}
+.hero .lede{max-width:62ch;margin-top:18px;font-size:1.12rem;color:#efe7d8}
+.stamp{position:absolute;top:28px;inset-inline-end:28px;z-index:3;transform:rotate(-8deg);border:5px solid var(--red);color:var(--red);background:rgba(238,234,225,.92);font-family:var(--f-display);font-size:clamp(1.4rem,3.4vw,2.4rem);padding:8px 18px;text-transform:uppercase;box-shadow:5px 5px 0 var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{font:700 .9rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:3px solid var(--ink);padding:10px 18px;box-shadow:4px 4px 0 var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
+.btn.red{background:var(--red);color:var(--paper)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+
+/* ---- chapters ---- */
+section.ch{padding-block:64px 40px;border-bottom:var(--border)}
+.chead{display:flex;align-items:flex-end;gap:18px;margin-bottom:28px;flex-wrap:wrap}
+.chead .num{font-family:var(--f-display);font-size:5rem;line-height:.8;color:var(--red);-webkit-text-stroke:2px var(--ink)}
+.chead small{display:block;font:700 .72rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase}
+.chead h2{font-family:var(--f-display);font-size:clamp(2.2rem,5.6vw,4rem);text-transform:uppercase}
+
+/* trailer */
+.tv{border:var(--border);box-shadow:10px 10px 0 var(--ink);background:var(--ink)}
+.tv video{width:100%;aspect-ratio:16/9;background:#000}
+.tabs{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.tab{font:700 .85rem var(--f-mono);letter-spacing:.06em;border:3px solid var(--ink);background:var(--paper);padding:8px 16px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.note{font:700 .74rem var(--f-mono);letter-spacing:.06em;margin-top:14px;color:var(--ink2)}
+
+/* manga page: panels */
+.page{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.panel{position:relative;border:var(--border);background:var(--paper2);overflow:hidden;box-shadow:6px 6px 0 var(--ink);margin:0}
+.panel img{width:100%;height:100%;object-fit:cover}
+.panel.tall{grid-row:span 2}
+.p6{grid-column:span 6}.p4{grid-column:span 4}.p3{grid-column:span 3}.p2{grid-column:span 2}
+@media (max-width:760px){.p4,.p3,.p2{grid-column:span 6}.panel.tall{grid-row:auto}}
+.panel .cap{position:absolute;inset-inline-start:12px;bottom:12px;max-width:min(78%,520px);background:var(--paper);border:3px solid var(--ink);padding:10px 14px;font-size:.98rem;line-height:1.5;box-shadow:4px 4px 0 var(--ink)}
+.panel .cap.top{bottom:auto;top:12px}
+.panel .cap b{color:var(--red)}
+.panel .sfx{position:absolute;top:10px;inset-inline-end:14px;font-family:var(--f-display);font-size:2.6rem;color:var(--paper);-webkit-text-stroke:2px var(--ink);transform:rotate(6deg);text-shadow:3px 3px 0 var(--red)}
+.bubble{position:absolute;top:16px;inset-inline-end:16px;max-width:60%;background:#fff;border:3px solid var(--ink);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;padding:18px 22px;font-weight:700;text-align:center;box-shadow:4px 4px 0 var(--ink)}
+.bubble::after{content:"";position:absolute;bottom:-18px;inset-inline-start:30%;border:12px solid transparent;border-top:18px solid var(--ink)}
+.narr{grid-column:span 6;background:var(--ink);color:var(--paper);border:var(--border);padding:18px 22px;font-size:1.12rem;box-shadow:6px 6px 0 var(--red)}
+
+/* cast */
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:760px){.cast{grid-template-columns:1fr}}
+.card{border:var(--border);background:var(--paper);box-shadow:8px 8px 0 var(--ink);overflow:hidden}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%;border-bottom:var(--border)}
+.card .in{padding:14px 16px 18px}
+.card h3{font-family:var(--f-display);font-size:2.4rem;text-transform:uppercase;color:var(--red)}
+.card small{font:700 .72rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase}
+.card p{margin-top:8px}
+
+/* play */
+.howto{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media (max-width:760px){.howto{grid-template-columns:1fr}}
+.step{border:var(--border);background:var(--paper);box-shadow:6px 6px 0 var(--ink);display:grid;grid-template-rows:auto 1fr}
+.step img{aspect-ratio:16/9;object-fit:cover;width:100%;border-bottom:var(--border)}
+.step .in{padding:14px 16px 18px;display:flex;gap:14px}
+.step .n{font-family:var(--f-display);font-size:2.6rem;line-height:1;color:var(--red)}
+.step h4{font-family:var(--f-display);font-size:1.5rem;text-transform:uppercase;margin-bottom:4px}
+
+/* studio */
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media (max-width:860px){.studio{grid-template-columns:1fr}}
+.box{border:var(--border);background:var(--paper);box-shadow:8px 8px 0 var(--ink);padding:22px}
+.box.night{background:#1B2340;color:#F7E8C4;box-shadow:8px 8px 0 var(--red)}
+.box h3{font-family:var(--f-display);font-size:2rem;text-transform:uppercase;margin-bottom:10px}
+.box .row{display:flex;gap:18px;align-items:center}
+.box .row img{width:110px;flex:none}
+.names{font-family:var(--f-display);font-size:1.6rem;letter-spacing:.02em}
+.names .jp{color:var(--red)}
+.sadu{height:18px;margin:16px 0;background:
+  linear-gradient(135deg,transparent 50%,#141210 50%) 0 0/18px 18px,
+  linear-gradient(45deg,#C8392B 50%,transparent 50%) 0 0/18px 18px,#B8692E;border-block:3px solid #F2A93B}
+
+/* coming soon */
+.soon{background:var(--red);color:var(--paper);border-bottom:var(--border);padding-block:56px;text-align:center}
+.soon h2{font-family:var(--f-display);font-size:clamp(3rem,10vw,7rem);text-transform:uppercase;text-shadow:5px 5px 0 var(--ink)}
+.soon p{font-size:1.2rem;margin-top:8px}
+.soon .chips{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:20px}
+.soon .chip{border-color:var(--paper)}
+footer{padding-block:28px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:700 .78rem var(--f-mono);letter-spacing:.08em}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="wrap">
+  <a class="back" href="../#xr"><span lang="en">← Back to the portfolio</span><span lang="ar">→ رجوع لملف الأعمال</span></a>
+  <span class="vol">RANA VOL. 01 · <span lang="en">SPECIAL CHAPTER</span><span lang="ar">فصل خاص</span> <span class="jp">特別編</span></span>
+  <button class="lang" id="langBtn" type="button">عربي</button>
+</div></header>
+
+<section class="hero" aria-label="The Golden Book">
+  <img class="bg" src="media/camp.jpg" alt="">
+  <div class="stamp"><span lang="en">Coming soon</span><span lang="ar">قريبًا</span></div>
+  <div class="wrap">
+    <div class="kicker">
+      <span class="chip red">VR · Meta Quest</span>
+      <span class="chip"><span lang="en">Kharareef series</span><span lang="ar">سلسلة خراريف</span></span>
+      <span class="chip"><span lang="en">GABŌ Studio</span><span lang="ar">استديو قابو</span> · <span class="jp">画房</span></span>
+    </div>
+    <h1><span lang="en">The Golden Book</span><span lang="ar">الكتاب الذهبي</span></h1>
+    <p class="sub"><span lang="en">Makar Al-Shiyaheen</span><span lang="ar">ماكر الشياهين</span></p>
+    <p class="lede">
+      <span lang="en">A Saudi story you step into. Three years ago Waleed vanished inside a cave the elders call Makar Al-Shiyaheen. Now his loyal friend Saad, with his falcon at his side, sets out to find him, in first-person virtual reality.</span>
+      <span lang="ar">حكاية سعودية تدخلها بنفسك. قبل ثلاث سنوات اختفى وليد داخل كهفٍ يسمّيه الأولين «ماكر الشياهين». والحين خويه الوفي سعد، ومعه صقره، يطلع يدوّر عليه… بمنظور أول شخص في الواقع الافتراضي.</span>
+    </p>
+    <div class="cta">
+      <a class="btn red" href="#trailer"><span lang="en">▶ Watch the trailer</span><span lang="ar">▶ شاهد الإعلان</span></a>
+      <a class="btn" href="#tale"><span lang="en">Read the tale</span><span lang="ar">اقرأ الحكاية</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="trailer"><div class="wrap">
+  <div class="chead"><span class="num">01</span><div><small><span lang="en">Chapter one</span><span lang="ar">الفصل الأول</span> <span class="jp">第一章</span></small><h2><span lang="en">The trailer</span><span lang="ar">الإعلان</span></h2></div></div>
+  <div class="tabs" role="group" aria-label="Trailer language">
+    <button class="tab" type="button" data-v="ar" aria-pressed="false">العربية</button>
+    <button class="tab" type="button" data-v="en" aria-pressed="true">English</button>
+  </div>
+  <div class="tv">
+    <video id="vid" controls playsinline preload="metadata" poster="media/poster-en.jpg">
+      <source id="vidsrc" src="media/trailer-en.mp4" type="video/mp4">
+    </video>
+  </div>
+  <p class="note"><span lang="en">VR EDITION · 2 MIN · ORIGINAL NARRATION FROM THE GAME</span><span lang="ar">نسخة الواقع الافتراضي · دقيقتين · بصوت الراوي من اللعبة</span></p>
+</div></section>
+
+<section class="ch" id="tale"><div class="wrap">
+  <div class="chead"><span class="num">02</span><div><small><span lang="en">Chapter two</span><span lang="ar">الفصل الثاني</span> <span class="jp">第二章</span></small><h2><span lang="en">The tale</span><span lang="ar">الحكاية</span></h2></div></div>
+  <div class="page">
+    <p class="narr"><span lang="en">Once upon a time… on the nights of Najd, the elders gathered the young around the fire and told <b>kharareef</b>: tales passed down from one generation to the next. This is one of them.</span><span lang="ar">كان يا ما كان… في ليالي نجد، كان الأجداد يجمعون الصغار حول النار ويحكون <b>الخراريف</b>: حكايات تنتقل من جيل لجيل. وهذي وحدة منها.</span></p>
+    <figure class="panel p4"><img src="media/waleed-manga.jpg" alt="A lone figure walking into the desert at night" loading="lazy">
+      <figcaption class="cap"><span lang="en"><b>Waleed</b> loved exploring. Three years ago he walked out toward a mysterious cave… and never came back.</span><span lang="ar"><b>وليد</b> كان يعشق الاستكشاف. قبل ثلاث سنوات طلع لكهفٍ غامض… وما رجع.</span></figcaption></figure>
+    <figure class="panel p2 tall"><img src="media/book.jpg" alt="The Golden Book menu floating by the campfire" loading="lazy">
+      <figcaption class="cap top"><span lang="en">The elders call it <b>Makar Al-Shiyaheen</b>: the lair where Shaheen falcons nest.</span><span lang="ar">يسمّونه الأولين <b>ماكر الشياهين</b>: الوكر اللي تعشّش فيه صقور الشاهين.</span></figcaption></figure>
+    <figure class="panel p4"><img src="media/friends-manga.jpg" alt="A framed photo of Saad and Waleed together" loading="lazy">
+      <div class="bubble"><span lang="en">Everyone gave up on him… not me.</span><span lang="ar">الكل نسى… إلا أنا.</span></div>
+      <figcaption class="cap"><span lang="en">An old photo of two friends. <b>Saad</b> never stopped looking.</span><span lang="ar">صورة قديمة لخويين. <b>سعد</b> ما وقف يدوّر.</span></figcaption></figure>
+    <figure class="panel p3"><img src="media/falcon.jpg" alt="Saad's falcon resting by the campfire" loading="lazy">
+      <span class="sfx" aria-hidden="true">KYAA!</span>
+      <figcaption class="cap"><span lang="en">His <b>falcon</b> is the heart of the journey: his companion, and his guide.</span><span lang="ar"><b>الصقر</b> أساس الرحلة: رفيقه… ودليله.</span></figcaption></figure>
+    <figure class="panel p3"><img src="media/fire-manga.jpg" alt="Saad's hands warming at the fire" loading="lazy">
+      <figcaption class="cap"><span lang="en">One last night by the fire. Tomorrow, the cave.</span><span lang="ar">آخر ليلة عند النار… وبكرة، الكهف.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="ch" id="cast"><div class="wrap">
+  <div class="chead"><span class="num">03</span><div><small><span lang="en">Chapter three</span><span lang="ar">الفصل الثالث</span> <span class="jp">第三章</span></small><h2><span lang="en">The cast</span><span lang="ar">الشخصيات</span></h2></div></div>
+  <div class="cast">
+    <article class="card"><img src="media/friends.jpg" alt="Saad and Waleed" loading="lazy"><div class="in"><small><span lang="en">The hero · you</span><span lang="ar">البطل · أنت</span></small><h3><span lang="en">Saad</span><span lang="ar">سعد</span></h3><p><span lang="en">The loyal friend who never gave up. You see the world through his eyes and act with his hands.</span><span lang="ar">الخوي الوفي اللي ما نسى. تشوف العالم بعيونه وتلعب بيدينه.</span></p></div></article>
+    <article class="card"><img src="media/waleed.jpg" alt="Waleed walking into the desert" loading="lazy"><div class="in"><small><span lang="en">The lost friend</span><span lang="ar">الخوي المفقود</span></small><h3><span lang="en">Waleed</span><span lang="ar">وليد</span></h3><p><span lang="en">The explorer who never came back. His trail leads to Makar Al-Shiyaheen.</span><span lang="ar">عاشق الاستكشاف اللي ما رجع. آثاره توصل لماكر الشياهين.</span></p></div></article>
+    <article class="card"><img src="media/falcon.jpg" alt="The falcon" loading="lazy"><div class="in"><small><span lang="en">Companion · guide</span><span lang="ar">الرفيق · الدليل</span></small><h3><span lang="en">The Falcon</span><span lang="ar">الصقر</span></h3><p><span lang="en">Saad's falcon, waiting by the fire. Speak to it: it's the soul of the journey.</span><span lang="ar">صقر سعد، ينتظره عند النار. كلّمه… هو روح الرحلة.</span></p></div></article>
+  </div>
+</div></section>
+
+<section class="ch" id="play"><div class="wrap">
+  <div class="chead"><span class="num">04</span><div><small><span lang="en">Chapter four</span><span lang="ar">الفصل الرابع</span> <span class="jp">第四章</span></small><h2><span lang="en">How you play</span><span lang="ar">كيف تلعب</span></h2></div></div>
+  <div class="howto">
+    <article class="step"><img src="media/book.jpg" alt="The Golden Book menu" loading="lazy"><div class="in"><span class="n">01</span><div><h4><span lang="en">The Golden Book</span><span lang="ar">الكتاب الذهبي</span></h4><p><span lang="en">Your menu lives inside the world: a golden book by the campfire with the story, settings and saves.</span><span lang="ar">قائمتك داخل عالم اللعبة: كتاب ذهبي عند النار، فيه القصة والإعدادات والحفظ.</span></p></div></div></article>
+    <article class="step"><img src="media/chapter.jpg" alt="Stage one: explore the house" loading="lazy"><div class="in"><span class="n">02</span><div><h4><span lang="en">Explore Saad's home</span><span lang="ar">استكشف بيت سعد</span></h4><p><span lang="en">Stage one. Walk through a Saudi home, the majlis, the photos, the memories.</span><span lang="ar">المرحلة الأولى. تمشي في بيت سعودي: المجلس، والصور، والذكريات.</span></p></div></div></article>
+    <article class="step"><img src="media/fire.jpg" alt="First-person hands by the fire" loading="lazy"><div class="in"><span class="n">03</span><div><h4><span lang="en">First-person, your hands</span><span lang="ar">منظور أول شخص… بيدينك</span></h4><p><span lang="en">Reach, grab and interact with everything in VR on Meta Quest.</span><span lang="ar">تمد يدك وتمسك وتتفاعل مع كل شي في الواقع الافتراضي على Meta Quest.</span></p></div></div></article>
+    <article class="step"><img src="media/supplies.jpg" alt="Packing supplies into a box" loading="lazy"><div class="in"><span class="n">04</span><div><h4><span lang="en">Gather supplies</span><span lang="ar">اجمع أغراض الرحلة</span></h4><p><span lang="en">Pack what you need for the journey, then head out to the cave.</span><span lang="ar">جهّز أغراضك للرحلة… وبعدها، على الكهف.</span></p></div></div></article>
+  </div>
+</div></section>
+
+<section class="ch" id="studio"><div class="wrap">
+  <div class="chead"><span class="num">05</span><div><small><span lang="en">Chapter five</span><span lang="ar">الفصل الخامس</span> <span class="jp">第五章</span></small><h2><span lang="en">The studio &amp; the series</span><span lang="ar">الاستديو والسلسلة</span></h2></div></div>
+  <div class="studio">
+    <div class="box"><div class="row"><img src="media/emblem.png" alt="GABŌ Studio emblem: a carved Najdi door"><div>
+      <div class="names"><span lang="en">GABŌ</span><span lang="ar">قابو</span> · <span class="jp">画房</span></div>
+      <p><span lang="en"><b>GABŌ Studio</b> (画房) means "the atelier": 画 a drawing, 房 a room. Every game starts as a drawing on paper and ends as a tale the world can play, made with a Saudi soul and a hand-drawn anime style.</span><span lang="ar"><b>استديو قابو</b> (画房) تعني «المرسم»: 画 رسمة، و房 غرفة. كل لعبة تبدأ رسمة على ورق… وتنتهي حكاية يلعبها العالم، بروح سعودية وأسلوب أنمي مرسوم باليد.</span></p>
+    </div></div></div>
+    <div class="box night"><div class="row"><img src="media/moon.png" alt="Kharareef series mark: a crescent and an oil lamp"><div>
+      <h3><span lang="en">Kharareef</span><span lang="ar">خراريف</span></h3>
+      <p><span lang="en">A series of story games built on the tales of our elders. <b>The Golden Book: Makar Al-Shiyaheen</b> is the first.</span><span lang="ar">سلسلة ألعاب قصصية مبنية على حكايات الأولين. و<b>الكتاب الذهبي: ماكر الشياهين</b> أول خرّوفة فيها.</span></p>
+    </div></div><div class="sadu" aria-hidden="true"></div><p class="mono" style="font-size:.8rem;letter-spacing:.1em">ONCE UPON A TIME · كان يا ما كان · <span class="jp">むかしむかし</span></p></div>
+  </div>
+</div></section>
+
+<section class="soon" aria-label="Coming soon"><div class="wrap">
+  <h2><span lang="en">Coming soon</span><span lang="ar">قريبًا</span></h2>
+  <p><span lang="en">Bigger improvements. Stronger quality.</span><span lang="ar">بتحسينات أكبر… وجودة أقوى.</span></p>
+  <div class="chips"><span class="chip">VR · Meta Quest</span><span class="chip"><span lang="en">Kharareef #1</span><span lang="ar">خراريف #١</span></span><span class="chip"><span lang="en">GABŌ Studio</span><span lang="ar">استديو قابو</span></span></div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="back" href="../#xr"><span lang="en">← Back to the portfolio</span><span lang="ar">→ رجوع لملف الأعمال</span></a>
+  <span>© RANA ALRASHIDI · <span class="jp">画房</span></span>
+</div></footer>
+
+<script>
+(() => {
+  const html = document.documentElement, btn = document.getElementById('langBtn');
+  const vid = document.getElementById('vid'), src = document.getElementById('vidsrc');
+  const tabs = document.querySelectorAll('.tab');
+  function setTrailer(v){
+    tabs.forEach(t => t.setAttribute('aria-pressed', t.dataset.v === v));
+    if (src.getAttribute('src') === `media/trailer-${v}.mp4`) return;
+    src.setAttribute('src', `media/trailer-${v}.mp4`); vid.poster = `media/poster-${v}.jpg`; vid.load();
+  }
+  function setLang(l){
+    html.lang = l; html.dir = l === 'ar' ? 'rtl' : 'ltr'; btn.textContent = l === 'ar' ? 'EN' : 'عربي';
+    try { localStorage.setItem('rana-lang', l); } catch {}
+    if (vid.paused) setTrailer(l);
+  }
+  btn.addEventListener('click', () => setLang(html.lang === 'ar' ? 'en' : 'ar'));
+  tabs.forEach(t => t.addEventListener('click', () => setTrailer(t.dataset.v)));
+  let l = 'en'; try { if (localStorage.getItem('rana-lang') === 'ar') l = 'ar'; } catch {}
+  const h = location.hash; if (h === '#ar' || h === '#en') { l = h.slice(1); }
+  setLang(l);
+  if (h === '#ar' || h === '#en') document.getElementById('trailer').scrollIntoView();
+})();
+</script>
+</body>
+</html>
