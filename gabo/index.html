@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قابو · GABŌ · 画房</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Almarai:wght@400;700;800&family=Bricolage+Grotesque:wght@500;800&family=Yuji+Syuku&family=Rakkas&family=Zen+Kaku+Gothic+New:wght@400;700&family=Press+Start+2P&family=DotGothic16&display=swap" rel="stylesheet">
+<style>
+/* VOICE: proud, warm, playful — a Saudi atelier telling grandparents' tales with anime energy
+   IDEA: a painted Najdi door you open; every room behind it is a different world (tales, VR, retro PC, console, manga)
+   PICTURE: the painted-door emblem with light leaking from its seam; each world gets its own drawn scene
+   COLOUR and TYPE: washi + sumi ink + Najd clay + seal red; night indigo + lamp gold for tales; Aref Ruqaa / Yuji Syuku / Bricolage
+   LAYOUT: gate → hash-routed pages (home, about, games hub, kharareef, vr, pc, console, anime), each a full poster */
+:root{color-scheme:light;--paper:#F5EFE3;--paper2:#EBE1CF;--ink:#141210;--soft:#4A423A;--clay:#B8692E;--red:#C8392B;--night:#1B2340;--lamp:#F2A93B;--moon:#F7E8C4;--hd:'Aref Ruqaa',serif;--bd:'Almarai',sans-serif}
+html[lang=en]{--hd:'Bricolage Grotesque',sans-serif}html[lang=ja]{--hd:'Yuji Syuku',serif;--bd:'Zen Kaku Gothic New',sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--bd);overflow-x:clip}body.locked{overflow:hidden}
+h1,h2,h3,h4{font-family:var(--hd);font-weight:700;line-height:1.12;margin:0;text-wrap:balance}h2{font-size:clamp(36px,5.2vw,56px)}
+.band{padding:clamp(56px,8vw,104px) max(5vw,18px)}.wrap{max-width:1200px;margin:0 auto}
+.page{display:none}.page.on{display:block}
+.mg{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(26px);transition:opacity .5s calc(var(--d,0)*90ms),clip-path .8s cubic-bezier(.7,0,.2,1) calc(var(--d,0)*90ms),transform .8s cubic-bezier(.2,1.3,.4,1) calc(var(--d,0)*90ms)}
+.mg.in{opacity:1;clip-path:inset(0 0 0 0);transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.mg{opacity:1;clip-path:none;transform:none}}
+</style>
+</head>
+<body class="locked">
+
+<!-- shared drawings -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="mudp" patternUnits="userSpaceOnUse" width="256" height="256"><image href="assets/mud.jpg" width="256" height="256"/></pattern>
+<symbol id="leafL" viewBox="0 0 120 438" preserveAspectRatio="none"><defs><linearGradient id="wdl" x1="0" x2="1"><stop offset="0" stop-color="#6B3E1F"/><stop offset=".5" stop-color="#875230"/><stop offset="1" stop-color="#6B3E1F"/></linearGradient></defs><g><rect width="120" height="438" fill="url(#wdl)"/><path d="M8 0 Q11 219 7 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M17 0 Q20 219 16 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M26 0 Q29 219 25 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M35 0 Q38 219 34 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M44 0 Q47 219 43 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M53 0 Q56 219 52 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M62 0 Q65 219 61 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M71 0 Q74 219 70 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M80 0 Q83 219 79 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M89 0 Q92 219 88 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M98 0 Q101 219 97 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M107 0 Q110 219 106 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M116 0 Q119 219 115 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><rect x="8" y="10" width="104" height="48" fill="#EFE6D2"/><path d="M8.0 54 L16.65 14 L25.3 54 Z" fill="#B3332A"/><path d="M25.3 54 L33.95 14 L42.6 54 Z" fill="#D9A23E"/><path d="M42.6 54 L51.25 14 L59.900000000000006 54 Z" fill="#B3332A"/><path d="M59.900000000000006 54 L68.55000000000001 14 L77.2 54 Z" fill="#D9A23E"/><path d="M77.2 54 L85.85000000000001 14 L94.5 54 Z" fill="#B3332A"/><path d="M94.5 54 L103.15 14 L111.8 54 Z" fill="#D9A23E"/><rect x="8" y="62" width="104" height="54" fill="#D9A23E"/><circle cx="33" cy="89.0" r="21" fill="#2F6B4F"/><circle cx="33" cy="89.0" r="16" fill="none" stroke="#EFE6D2" stroke-width="2"/><ellipse cx="43.0" cy="89.0" rx="5" ry="2.6" transform="rotate(0 43.0 89.0)" fill="#EFE6D2"/><ellipse cx="40.1" cy="96.1" rx="5" ry="2.6" transform="rotate(45 40.1 96.1)" fill="#EFE6D2"/><ellipse cx="33.0" cy="99.0" rx="5" ry="2.6" transform="rotate(90 33.0 99.0)" fill="#EFE6D2"/><ellipse cx="25.9" cy="96.1" rx="5" ry="2.6" transform="rotate(135 25.9 96.1)" fill="#EFE6D2"/><ellipse cx="23.0" cy="89.0" rx="5" ry="2.6" transform="rotate(180 23.0 89.0)" fill="#EFE6D2"/><ellipse cx="25.9" cy="81.9" rx="5" ry="2.6" transform="rotate(225 25.9 81.9)" fill="#EFE6D2"/><ellipse cx="33.0" cy="79.0" rx="5" ry="2.6" transform="rotate(270 33.0 79.0)" fill="#EFE6D2"/><ellipse cx="40.1" cy="81.9" rx="5" ry="2.6" transform="rotate(315 40.1 81.9)" fill="#EFE6D2"/><circle cx="33" cy="89.0" r="4" fill="#D9A23E"/><circle cx="87" cy="89.0" r="21" fill="#2F6B4F"/><circle cx="87" cy="89.0" r="16" fill="none" stroke="#EFE6D2" stroke-width="2"/><ellipse cx="97.0" cy="89.0" rx="5" ry="2.6" transform="rotate(0 97.0 89.0)" fill="#EFE6D2"/><ellipse cx="94.1" cy="96.1" rx="5" ry="2.6" transform="rotate(45 94.1 96.1)" fill="#EFE6D2"/><ellipse cx="87.0" cy="99.0" rx="5" ry="2.6" transform="rotate(90 87.0 99.0)" fill="#EFE6D2"/><ellipse cx="79.9" cy="96.1" rx="5" ry="2.6" transform="rotate(135 79.9 96.1)" fill="#EFE6D2"/><ellipse cx="77.0" cy="89.0" rx="5" ry="2.6" transform="rotate(180 77.0 89.0)" fill="#EFE6D2"/><ellipse cx="79.9" cy="81.9" rx="5" ry="2.6" transform="rotate(225 79.9 81.9)" fill="#EFE6D2"/><ellipse cx="87.0" cy="79.0" rx="5" ry="2.6" transform="rotate(270 87.0 79.0)" fill="#EFE6D2"/><ellipse cx="94.1" cy="81.9" rx="5" ry="2.6" transform="rotate(315 94.1 81.9)" fill="#EFE6D2"/><circle cx="87" cy="89.0" r="4" fill="#D9A23E"/><rect x="8" y="120" width="104" height="46" fill="#EFE6D2"/><polyline points="8,120 21,166 34,120 47,166 60,120 73,166 86,120 99,166 112,120" fill="none" stroke="#2E4C7A" stroke-width="7" stroke-linejoin="miter"/><rect x="8" y="170" width="104" height="80" fill="#1E140C"/><path d="M60 173 L112 210.0 L60 247 L8 210.0 Z" fill="#B3332A"/><path d="M60 184 L96 210.0 L60 236 L24 210.0 Z" fill="#D9A23E"/><path d="M60 196 L80 210.0 L60 224 L40 210.0 Z" fill="#2F6B4F"/><circle cx="60" cy="210.0" r="5" fill="#EFE6D2"/><rect x="8" y="254" width="104" height="48" fill="#EFE6D2"/><path d="M8.0 258 L16.65 298 L25.3 258 Z" fill="#D9A23E"/><path d="M25.3 258 L33.95 298 L42.6 258 Z" fill="#2F6B4F"/><path d="M42.6 258 L51.25 298 L59.900000000000006 258 Z" fill="#D9A23E"/><path d="M59.900000000000006 258 L68.55000000000001 298 L77.2 258 Z" fill="#2F6B4F"/><path d="M77.2 258 L85.85000000000001 298 L94.5 258 Z" fill="#D9A23E"/><path d="M94.5 258 L103.15 298 L111.8 258 Z" fill="#2F6B4F"/><rect x="8" y="306" width="104" height="54" fill="#D9A23E"/><circle cx="33" cy="333.0" r="21" fill="#B3332A"/><circle cx="33" cy="333.0" r="16" fill="none" stroke="#EFE6D2" stroke-width="2"/><ellipse cx="43.0" cy="333.0" rx="5" ry="2.6" transform="rotate(0 43.0 333.0)" fill="#EFE6D2"/><ellipse cx="40.1" cy="340.1" rx="5" ry="2.6" transform="rotate(45 40.1 340.1)" fill="#EFE6D2"/><ellipse cx="33.0" cy="343.0" rx="5" ry="2.6" transform="rotate(90 33.0 343.0)" fill="#EFE6D2"/><ellipse cx="25.9" cy="340.1" rx="5" ry="2.6" transform="rotate(135 25.9 340.1)" fill="#EFE6D2"/><ellipse cx="23.0" cy="333.0" rx="5" ry="2.6" transform="rotate(180 23.0 333.0)" fill="#EFE6D2"/><ellipse cx="25.9" cy="325.9" rx="5" ry="2.6" transform="rotate(225 25.9 325.9)" fill="#EFE6D2"/><ellipse cx="33.0" cy="323.0" rx="5" ry="2.6" transform="rotate(270 33.0 323.0)" fill="#EFE6D2"/><ellipse cx="40.1" cy="325.9" rx="5" ry="2.6" transform="rotate(315 40.1 325.9)" fill="#EFE6D2"/><circle cx="33" cy="333.0" r="4" fill="#D9A23E"/><circle cx="87" cy="333.0" r="21" fill="#B3332A"/><circle cx="87" cy="333.0" r="16" fill="none" stroke="#EFE6D2" stroke-width="2"/><ellipse cx="97.0" cy="333.0" rx="5" ry="2.6" transform="rotate(0 97.0 333.0)" fill="#EFE6D2"/><ellipse cx="94.1" cy="340.1" rx="5" ry="2.6" transform="rotate(45 94.1 340.1)" fill="#EFE6D2"/><ellipse cx="87.0" cy="343.0" rx="5" ry="2.6" transform="rotate(90 87.0 343.0)" fill="#EFE6D2"/><ellipse cx="79.9" cy="340.1" rx="5" ry="2.6" transform="rotate(135 79.9 340.1)" fill="#EFE6D2"/><ellipse cx="77.0" cy="333.0" rx="5" ry="2.6" transform="rotate(180 77.0 333.0)" fill="#EFE6D2"/><ellipse cx="79.9" cy="325.9" rx="5" ry="2.6" transform="rotate(225 79.9 325.9)" fill="#EFE6D2"/><ellipse cx="87.0" cy="323.0" rx="5" ry="2.6" transform="rotate(270 87.0 323.0)" fill="#EFE6D2"/><ellipse cx="94.1" cy="325.9" rx="5" ry="2.6" transform="rotate(315 94.1 325.9)" fill="#EFE6D2"/><circle cx="87" cy="333.0" r="4" fill="#D9A23E"/><rect x="8" y="364" width="104" height="46" fill="#D9A23E"/><polyline points="8,364 21,410 34,364 47,410 60,364 73,410 86,364 99,410 112,364" fill="none" stroke="#1E140C" stroke-width="7" stroke-linejoin="miter"/><rect x="4" y="4" width="112" height="430" fill="none" stroke="#1E140C" stroke-width="6"/><rect x="6" y="58.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="116.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="166.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="250.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="302.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="360.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="410.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="104" cy="226" r="11" fill="none" stroke="#2A2118" stroke-width="3.5"/><circle cx="104" cy="214" r="3.5" fill="#2A2118"/></g></symbol><symbol id="leafR" viewBox="0 0 120 438" preserveAspectRatio="none"><defs><linearGradient id="wdr" x1="0" x2="1"><stop offset="0" stop-color="#6B3E1F"/><stop offset=".5" stop-color="#875230"/><stop offset="1" stop-color="#6B3E1F"/></linearGradient></defs><g transform="translate(120 0) scale(-1 1)"><rect width="120" height="438" fill="url(#wdr)"/><path d="M8 0 Q11 219 7 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M17 0 Q20 219 16 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M26 0 Q29 219 25 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M35 0 Q38 219 34 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M44 0 Q47 219 43 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M53 0 Q56 219 52 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M62 0 Q65 219 61 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M71 0 Q74 219 70 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M80 0 Q83 219 79 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M89 0 Q92 219 88 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M98 0 Q101 219 97 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M107 0 Q110 219 106 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><path d="M116 0 Q119 219 115 438" stroke="#5A3218" stroke-width=".8" fill="none" opacity=".5"/><rect x="8" y="10" width="104" height="48" fill="#EFE6D2"/><path d="M8.0 54 L16.65 14 L25.3 54 Z" fill="#B3332A"/><path d="M25.3 54 L33.95 14 L42.6 54 Z" fill="#D9A23E"/><path d="M42.6 54 L51.25 14 L59.900000000000006 54 Z" fill="#B3332A"/><path d="M59.900000000000006 54 L68.55000000000001 14 L77.2 54 Z" fill="#D9A23E"/><path d="M77.2 54 L85.85000000000001 14 L94.5 54 Z" fill="#B3332A"/><path d="M94.5 54 L103.15 14 L111.8 54 Z" fill="#D9A23E"/><rect x="8" y="62" width="104" height="54" fill="#D9A23E"/><circle cx="33" cy="89.0" r="21" fill="#2F6B4F"/><circle cx="33" cy="89.0" r="16" fill="none" stroke="#EFE6D2" stroke-width="2"/><ellipse cx="43.0" cy="89.0" rx="5" ry="2.6" transform="rotate(0 43.0 89.0)" fill="#EFE6D2"/><ellipse cx="40.1" cy="96.1" rx="5" ry="2.6" transform="rotate(45 40.1 96.1)" fill="#EFE6D2"/><ellipse cx="33.0" cy="99.0" rx="5" ry="2.6" transform="rotate(90 33.0 99.0)" fill="#EFE6D2"/><ellipse cx="25.9" cy="96.1" rx="5" ry="2.6" transform="rotate(135 25.9 96.1)" fill="#EFE6D2"/><ellipse cx="23.0" cy="89.0" rx="5" ry="2.6" transform="rotate(180 23.0 89.0)" fill="#EFE6D2"/><ellipse cx="25.9" cy="81.9" rx="5" ry="2.6" transform="rotate(225 25.9 81.9)" fill="#EFE6D2"/><ellipse cx="33.0" cy="79.0" rx="5" ry="2.6" transform="rotate(270 33.0 79.0)" fill="#EFE6D2"/><ellipse cx="40.1" cy="81.9" rx="5" ry="2.6" transform="rotate(315 40.1 81.9)" fill="#EFE6D2"/><circle cx="33" cy="89.0" r="4" fill="#D9A23E"/><circle cx="87" cy="89.0" r="21" fill="#2F6B4F"/><circle cx="87" cy="89.0" r="16" fill="none" stroke="#EFE6D2" stroke-width="2"/><ellipse cx="97.0" cy="89.0" rx="5" ry="2.6" transform="rotate(0 97.0 89.0)" fill="#EFE6D2"/><ellipse cx="94.1" cy="96.1" rx="5" ry="2.6" transform="rotate(45 94.1 96.1)" fill="#EFE6D2"/><ellipse cx="87.0" cy="99.0" rx="5" ry="2.6" transform="rotate(90 87.0 99.0)" fill="#EFE6D2"/><ellipse cx="79.9" cy="96.1" rx="5" ry="2.6" transform="rotate(135 79.9 96.1)" fill="#EFE6D2"/><ellipse cx="77.0" cy="89.0" rx="5" ry="2.6" transform="rotate(180 77.0 89.0)" fill="#EFE6D2"/><ellipse cx="79.9" cy="81.9" rx="5" ry="2.6" transform="rotate(225 79.9 81.9)" fill="#EFE6D2"/><ellipse cx="87.0" cy="79.0" rx="5" ry="2.6" transform="rotate(270 87.0 79.0)" fill="#EFE6D2"/><ellipse cx="94.1" cy="81.9" rx="5" ry="2.6" transform="rotate(315 94.1 81.9)" fill="#EFE6D2"/><circle cx="87" cy="89.0" r="4" fill="#D9A23E"/><rect x="8" y="120" width="104" height="46" fill="#EFE6D2"/><polyline points="8,120 21,166 34,120 47,166 60,120 73,166 86,120 99,166 112,120" fill="none" stroke="#2E4C7A" stroke-width="7" stroke-linejoin="miter"/><rect x="8" y="170" width="104" height="80" fill="#1E140C"/><path d="M60 173 L112 210.0 L60 247 L8 210.0 Z" fill="#B3332A"/><path d="M60 184 L96 210.0 L60 236 L24 210.0 Z" fill="#D9A23E"/><path d="M60 196 L80 210.0 L60 224 L40 210.0 Z" fill="#2F6B4F"/><circle cx="60" cy="210.0" r="5" fill="#EFE6D2"/><rect x="8" y="254" width="104" height="48" fill="#EFE6D2"/><path d="M8.0 258 L16.65 298 L25.3 258 Z" fill="#D9A23E"/><path d="M25.3 258 L33.95 298 L42.6 258 Z" fill="#2F6B4F"/><path d="M42.6 258 L51.25 298 L59.900000000000006 258 Z" fill="#D9A23E"/><path d="M59.900000000000006 258 L68.55000000000001 298 L77.2 258 Z" fill="#2F6B4F"/><path d="M77.2 258 L85.85000000000001 298 L94.5 258 Z" fill="#D9A23E"/><path d="M94.5 258 L103.15 298 L111.8 258 Z" fill="#2F6B4F"/><rect x="8" y="306" width="104" height="54" fill="#D9A23E"/><circle cx="33" cy="333.0" r="21" fill="#B3332A"/><circle cx="33" cy="333.0" r="16" fill="none" stroke="#EFE6D2" stroke-width="2"/><ellipse cx="43.0" cy="333.0" rx="5" ry="2.6" transform="rotate(0 43.0 333.0)" fill="#EFE6D2"/><ellipse cx="40.1" cy="340.1" rx="5" ry="2.6" transform="rotate(45 40.1 340.1)" fill="#EFE6D2"/><ellipse cx="33.0" cy="343.0" rx="5" ry="2.6" transform="rotate(90 33.0 343.0)" fill="#EFE6D2"/><ellipse cx="25.9" cy="340.1" rx="5" ry="2.6" transform="rotate(135 25.9 340.1)" fill="#EFE6D2"/><ellipse cx="23.0" cy="333.0" rx="5" ry="2.6" transform="rotate(180 23.0 333.0)" fill="#EFE6D2"/><ellipse cx="25.9" cy="325.9" rx="5" ry="2.6" transform="rotate(225 25.9 325.9)" fill="#EFE6D2"/><ellipse cx="33.0" cy="323.0" rx="5" ry="2.6" transform="rotate(270 33.0 323.0)" fill="#EFE6D2"/><ellipse cx="40.1" cy="325.9" rx="5" ry="2.6" transform="rotate(315 40.1 325.9)" fill="#EFE6D2"/><circle cx="33" cy="333.0" r="4" fill="#D9A23E"/><circle cx="87" cy="333.0" r="21" fill="#B3332A"/><circle cx="87" cy="333.0" r="16" fill="none" stroke="#EFE6D2" stroke-width="2"/><ellipse cx="97.0" cy="333.0" rx="5" ry="2.6" transform="rotate(0 97.0 333.0)" fill="#EFE6D2"/><ellipse cx="94.1" cy="340.1" rx="5" ry="2.6" transform="rotate(45 94.1 340.1)" fill="#EFE6D2"/><ellipse cx="87.0" cy="343.0" rx="5" ry="2.6" transform="rotate(90 87.0 343.0)" fill="#EFE6D2"/><ellipse cx="79.9" cy="340.1" rx="5" ry="2.6" transform="rotate(135 79.9 340.1)" fill="#EFE6D2"/><ellipse cx="77.0" cy="333.0" rx="5" ry="2.6" transform="rotate(180 77.0 333.0)" fill="#EFE6D2"/><ellipse cx="79.9" cy="325.9" rx="5" ry="2.6" transform="rotate(225 79.9 325.9)" fill="#EFE6D2"/><ellipse cx="87.0" cy="323.0" rx="5" ry="2.6" transform="rotate(270 87.0 323.0)" fill="#EFE6D2"/><ellipse cx="94.1" cy="325.9" rx="5" ry="2.6" transform="rotate(315 94.1 325.9)" fill="#EFE6D2"/><circle cx="87" cy="333.0" r="4" fill="#D9A23E"/><rect x="8" y="364" width="104" height="46" fill="#D9A23E"/><polyline points="8,364 21,410 34,364 47,410 60,364 73,410 86,364 99,410 112,364" fill="none" stroke="#1E140C" stroke-width="7" stroke-linejoin="miter"/><rect x="4" y="4" width="112" height="430" fill="none" stroke="#1E140C" stroke-width="6"/><rect x="6" y="58.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="60" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="116.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="118" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="166.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="168" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="250.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="252" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="302.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="304" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="360.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="362" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><rect x="6" y="410.5" width="108" height="3" fill="#2A2118"/><circle cx="12" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="26" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="40" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="54" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="68" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="82" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="96" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="110" cy="412" r="2.3" fill="#3B2F25" stroke="#8B7B66" stroke-width=".6"/><circle cx="104" cy="226" r="11" fill="none" stroke="#2A2118" stroke-width="3.5"/><circle cx="104" cy="214" r="3.5" fill="#2A2118"/></g></symbol>
+<symbol id="emblem" viewBox="0 0 400 440">
+  <defs><radialGradient id="eg"><stop offset="0" stop-color="#FFE7A8"/><stop offset=".5" stop-color="#F2A93B" stop-opacity=".55"/><stop offset="1" stop-color="#F2A93B" stop-opacity="0"/></radialGradient>
+  <linearGradient id="seam" x1="0" x2="1"><stop offset="0" stop-color="#F2A93B" stop-opacity="0"/><stop offset=".5" stop-color="#FFF3C9"/><stop offset="1" stop-color="#F2A93B" stop-opacity="0"/></linearGradient></defs>
+  <path d="M40 112 L56 84 L72 112 L88 84 L104 112 L120 84 L136 112 L152 84 L168 112 L184 84 L200 112 L216 84 L232 112 L248 84 L264 112 L280 84 L296 112 L312 84 L328 112 L344 84 L360 112 V422 H40 Z" fill="url(#mudp)"/>
+  <path d="M40 112 L56 84 L72 112 L88 84 L104 112 L120 84 L136 112 L152 84 L168 112 L184 84 L200 112 L216 84 L232 112 L248 84 L264 112 L280 84 L296 112 L312 84 L328 112 L344 84 L360 112 V422 H40 Z" fill="none" stroke="#141210" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#3A2416"><path d="M70 150 l9 -16 l9 16Z M96 150 l9 -16 l9 16Z M286 150 l9 -16 l9 16Z M312 150 l9 -16 l9 16Z"/></g>
+  <g fill="#FBF3E2"><path d="M122 176 l9 -15 l9 15Z M146 176 l9 -15 l9 15Z M170 176 l9 -15 l9 15Z M194 176 l9 -15 l9 15Z M218 176 l9 -15 l9 15Z M242 176 l9 -15 l9 15Z M266 176 l9 -15 l9 15Z"/></g>
+  <rect x="96" y="180" width="208" height="18" rx="3" fill="#5A3A22" stroke="#141210" stroke-width="4"/>
+  <rect x="104" y="198" width="8" height="224" fill="#5A3A22"/><rect x="288" y="198" width="8" height="224" fill="#5A3A22"/>
+  <use href="#leafL" x="112" y="198" width="88" height="224"/><use href="#leafR" x="200" y="198" width="88" height="224"/>
+  <rect class="seamlt" x="190" y="198" width="20" height="224" fill="url(#seam)"/>
+  <g class="medal"><circle cx="200" cy="300" r="40" fill="#141210"/><circle cx="200" cy="300" r="34" fill="#F2A93B"/><circle class="ring" cx="200" cy="300" r="47" fill="none" stroke="#F2A93B" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/><path d="M188 280 L188 320 L222 300 Z" fill="#C8392B" stroke="#141210" stroke-width="4" stroke-linejoin="round"/></g>
+  <path d="M16 424 Q200 410 384 426" fill="none" stroke="#141210" stroke-width="8" stroke-linecap="round"/>
+  <g transform="rotate(-7 336 362)"><rect x="300" y="316" width="72" height="92" rx="7" fill="#C8392B" stroke="#141210" stroke-width="3"/><rect x="307" y="323" width="58" height="78" rx="3" fill="none" stroke="#FBF7EE" stroke-width="2.5"/><text x="336" y="358" text-anchor="middle" font-family="Yuji Syuku,serif" font-size="32" fill="#FBF7EE">画</text><text x="336" y="394" text-anchor="middle" font-family="Yuji Syuku,serif" font-size="32" fill="#FBF7EE">房</text></g>
+</symbol>
+<symbol id="moonmark" viewBox="0 0 240 240"><path d="M150 34 A88 88 0 1 0 206 150 A70 70 0 1 1 150 34 Z" fill="#F7E8C4"/><path d="M96 176 L144 176 L136 192 L104 192 Z" fill="#F2A93B"/><path d="M120 106 C136 126 140 144 132 158 C128 166 112 166 108 158 C100 144 104 126 120 106 Z" fill="#F2A93B"/><path d="M120 130 C127 140 128 150 124 156 C121 160 119 160 116 156 C112 150 113 140 120 130 Z" fill="#A3302A"/><rect x="108" y="164" width="24" height="12" rx="3" fill="#F7E8C4"/><path d="M188 50 L192 62 L204 66 L192 70 L188 82 L184 70 L172 66 L184 62 Z" fill="#F2A93B"/></symbol>
+<symbol id="sadu" viewBox="0 0 160 16" preserveAspectRatio="none"><rect width="160" height="16" fill="#C8392B"/><rect x="70" width="10" height="16" fill="#141210"/><rect x="80" width="70" height="16" fill="#B8692E"/><rect x="150" width="10" height="16" fill="#141210"/></symbol>
+</defs></svg>
+
+<!-- ================= GATE ================= -->
+<style>
+#gate{position:fixed;inset:0;z-index:50;background:radial-gradient(120% 80% at 50% 100%,#E08B48 0,#9C4E3A 30%,#2A2547 62%,#121630 100%);display:grid;place-items:center;overflow:hidden;transition:opacity .8s,transform 1s cubic-bezier(.7,0,.3,1)}
+#gate.gone{opacity:0;transform:scale(1.6);pointer-events:none}
+#gate .stars{position:absolute;inset:0;background-image:radial-gradient(#F7E8C4 1px,transparent 1.6px),radial-gradient(rgba(247,232,196,.55) 1px,transparent 1.5px);background-size:120px 90px,70px 60px;background-position:0 0,33px 21px;-webkit-mask:linear-gradient(#000,transparent 55%);mask:linear-gradient(#000,transparent 55%)}
+.scene{position:relative;width:min(100vw,128vh,1100px);aspect-ratio:1000/760;margin-top:auto;direction:ltr;perspective:1700px;transform:translateZ(0)}
+.scene>svg.wall{position:absolute;inset:0;width:100%;height:100%}
+.inside{position:absolute;left:38%;top:42.4%;width:24%;height:57.6%;background:radial-gradient(60% 50% at 50% 55%,#FFF6D8 0,#F2A93B 45%,#B8692E 100%);overflow:hidden}
+.inside::before{content:"";position:absolute;left:50%;top:55%;width:260%;aspect-ratio:1;translate:-50% -50%;background:repeating-conic-gradient(rgba(255,250,230,.6) 0 4deg,transparent 4deg 14deg);border-radius:50%;animation:spin 16s linear infinite;will-change:transform}
+@keyframes spin{to{transform:rotate(1turn)}}
+.leaf{position:absolute;top:42.4%;height:57.6%;width:12%;transition:transform 1.6s cubic-bezier(.55,.05,.2,1);will-change:transform;backface-visibility:hidden}
+.leaf svg{width:100%;height:100%;display:block}
+.leaf.l{left:38%;transform-origin:0 50%}.leaf.r{left:50%;transform-origin:100% 50%}
+#gate.knock .leaf{animation:knock .4s 2}
+@keyframes knock{35%{transform:rotateY(-2.5deg)}70%{transform:rotateY(1.5deg)}}
+#gate.open .leaf.l{transform:rotateY(-110deg)}#gate.open .leaf.r{transform:rotateY(110deg)}
+.blast{position:fixed;inset:0;background:radial-gradient(circle at 50% 70%,#FFF8E1 0,#FFE3A0 18%,rgba(242,169,59,.85) 38%,rgba(242,169,59,0) 70%);opacity:0;transform:scale(.25);transform-origin:50% 70%;will-change:transform,opacity;transition:transform .9s cubic-bezier(.6,0,.2,1),opacity .5s;pointer-events:none}
+#gate.blast .blast{opacity:1;transform:scale(2.2)}
+.speed{position:fixed;inset:-20%;background:repeating-conic-gradient(from 0deg at 50% 66%,rgba(20,18,16,.8) 0 .7deg,transparent .7deg 6deg);-webkit-mask:radial-gradient(circle at 50% 66%,transparent 22%,#000 62%);mask:radial-gradient(circle at 50% 66%,transparent 22%,#000 62%);opacity:0;will-change:opacity;pointer-events:none;transition:opacity .25s}
+#gate.blast .speed{opacity:1}#gate.white .speed{opacity:0}
+.flick{animation:flick 2.4s infinite}@keyframes flick{0%,100%{opacity:.9}40%{opacity:.6}45%{opacity:1}70%{opacity:.75}}
+.gtop{position:absolute;top:clamp(16px,5vh,52px);left:0;right:0;text-align:center;color:var(--moon);padding:0 16px;z-index:2;transition:opacity .4s}
+.gtop h1{font-family:var(--hd);font-size:clamp(32px,6vw,64px);text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.gtop p{margin:.3em auto 0;max-width:620px;font-size:clamp(15px,2vw,18px)}
+.langs{display:inline-flex;gap:6px;background:rgba(18,22,48,.6);border:1px solid rgba(247,232,196,.3);border-radius:999px;padding:5px;margin-top:14px}
+.langs button{font:700 15px var(--bd);color:var(--moon);background:none;border:0;border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--moon);color:var(--night)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+.enter{position:absolute;left:50%;bottom:clamp(14px,4vh,40px);transform:translateX(-50%);z-index:3;font:800 18px var(--bd);color:#141210;background:var(--lamp);border:3px solid #141210;border-radius:999px;padding:14px 30px;min-height:50px;cursor:pointer;box-shadow:0 6px 0 #141210;transition:opacity .3s}
+#gate.open .enter,#gate.open .gtop{opacity:0}
+#gate .wf{position:fixed;inset:0;background:#FFFDF6;opacity:0;pointer-events:none;transition:opacity .18s}#gate.white .wf{opacity:1}
+</style>
+<div id="gate" role="dialog" aria-label="GABŌ">
+  <div class="stars"></div>
+  <div class="gtop">
+    <h1 data-t="g1">حيّاك الله في قابو</h1>
+    <p data-t="g2">باب بيت نجدي… وخلفه حكايات الأولين</p>
+    <div class="langs" role="group" aria-label="Language"><button data-l="ar" aria-pressed="true">العربية</button><button data-l="en" aria-pressed="false">English</button><button data-l="ja" aria-pressed="false">日本語</button></div>
+  </div>
+  <div class="scene">
+    <svg class="wall" viewBox="0 0 1000 760" aria-hidden="true">
+      <defs><radialGradient id="lampg"><stop offset="0" stop-color="#FFD98A" stop-opacity=".9"/><stop offset="1" stop-color="#F2A93B" stop-opacity="0"/></radialGradient>
+      <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient></defs>
+      <path d="M0 196 L20 160 L40 196 L60 160 L80 196 L100 160 L120 196 L140 160 L160 196 L180 160 L200 196 L220 160 L240 196 L260 160 L280 196 L300 160 L330 196 V140 L352 98 L374 140 L396 98 L418 140 L440 98 L462 140 L484 98 L506 140 L528 98 L550 140 L572 98 L594 140 L616 98 L638 140 L660 98 L670 140 V196 L700 160 L720 196 L740 160 L760 196 L780 160 L800 196 L820 160 L840 196 L860 160 L880 196 L900 160 L920 196 L940 160 L960 196 L980 160 L1000 196 V760 H0 Z" fill="url(#mudp)"/>
+      <rect x="350" y="268" width="300" height="492" fill="url(#mudp)"/><rect x="350" y="268" width="300" height="492" fill="#fff" opacity=".12"/>
+      <rect x="0" y="704" width="1000" height="56" fill="#8E5C34" opacity=".55"/>
+      <rect x="0" y="196" width="1000" height="564" fill="url(#shade)"/>
+      <g fill="#3A2416"><path d="M90 250 l12 -22 l12 22Z M126 250 l12 -22 l12 22Z M162 250 l12 -22 l12 22Z M198 250 l12 -22 l12 22Z M234 250 l12 -22 l12 22Z M752 250 l12 -22 l12 22Z M788 250 l12 -22 l12 22Z M824 250 l12 -22 l12 22Z M860 250 l12 -22 l12 22Z M896 250 l12 -22 l12 22Z M420 190 l10 -18 l10 18Z M452 190 l10 -18 l10 18Z M484 190 l10 -18 l10 18Z M516 190 l10 -18 l10 18Z M548 190 l10 -18 l10 18Z M580 190 l10 -18 l10 18Z"/></g>
+      <rect x="140" y="204" width="44" height="12" fill="#5A3A22" transform="rotate(8 140 210)"/><rect x="816" y="204" width="44" height="12" fill="#5A3A22" transform="rotate(-8 860 210)"/>
+      <g><rect x="140" y="392" width="78" height="92" fill="#3A2416"/><rect x="146" y="398" width="31" height="80" fill="#6B3E1F"/><rect x="181" y="398" width="31" height="80" fill="#6B3E1F"/><path d="M146 420 h66 M146 450 h66" stroke="#B3332A" stroke-width="4"/><path d="M152 392 l13 -22 l13 22Z M178 392 l13 -22 l13 22Z" fill="#3A2416"/>
+      <rect x="782" y="392" width="78" height="92" fill="#3A2416"/><rect x="788" y="398" width="31" height="80" fill="#6B3E1F"/><rect x="823" y="398" width="31" height="80" fill="#6B3E1F"/><path d="M788 420 h66 M788 450 h66" stroke="#2E4C7A" stroke-width="4"/><path d="M794 392 l13 -22 l13 22Z M820 392 l13 -22 l13 22Z" fill="#3A2416"/></g>
+      <path fill="#EFE6D2" d="M380 296 l12 -20 l12 20Z M410 296 l12 -20 l12 20Z M440 296 l12 -20 l12 20Z M470 296 l12 -20 l12 20Z M500 296 l12 -20 l12 20Z M530 296 l12 -20 l12 20Z M560 296 l12 -20 l12 20Z M590 296 l12 -20 l12 20Z"/>
+      <rect x="338" y="300" width="324" height="24" rx="3" fill="#5A3A22"/><rect x="338" y="300" width="324" height="6" fill="#7A4E2E"/>
+      <rect x="370" y="322" width="10" height="438" fill="#5A3A22"/><rect x="620" y="322" width="10" height="438" fill="#5A3A22"/>
+      <g class="flick"><circle cx="318" cy="420" r="60" fill="url(#lampg)"/><circle cx="682" cy="420" r="60" fill="url(#lampg)"/></g>
+      <path d="M308 398 h20 l-3 34 h-14z M672 398 h20 l-3 34 h-14z" fill="#FFD98A" stroke="#3A2416" stroke-width="3"/><path d="M304 398 h28 l-14 -14z M668 398 h28 l-14 -14z" fill="#3A2416"/>
+      <path d="M0 756 H1000" stroke="#6E4528" stroke-width="8"/>
+    </svg>
+    <div class="inside"></div>
+    <div class="leaf l"><svg viewBox="0 0 120 438" preserveAspectRatio="none" aria-hidden="true"><use href="#leafL"/></svg></div>
+    <div class="leaf r"><svg viewBox="0 0 120 438" preserveAspectRatio="none" aria-hidden="true"><use href="#leafR"/></svg></div>
+  </div>
+  <div class="speed"></div><div class="blast"></div><div class="wf"></div>
+  <button class="enter" id="enter" data-t="g3">افتح الباب</button>
+</div>
+
+<!-- ================= NAV + PAGE WIPE ================= -->
+<style>
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);border-bottom:2px solid var(--ink)}
+nav.top .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:8px max(4vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;font:700 24px var(--hd);color:var(--ink);text-decoration:none}.brand svg{width:46px;height:50px}
+.links{display:flex;flex-wrap:wrap;gap:2px;margin-inline-start:auto}.links a{color:var(--ink);text-decoration:none;font-weight:800;font-size:15px;padding:10px 12px;border-radius:8px;position:relative}
+.links a::after{content:"";position:absolute;inset-inline:12px;bottom:4px;height:3px;background:var(--red);transform:scaleX(0);transition:transform .3s}.links a:hover::after,.links a[aria-current=page]::after{transform:scaleX(1)}
+nav .langs{background:var(--ink);border:0;margin:0}nav .langs button{color:var(--paper);padding:8px 12px;min-height:40px;font-size:14px}nav .langs button[aria-pressed=true]{background:var(--lamp);color:#141210}
+@media(max-width:860px){.links{order:3;width:100%;margin:0;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}nav .langs{margin-inline-start:auto}}
+#wipe{position:fixed;inset:0;z-index:40;pointer-events:none;display:flex;direction:ltr}
+#wipe i{flex:1;background:var(--clay) url(assets/mud.jpg);transition:transform .45s cubic-bezier(.7,0,.3,1);position:relative}
+#wipe i:first-of-type{transform:translateX(-101%);border-right:5px solid var(--ink)}#wipe i:last-of-type{transform:translateX(101%);border-left:5px solid var(--ink)}
+#wipe.shut i{transform:none}
+#wipe b{position:absolute;left:50%;top:50%;translate:-50% -50%;width:120px;height:132px;opacity:0;transition:opacity .2s;z-index:1}#wipe.shut b{opacity:1}
+.sadu-strip{display:block;width:100%;height:16px}
+</style>
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="brand" href="#home"><svg viewBox="0 0 400 440" aria-hidden="true"><use href="#emblem"/></svg><span data-t="name">قابو</span></a>
+  <div class="links"><a href="#home" data-t="n0">الرئيسية</a><a href="#about" data-t="n1">من نحن</a><a href="#games" data-t="n2">ألعابنا</a><a href="#anime" data-t="n3">أنمي ومانجا</a></div>
+  <div class="langs" role="group" aria-label="Language"><button data-l="ar" aria-pressed="true">ع</button><button data-l="en" aria-pressed="false">EN</button><button data-l="ja" aria-pressed="false">日本</button></div>
+</div></nav>
+<div id="wipe" aria-hidden="true"><i></i><i></i><b><svg viewBox="0 0 400 440" width="120" height="132"><use href="#emblem"/></svg></b></div>
+
+<!-- ================= HOME ================= -->
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(90% 70% at 50% 40%,#FBF6EA,var(--paper) 60%,var(--paper2))}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;position:relative;min-height:min(80vh,760px)}
+.emb{position:relative;display:grid;place-items:center}
+.emb .rays{position:absolute;width:140%;aspect-ratio:1;background:repeating-conic-gradient(rgba(184,105,46,.2) 0 5deg,transparent 5deg 15deg);border-radius:50%;-webkit-mask:radial-gradient(circle,#000 18%,transparent 66%);mask:radial-gradient(circle,#000 18%,transparent 66%);animation:spin 50s linear infinite;will-change:transform}
+.emb .halo{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#FFE7A8,rgba(242,169,59,0) 70%);animation:breathe 3.2s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.12);opacity:.75}}
+.emb svg.big{width:min(100%,480px);height:auto;position:relative;filter:drop-shadow(0 22px 26px rgba(20,18,16,.28));animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.seamlt{animation:seam 2.2s ease-in-out infinite}@keyframes seam{50%{opacity:.35}}
+.ring{transform-origin:200px 300px;animation:spin 9s linear infinite}
+.tag{display:inline-block;font-weight:800;font-size:15px;background:var(--ink);color:var(--paper);padding:7px 16px;border-radius:999px}
+.names{display:flex;align-items:center;gap:clamp(14px,3vw,34px);margin:18px 0 6px}
+.names .ar{font:700 clamp(88px,13vw,176px)/1 'Aref Ruqaa',serif}
+.names .side{display:flex;flex-direction:column;gap:8px}.names .en{font:800 clamp(34px,5vw,62px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:.08em;direction:ltr}.names .jp{font:clamp(36px,5vw,62px)/1 'Yuji Syuku',serif;color:var(--red)}
+.slogan{font:700 clamp(26px,3.4vw,40px)/1.3 var(--hd);margin:10px 0}
+.lead{max-width:540px;color:var(--soft)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{font:800 16px var(--bd);text-decoration:none;padding:13px 26px;border-radius:999px;border:2.5px solid var(--ink);min-height:50px;display:inline-flex;align-items:center;transition:transform .2s,box-shadow .2s;cursor:pointer}
+.btn.p{background:var(--red);color:#fff;box-shadow:0 5px 0 var(--ink)}.btn.s{color:var(--ink);background:var(--paper)}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 0 var(--ink)}
+.marq{background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;border-block:3px solid var(--ink);direction:ltr}
+.marq div{display:inline-flex;gap:46px;padding:16px 0;animation:mq 34s linear infinite;font:700 24px var(--hd)}
+.marq span{display:inline-flex;align-items:center;gap:46px}.marq em{font-style:normal;color:var(--lamp)}
+.marq svg{width:46px;height:12px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.worlds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:30px}
+.world{position:relative;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border:2.5px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--paper);box-shadow:0 6px 0 var(--ink);transition:transform .25s cubic-bezier(.2,1.5,.4,1),box-shadow .25s}
+.world:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 14px 0 var(--ink)}
+.world .art{aspect-ratio:1/1;display:grid;place-items:center;border-bottom:2.5px solid var(--ink)}.world .art svg{width:72%;height:72%}
+.world b{font:700 22px var(--hd);padding:8px 14px 0}.world small{padding:0 14px 14px;color:var(--soft);font-size:14px;line-height:1.4}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:3px solid var(--ink);border-radius:22px;overflow:hidden;margin-top:30px;background:var(--night);color:var(--moon);box-shadow:0 8px 0 var(--ink)}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .tx{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;gap:10px;justify-content:center}
+.feat h3{font:400 clamp(44px,6vw,74px)/1.1 'Rakkas',serif}.feat .btn.s{background:var(--moon);align-self:flex-start}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{font-size:13px;font-weight:800;border:2px solid currentColor;border-radius:999px;padding:3px 12px}
+@media(max-width:1000px){.worlds{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.emb{order:-1}.emb svg.big{width:min(76vw,320px)}.worlds{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:1fr}}
+</style>
+<main>
+<section class="page" id="p-home">
+  <header class="band hero">
+    <canvas class="dust" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div>
+        <span class="tag mg" data-t="h0">استوديو ألعاب سعودي للكمبيوتر والواقع الافتراضي</span>
+        <div class="names mg" style="--d:1"><span class="ar">قابو</span><span class="side"><span class="en">GABŌ</span><span class="jp">画房</span></span></div>
+        <p class="slogan mg" style="--d:2" data-t="h1">من المرسم… إلى العالم</p>
+        <p class="lead mg" style="--d:3" data-t="h2">قابو (画房) تعني «المرسم»: 画 رسمة، و房 غرفة. هنا تبدأ كل لعبة كرسمة على ورق، وتنتهي حكاية يلعبها العالم.</p>
+        <div class="btns mg" style="--d:4"><a class="btn p" href="#games" data-t="h3">ادخل عالم الألعاب</a><a class="btn s" href="#about" data-t="h4">من نحن</a></div>
+      </div>
+      <div class="emb"><div class="rays"></div><div class="halo"></div><svg class="big" viewBox="0 0 400 440" role="img" aria-label="شعار قابو: باب نجدي منقوش يتسرب من شقه النور، وفي وسطه زر تشغيل، مع ختم 画房"><use href="#emblem"/></svg></div>
+    </div>
+  </header>
+  <div class="marq" aria-hidden="true"><div><span><em>كان يا ما كان</em><svg><use href="#sadu"/></svg>むかしむかし<svg><use href="#sadu"/></svg><em>Once upon a time</em><svg><use href="#sadu"/></svg>من المرسم إلى العالم<svg><use href="#sadu"/></svg><em>画房から世界へ</em><svg><use href="#sadu"/></svg>From the atelier to the world<svg><use href="#sadu"/></svg></span><span><em>كان يا ما كان</em><svg><use href="#sadu"/></svg>むかしむかし<svg><use href="#sadu"/></svg><em>Once upon a time</em><svg><use href="#sadu"/></svg>من المرسم إلى العالم<svg><use href="#sadu"/></svg><em>画房から世界へ</em><svg><use href="#sadu"/></svg>From the atelier to the world<svg><use href="#sadu"/></svg></span></div></div>
+  <section class="band"><div class="wrap">
+    <h2 class="mg" data-t="w0">عوالمنا</h2>
+    <div class="worlds">
+      <a class="world mg" style="--d:1" href="#kharareef"><div class="art" style="background:#1B2340"><svg viewBox="0 0 240 240"><use href="#moonmark"/></svg></div><b data-t="w1">خراريف</b><small data-t="w1b">ألعاب القصص</small></a>
+      <a class="world mg" style="--d:2" href="#vr"><div class="art" style="background:#2E3A66"><svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="60" cy="56" rx="52" ry="16" fill="none" stroke="#141210" stroke-width="6"/><rect x="18" y="38" width="84" height="44" rx="16" fill="#1D2029" stroke="#0B0C10" stroke-width="4"/><rect x="24" y="42" width="72" height="12" rx="8" fill="#fff" opacity=".12"/><circle cx="32" cy="50" r="4" fill="#33405e"/><circle cx="88" cy="50" r="4" fill="#33405e"/><circle cx="32" cy="72" r="4" fill="#33405e"/><circle cx="88" cy="72" r="4" fill="#33405e"/><path d="M50 82 Q60 72 70 82Z" fill="#2E3A66"/></svg></div><b data-t="w2">الواقع الافتراضي</b><small data-t="w2b">ألعاب VR</small></a>
+      <a class="world mg" style="--d:3" href="#pc"><div class="art" style="background:#0F1A12"><svg viewBox="0 0 120 120" aria-hidden="true" style="shape-rendering:crispEdges"><rect x="14" y="16" width="92" height="70" fill="#D8CFB8" stroke="#000" stroke-width="4"/><rect x="24" y="24" width="72" height="50" fill="#0F3A1C"/><rect x="34" y="34" width="8" height="8" fill="#F2A93B"/><rect x="42" y="42" width="8" height="8" fill="#F2A93B"/><rect x="34" y="50" width="8" height="8" fill="#F2A93B"/><rect x="70" y="38" width="10" height="20" fill="#C8392B"/><rect x="46" y="86" width="28" height="10" fill="#D8CFB8" stroke="#000" stroke-width="4"/><rect x="26" y="96" width="68" height="10" fill="#BDB29A" stroke="#000" stroke-width="4"/></svg></div><b data-t="w3">الكمبيوتر</b><small data-t="w3b">ألعاب PC</small></a>
+      <a class="world mg" style="--d:4" href="#console"><div class="art" style="background:#E8E2D6"><svg viewBox="20 50 580 330" aria-hidden="true"><path d="M120 96 C130 70 190 66 214 92" fill="#2a2a30" stroke="#141210" stroke-width="5"/><path d="M500 96 C490 70 430 66 406 92" fill="#2a2a30" stroke="#141210" stroke-width="5"/><path d="M150 92 C110 92 80 122 70 172 L40 300 C30 352 72 372 102 350 C132 330 160 292 192 272 L428 272 C460 292 488 330 518 350 C548 372 590 352 580 300 L550 172 C540 122 510 92 470 92 C430 84 402 98 380 102 L240 102 C218 98 190 84 150 92 Z" fill="#F1EEE8" stroke="#141210" stroke-width="6" stroke-linejoin="round"/><path d="M60 330 l10 -18 l10 18 l10 -18 l10 18" fill="none" stroke="#B8692E" stroke-width="5" stroke-linejoin="round"/><path d="M520 330 l10 -18 l10 18 l10 -18 l10 18" fill="none" stroke="#B8692E" stroke-width="5" stroke-linejoin="round"/><rect x="248" y="112" width="124" height="70" rx="14" fill="#1d1d22"/><rect x="256" y="118" width="108" height="20" rx="8" fill="#fff" opacity=".06"/><path d="M126 158 h22 v-22 h24 v22 h22 v24 h-22 v22 h-24 v-22 h-22 Z" fill="#2a2a30" stroke="#141210" stroke-width="3" stroke-linejoin="round"/><g class="fb b1"><circle cx="460" cy="132" r="17" fill="#C8392B" stroke="#141210" stroke-width="4"/><circle cx="455" cy="127" r="5" fill="#fff" opacity=".45"/></g><g class="fb b2"><circle cx="496" cy="168" r="17" fill="#F2A93B" stroke="#141210" stroke-width="4"/><circle cx="491" cy="163" r="5" fill="#fff" opacity=".45"/></g><g class="fb b3"><circle cx="460" cy="204" r="17" fill="#2F6B4F" stroke="#141210" stroke-width="4"/><circle cx="455" cy="199" r="5" fill="#fff" opacity=".45"/></g><g class="fb b4"><circle cx="424" cy="168" r="17" fill="#2E4C7A" stroke="#141210" stroke-width="4"/><circle cx="419" cy="163" r="5" fill="#fff" opacity=".45"/></g><circle cx="238" cy="236" r="32" fill="#2a2a30" stroke="#141210" stroke-width="4"/><circle cx="238" cy="236" r="21" fill="#3a3a42"/><circle cx="238" cy="236" r="13" fill="none" stroke="#55555f" stroke-width="2"/><circle cx="382" cy="236" r="32" fill="#2a2a30" stroke="#141210" stroke-width="4"/><circle cx="382" cy="236" r="21" fill="#3a3a42"/><circle cx="382" cy="236" r="13" fill="none" stroke="#55555f" stroke-width="2"/><rect x="290" y="196" width="40" height="7" rx="3.5" fill="#F2A93B"/><rect x="214" y="122" width="14" height="22" rx="5" fill="#2a2a30"/><rect x="392" y="122" width="14" height="22" rx="5" fill="#2a2a30"/></svg></div><b data-t="w4">السوني</b><small data-t="w4b">ألعاب الكونسول</small></a>
+      <a class="world mg" style="--d:5" href="#anime"><div class="art" style="background:#fff"><svg viewBox="0 0 300 220" aria-hidden="true"><defs><radialGradient id="irm" cx=".45" cy=".35"><stop offset="0" stop-color="#FFE7A8"/><stop offset=".45" stop-color="#F2A93B"/><stop offset=".8" stop-color="#B8692E"/><stop offset="1" stop-color="#5A2E14"/></radialGradient></defs><path d="M40 40 Q150 -4 262 46" fill="none" stroke="#141210" stroke-width="9" stroke-linecap="round"/><g class="blinker"><clipPath id="ecm"><path d="M30 118 Q150 30 272 112 Q150 196 30 118 Z"/></clipPath><path d="M30 118 Q150 30 272 112 Q150 196 30 118 Z" fill="#FBF7EE"/><g clip-path="url(#ecm)"><ellipse cx="150" cy="116" rx="52" ry="62" fill="url(#irm)" stroke="#141210" stroke-width="5"/><ellipse cx="150" cy="124" rx="22" ry="28" fill="#141210"/><path d="M112 140 Q150 168 188 140" fill="none" stroke="#FFE7A8" stroke-width="4" opacity=".7"/><ellipse cx="170" cy="96" rx="14" ry="10" fill="#fff"/><circle cx="130" cy="136" r="6" fill="#fff"/></g><path d="M22 122 Q140 18 280 104 L290 92 M268 98 L284 78 M254 90 L266 70" fill="none" stroke="#141210" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 150 Q150 196 250 140" fill="none" stroke="#141210" stroke-width="4" stroke-linecap="round"/></g></svg></div><b data-t="w5">أنمي ومانجا</b><small data-t="w5b">أسلوبنا في الرسم</small></a>
+    </div>
+    <div class="feat mg">
+      <img src="assets/elders-tale.jpg" alt="رسمة أنمي: جد يحكي للأطفال في مجلس نجدي بالليل" loading="lazy">
+      <div class="tx"><span class="chips"><span data-t="f0">أول ألعابنا</span><span>PC</span><span>VR</span></span><h3>ماكر الشياهيين</h3><p data-t="t1b">سعد يدخل كهف ماكر الشياهيين يدوّر خويه المفقود، ومعه رفيقه الصقر طول الرحلة.</p><a class="btn s" href="#kharareef" data-t="f1">اقرأ الحكاية</a></div>
+    </div>
+  </div></section>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<style>
+.ahero{background:var(--ink);color:var(--paper);text-align:center;overflow:hidden;position:relative}
+.ahero .eq{display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,34px);flex-wrap:wrap;margin:26px 0 10px;direction:ltr}
+.eq .k{display:flex;flex-direction:column;align-items:center;gap:6px}
+.eq .k b{font:400 clamp(70px,11vw,150px)/1 'Yuji Syuku',serif}.eq .k small{font:800 16px var(--bd);color:var(--lamp)}
+.eq .op{font:800 clamp(34px,5vw,60px) var(--bd);color:var(--clay)}
+.eq .res b{font:700 clamp(80px,12vw,160px)/1 'Aref Ruqaa',serif;color:var(--lamp)}
+.eq>*{opacity:0;transform:translateY(40px) scale(.6) rotate(-6deg)}
+.on .eq>*{animation:pop .7s cubic-bezier(.2,1.6,.4,1) forwards}
+.on .eq>*:nth-child(2){animation-delay:.25s}.on .eq>*:nth-child(3){animation-delay:.5s}.on .eq>*:nth-child(4){animation-delay:.75s}.on .eq>*:nth-child(5){animation-delay:1.05s}
+@keyframes pop{to{opacity:1;transform:none}}
+.ahero p{max-width:640px;margin:10px auto 0;color:#D9CFBD}
+.story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,70px);align-items:center}
+.story p{max-width:60ch}
+.quote{position:relative;display:flex;align-items:center;gap:20px;border:3px solid var(--ink);border-radius:20px;padding:28px;background:var(--paper2);box-shadow:0 8px 0 var(--ink)}
+.quote q{flex:1;font:700 clamp(26px,3.2vw,38px)/1.45 var(--hd);quotes:none;display:block}
+.quote .seal{position:static;flex:none;width:58px;height:72px;background:var(--red);border-radius:6px;color:#FBF7EE;font:24px/1.1 'Yuji Syuku',serif;writing-mode:vertical-rl;display:grid;place-items:center;box-shadow:inset 0 0 0 4px var(--red),inset 0 0 0 6px #FBF7EE;transform:rotate(-8deg)}
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.pil{border:2.5px solid var(--ink);border-radius:20px;padding:24px 22px;background:var(--paper);box-shadow:0 6px 0 var(--ink);display:flex;flex-direction:column;gap:8px;transition:transform .3s cubic-bezier(.2,1.5,.4,1)}
+.pil:hover{transform:translateY(-6px)}
+.pil svg{width:120px;height:120px;filter:drop-shadow(0 5px 0 #141210);transition:transform .4s cubic-bezier(.2,1.6,.4,1)}.pil:hover svg{transform:rotate(-4deg) scale(1.06)}.pil h3{font-size:clamp(26px,2.6vw,32px)}.pil .k{font:22px 'Yuji Syuku',serif;color:var(--red)}
+.pil svg .dr{stroke-dasharray:400;stroke-dashoffset:400}.pil.in svg .dr{animation:draw 1.6s .3s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}
+.phr{background:var(--clay);border-block:3px solid var(--ink)}
+.phr .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.phr figure{margin:0;background:var(--paper);border:3px solid var(--ink);border-radius:18px;padding:26px 24px;box-shadow:0 6px 0 var(--ink)}
+.phr blockquote{margin:0;font:700 clamp(24px,2.6vw,32px)/1.35 var(--hd)}.phr figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
+@media(max-width:1000px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.story,.phr .row{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}}
+</style>
+<section class="page" id="p-about">
+  <header class="band ahero">
+    <h2 class="mg" data-t="a0">من نحن</h2>
+    <div class="eq" aria-label="画 + 房 = قابو">
+      <div class="k"><b>画</b><small data-t="a3">رسمة</small></div><span class="op">+</span>
+      <div class="k"><b>房</b><small data-t="a4">غرفة</small></div><span class="op">=</span>
+      <div class="k res"><b>قابو</b><small data-t="a5">مرسم · GABŌ</small></div>
+    </div>
+    <p class="mg" data-t="a6">اسمنا هو معنانا: غرفة نرسم فيها الحكاية قبل ما نبرمجها.</p>
+  </header>
+  <section class="band"><div class="wrap story">
+    <div class="mg"><h2 data-t="a7">مرسم سعودي… يصنع عوالم</h2><p data-t="a1">قابو استوديو ألعاب سعودي مستقل يصنع ألعاب الكمبيوتر والواقع الافتراضي. نرسم كل شيء بأيدينا أولًا: الشخصيات، والعوالم، والمشاهد، ثم نحوّلها إلى ألعاب تُلعب.</p><p data-t="a2">نؤمن أن حكايات أجدادنا تستاهل يعيشها العالم كله، بروح الأنمي وبهوية سعودية واضحة.</p></div>
+    <figure class="quote mg" style="--d:2;margin:0"><q data-t="q1">كل لعبة عندنا تبدأ برسمة… وتنتهي حكاية.</q><span class="seal" aria-hidden="true">画房</span></figure>
+  </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <h2 class="mg" data-t="m0">رسالتنا ورؤيتنا وهدفنا</h2>
+    <div class="pillars">
+      <article class="pil mg" style="--d:1"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><radialGradient id="lg1"><stop offset="0" stop-color="#FFE7A8"/><stop offset=".5" stop-color="#F2A93B" stop-opacity=".5"/><stop offset="1" stop-color="#F2A93B" stop-opacity="0"/></radialGradient></defs>
+<rect x="3" y="3" width="114" height="114" rx="24" fill="#1B2340" stroke="#141210" stroke-width="4"/>
+<path d="M14 26 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2z M30 14 l1.5 3.5 l3.5 1.5 l-3.5 1.5 l-1.5 3.5 l-1.5 -3.5 l-3.5 -1.5 l3.5 -1.5z" fill="#F7E8C4"/>
+<circle cx="94" cy="52" r="34" fill="url(#lg1)"/>
+<path d="M94 72 C104 60 104 46 94 30 C84 46 84 60 94 72Z" fill="#F2A93B" stroke="#141210" stroke-width="3"/><path d="M94 68 C99 60 99 52 94 44 C89 52 89 60 94 68Z" fill="#C8392B"/>
+<path d="M22 80 C30 96 66 102 88 90 L102 80 C96 76 90 78 84 80 C68 86 42 86 28 78 Z" fill="#D9A23E" stroke="#141210" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M30 84 C46 90 64 90 80 86" fill="none" stroke="#FFE7A8" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<path d="M26 80 C10 78 10 62 24 62 C30 62 32 68 30 72" fill="none" stroke="#141210" stroke-width="5" stroke-linecap="round"/>
+<path d="M50 94 L46 104 H74 L70 94" fill="#B8692E" stroke="#141210" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M50 74 l6 -8 l6 8 l6 -8 l6 8" fill="none" stroke="#C8392B" stroke-width="3" stroke-linejoin="round"/></svg><span class="k">使命</span><h3 data-t="m1">الرسالة</h3><p data-t="m1b">ننقل سوالف الأولين وحكايات المجالس إلى ألعاب تُرسم باليد وتُلعب في كل مكان.</p></article>
+      <article class="pil mg" style="--d:2"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="fsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E4C7A"/><stop offset="1" stop-color="#1B2340"/></linearGradient></defs>
+<rect x="3" y="3" width="114" height="114" rx="24" fill="url(#fsk)" stroke="#141210" stroke-width="4"/>
+<path d="M28 114 C20 76 30 42 60 30 C80 22 98 30 104 46 L111 52 C114 58 110 64 104 64 L96 63 C92 74 84 80 74 82 C70 94 72 104 80 114 Z" fill="#7A4A28" stroke="#141210" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M104 46 C116 48 120 60 113 72 L104 63 Z" fill="#F2A93B" stroke="#141210" stroke-width="3" stroke-linejoin="round"/><path d="M104 46 L108 50" stroke="#141210" stroke-width="2"/>
+<path d="M56 60 C70 56 82 62 86 76 C76 84 64 84 54 78 Z" fill="#F7E8C4"/>
+<path d="M76 56 C71 70 72 82 78 94 C85 82 86 68 83 56 Z" fill="#141210"/>
+<circle cx="82" cy="47" r="10" fill="#F2A93B" stroke="#141210" stroke-width="3.5"/><circle cx="83" cy="48" r="5" fill="#141210"/><circle cx="86" cy="44" r="2.4" fill="#fff"/>
+<path d="M44 44 l5 4 M50 38 l5 4 M40 54 l5 4 M58 34 l4 4" stroke="#C99A6B" stroke-width="3" stroke-linecap="round"/>
+<path d="M98 18 l2.5 6 l6 2.5 l-6 2.5 l-2.5 6 l-2.5 -6 l-6 -2.5 l6 -2.5z" fill="#F2A93B"/>
+<path d="M14 30 Q24 22 34 30" fill="none" stroke="#F7E8C4" stroke-width="2" opacity=".5"/></svg><span class="k">夢</span><h3 data-t="m2">الرؤية</h3><p data-t="m2b">أن يعرف العالم كله استوديو سعودي اسمه قابو، وأن نرفع حضور السوق السعودي في صناعة الألعاب.</p></article>
+      <article class="pil mg" style="--d:3"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="3" y="3" width="114" height="114" rx="24" fill="#F7E8C4" stroke="#141210" stroke-width="4"/>
+<path d="M10 50 l6 -10 l6 10 l6 -10 l6 10 l6 -10 l6 10 V106 H10 Z" fill="url(#mudp)" stroke="#141210" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="18" y="66" width="24" height="40" fill="#FFE7A8" stroke="#141210" stroke-width="3"/>
+<path d="M18 66 L11 70 L11 108 L18 106Z M42 66 L49 70 L49 108 L42 106Z" fill="#B3332A" stroke="#141210" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M24 76 l6 -8 l6 8" fill="#F2A93B"/>
+<path d="M44 100 C66 100 64 66 78 60" fill="none" stroke="#C8392B" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+<circle cx="90" cy="40" r="22" fill="#2E4C7A" stroke="#141210" stroke-width="3.5"/>
+<path d="M78 30 C84 26 90 30 88 36 C86 42 80 40 78 46 Z M94 46 C100 42 106 46 104 52 C100 58 94 56 92 52Z M92 22 C96 20 102 24 100 28 C96 30 94 26 92 22Z" fill="#2F6B4F"/>
+<path d="M68 40 H112 M90 18 C80 28 80 52 90 62 C100 52 100 28 90 18" fill="none" stroke="#F7E8C4" stroke-width="2" opacity=".8"/>
+<path d="M74 54 l9 2 l-3 8" fill="none" stroke="#C8392B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M104 80 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2z" fill="#F2A93B"/></svg><span class="k">目標</span><h3 data-t="m4">الهدف</h3><p data-t="m4b">نوصل «ماكر الشياهيين» للعالم، ونبني اسم قابو كاستوديو سعودي يعرفه كل لاعب، ونساهم في نمو سوق الألعاب السعودي.</p></article>
+      <article class="pil mg" style="--d:4"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="3" y="3" width="114" height="114" rx="24" fill="#EBE1CF" stroke="#141210" stroke-width="4"/><path d="M16 98 v8 M16 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M23 98 v8 M23 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M30 98 v8 M30 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M37 98 v8 M37 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M44 98 v8 M44 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M51 98 v8 M51 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M58 98 v8 M58 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M65 98 v8 M65 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M72 98 v8 M72 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M79 98 v8 M79 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M86 98 v8 M86 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M93 98 v8 M93 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M100 98 v8 M100 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/><path d="M107 98 v8 M107 22 v-8" stroke="#B8692E" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="12" y="22" width="96" height="76" fill="#F7E8C4" stroke="#141210" stroke-width="3.5"/>
+<rect x="12" y="22" width="96" height="14" fill="#C8392B"/><path d="M12 36 h96" stroke="#141210" stroke-width="2"/>
+<rect x="12" y="40" width="96" height="4" fill="#141210"/><rect x="12" y="54" width="96" height="12" fill="#B8692E"/><path d="M16 66 l5.5 -12 l5.5 12Z" fill="#141210"/><path d="M27 66 l5.5 -12 l5.5 12Z" fill="#F7E8C4"/><path d="M38 66 l5.5 -12 l5.5 12Z" fill="#141210"/><path d="M49 66 l5.5 -12 l5.5 12Z" fill="#F7E8C4"/><path d="M60 66 l5.5 -12 l5.5 12Z" fill="#141210"/><path d="M71 66 l5.5 -12 l5.5 12Z" fill="#F7E8C4"/><path d="M82 66 l5.5 -12 l5.5 12Z" fill="#141210"/><path d="M93 66 l5.5 -12 l5.5 12Z" fill="#F7E8C4"/>
+<path d="M22 72 l8 8 l-8 8 l-8 -8Z" fill="#C8392B" stroke="#141210" stroke-width="2"/><circle cx="22" cy="80" r="2.4" fill="#F7E8C4"/><path d="M41 72 l8 8 l-8 8 l-8 -8Z" fill="#C8392B" stroke="#141210" stroke-width="2"/><circle cx="41" cy="80" r="2.4" fill="#F7E8C4"/><path d="M60 72 l8 8 l-8 8 l-8 -8Z" fill="#C8392B" stroke="#141210" stroke-width="2"/><circle cx="60" cy="80" r="2.4" fill="#F7E8C4"/><path d="M79 72 l8 8 l-8 8 l-8 -8Z" fill="#C8392B" stroke="#141210" stroke-width="2"/><circle cx="79" cy="80" r="2.4" fill="#F7E8C4"/><path d="M98 72 l8 8 l-8 8 l-8 -8Z" fill="#C8392B" stroke="#141210" stroke-width="2"/><circle cx="98" cy="80" r="2.4" fill="#F7E8C4"/><rect x="12" y="90" width="96" height="8" fill="#141210"/><path d="M12 47 h96" stroke="#2F6B4F" stroke-width="3"/>
+<rect x="12" y="22" width="96" height="76" fill="none" stroke="#141210" stroke-width="3.5"/></svg><span class="k">心</span><h3 data-t="m3">قيمنا</h3><p data-t="m3b">الأصالة في كل تفصيلة، والحِرفة في كل إطار، والمتعة في كل لعبة تلعبها مع من تحب.</p></article>
+    </div>
+  </div></section>
+  <section class="band phr"><div class="wrap"><div class="row">
+    <figure class="mg" style="--d:1"><blockquote data-t="q2">كل سالفة من الأولين… مغامرة تنتظرك.</blockquote><figcaption>昔話のひとつひとつが、きみを待つ冒険。</figcaption></figure>
+    <figure class="mg" style="--d:2"><blockquote data-t="q3">الباب النجدي يفتح… والعالم يدخل.</blockquote><figcaption>扉が開けば、世界が入ってくる。</figcaption></figure>
+    <figure class="mg" style="--d:3"><blockquote data-t="q4">من نجد… إلى كل شاشة.</blockquote><figcaption>ナジュドから、すべての画面へ。</figcaption></figure>
+  </div></div></section>
+</section>
+
+<!-- ================= GAMES HUB: arcade ================= -->
+<style>
+.hub{background:#0B0A10;color:#F5EFE3;position:relative;overflow:hidden}
+.hub::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(200,57,43,.12) 1px,transparent 1px) 0 0/100% 40px,linear-gradient(90deg,rgba(200,57,43,.12) 1px,transparent 1px) 0 0/40px 100%;transform:perspective(500px) rotateX(60deg) translateY(30%);transform-origin:bottom;animation:grid 3s linear infinite}
+@keyframes grid{to{background-position:0 40px,0 0}}
+.cab{position:relative;max-width:900px;margin:0 auto;background:linear-gradient(#2A1E18,#141210);border:5px solid #000;border-radius:30px 30px 18px 18px;padding:18px clamp(12px,3vw,34px) 26px;box-shadow:0 0 0 5px var(--clay),0 30px 80px rgba(0,0,0,.6)}
+.cab .mq{background:var(--clay) url(assets/mud.jpg);border:4px solid #000;border-radius:14px;text-align:center;padding:10px;font:22px 'Press Start 2P',monospace;color:#141210;letter-spacing:2px;text-shadow:2px 2px 0 #F2A93B;direction:ltr}
+.crt{position:relative;margin-top:16px;border-radius:26px/22px;background:#09140C;border:10px solid #000;box-shadow:inset 0 0 60px rgba(0,0,0,.9),inset 0 0 0 2px #1d2a20;overflow:hidden;padding:clamp(16px,3vw,30px);outline:none}
+.crt::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(rgba(0,0,0,.28) 0 2px,transparent 2px 4px);pointer-events:none;animation:flickr .15s steps(2) infinite}
+@keyframes flickr{50%{opacity:.85}}
+.crt:focus-visible{box-shadow:inset 0 0 60px rgba(0,0,0,.9),0 0 0 4px var(--lamp)}
+.crt h2{font:clamp(18px,2.6vw,28px)/1.5 'Press Start 2P','DotGothic16',var(--bd);color:var(--lamp);text-align:center;text-shadow:3px 3px 0 #C8392B}
+html[lang=ar] .crt h2{font:800 clamp(28px,4vw,42px)/1.3 var(--bd)}html[lang=ja] .crt h2{font-family:'DotGothic16',sans-serif}
+.menu{list-style:none;padding:0;margin:20px auto 0;max-width:620px;display:grid;gap:10px}
+.menu a{display:flex;align-items:center;gap:16px;padding:12px 16px;color:#B9F5C2;text-decoration:none;border:3px solid transparent;font:800 clamp(18px,2.2vw,24px) var(--bd);border-radius:6px;position:relative}
+html[lang=ja] .menu a{font-family:'DotGothic16',sans-serif}html[lang=en] .menu a{font:clamp(12px,1.6vw,16px)/1.6 'Press Start 2P',monospace}
+.menu a svg{width:46px;height:46px;flex:none;shape-rendering:crispEdges}
+.menu a .cur{width:16px;height:20px;background:var(--lamp);clip-path:polygon(0 0,100% 50%,0 100%);opacity:0;flex:none}
+html[dir=rtl] .menu a .cur{clip-path:polygon(100% 0,0 50%,100% 100%)}
+.menu a.sel{border-color:var(--lamp);background:rgba(242,169,59,.1);color:#FFF3C9}.menu a.sel .cur{opacity:1;animation:blink .6s steps(2) infinite}
+.menu a small{display:block;font:600 13px var(--bd);color:#7FC58C;letter-spacing:0}
+@keyframes blink{50%{opacity:0}}
+.coin{display:flex;justify-content:space-between;margin-top:18px;font:11px 'Press Start 2P',monospace;color:#7FC58C;direction:ltr;gap:10px;flex-wrap:wrap}.coin .b{animation:blink 1s steps(2) infinite;color:var(--lamp)}
+.ctrl{display:flex;justify-content:center;align-items:center;gap:clamp(30px,8vw,90px);margin-top:20px;direction:ltr}
+.joy{width:110px;height:110px;position:relative;border:0;background:none;cursor:pointer;padding:0}
+.joy .base{position:absolute;inset:30% 8% 0;background:#141210;border-radius:50%;border:4px solid #000;box-shadow:0 0 0 4px var(--clay)}
+.joy .stick{position:absolute;left:44%;bottom:28%;width:12%;height:54%;background:#3a3a3a;border-radius:6px;transform-origin:50% 100%;transition:transform .12s}
+.joy .ball{position:absolute;left:28%;top:0;width:44%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9d8f,#C8392B 55%,#7a1d14);transition:transform .12s}
+.joy.up .stick,.joy.up .ball{transform:translateY(-6px)}.joy.dn .stick{transform:rotate(0) scaleY(.85)}.joy.dn .ball{transform:translateY(10px)}
+.abtn{width:64px;height:64px;border-radius:50%;border:5px solid #000;cursor:pointer;background:radial-gradient(circle at 35% 30%,#ffe2a1,#F2A93B 55%,#a3661a);box-shadow:0 6px 0 #000;font:12px 'Press Start 2P',monospace;color:#141210}
+.abtn:active{transform:translateY(5px);box-shadow:0 1px 0 #000}
+.ctrl small{display:block;text-align:center;color:#C9BEAC;font:11px 'Press Start 2P',monospace;margin-top:6px}
+.sofar{max-width:900px;margin:40px auto 0;position:relative}
+.sofar h3{font-size:clamp(28px,3vw,36px);color:#F5EFE3}
+.game{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px;align-items:center;margin-top:14px;border:3px solid var(--clay);border-radius:16px;overflow:hidden;background:#1A1612}
+.game img{width:100%;height:100%;object-fit:cover;min-height:180px;display:block}.game .tx{padding:18px 20px}.game h4{font:400 clamp(32px,4vw,44px)/1.15 'Rakkas',serif;color:var(--moon)}
+@media(max-width:600px){.game{grid-template-columns:1fr}.game img{max-height:220px}}
+</style>
+<section class="page" id="p-games">
+  <section class="band hub"><div class="wrap" style="position:relative">
+    <div class="cab mg">
+      <div class="mq">GABŌ ARCADE · 画房</div>
+      <div class="crt" id="crt" tabindex="0" aria-label="Game worlds menu">
+        <h2 data-t="gh">اختر عالمك</h2>
+        <ul class="menu" id="menu">
+          <li><a href="#kharareef" class="sel"><span class="cur"></span><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="4" y="0" width="1" height="1" fill="#F7E8C4"/><rect x="5" y="0" width="1" height="1" fill="#F7E8C4"/><rect x="6" y="0" width="1" height="1" fill="#F7E8C4"/><rect x="7" y="0" width="1" height="1" fill="#F7E8C4"/><rect x="2" y="1" width="1" height="1" fill="#F7E8C4"/><rect x="3" y="1" width="1" height="1" fill="#F7E8C4"/><rect x="4" y="1" width="1" height="1" fill="#F7E8C4"/><rect x="1" y="2" width="1" height="1" fill="#F7E8C4"/><rect x="2" y="2" width="1" height="1" fill="#F7E8C4"/><rect x="3" y="2" width="1" height="1" fill="#F7E8C4"/><rect x="1" y="3" width="1" height="1" fill="#F7E8C4"/><rect x="2" y="3" width="1" height="1" fill="#F7E8C4"/><rect x="7" y="3" width="1" height="1" fill="#F2A93B"/><rect x="0" y="4" width="1" height="1" fill="#F7E8C4"/><rect x="1" y="4" width="1" height="1" fill="#F7E8C4"/><rect x="6" y="4" width="1" height="1" fill="#F2A93B"/><rect x="7" y="4" width="1" height="1" fill="#F2A93B"/><rect x="8" y="4" width="1" height="1" fill="#F2A93B"/><rect x="0" y="5" width="1" height="1" fill="#F7E8C4"/><rect x="1" y="5" width="1" height="1" fill="#F7E8C4"/><rect x="6" y="5" width="1" height="1" fill="#F2A93B"/><rect x="7" y="5" width="1" height="1" fill="#C8392B"/><rect x="8" y="5" width="1" height="1" fill="#F2A93B"/><rect x="0" y="6" width="1" height="1" fill="#F7E8C4"/><rect x="1" y="6" width="1" height="1" fill="#F7E8C4"/><rect x="6" y="6" width="1" height="1" fill="#F2A93B"/><rect x="7" y="6" width="1" height="1" fill="#F2A93B"/><rect x="8" y="6" width="1" height="1" fill="#F2A93B"/><rect x="0" y="7" width="1" height="1" fill="#F7E8C4"/><rect x="1" y="7" width="1" height="1" fill="#F7E8C4"/><rect x="7" y="7" width="1" height="1" fill="#F2A93B"/><rect x="1" y="8" width="1" height="1" fill="#F7E8C4"/><rect x="2" y="8" width="1" height="1" fill="#F7E8C4"/><rect x="5" y="8" width="1" height="1" fill="#B8692E"/><rect x="6" y="8" width="1" height="1" fill="#B8692E"/><rect x="7" y="8" width="1" height="1" fill="#B8692E"/><rect x="8" y="8" width="1" height="1" fill="#B8692E"/><rect x="9" y="8" width="1" height="1" fill="#B8692E"/><rect x="1" y="9" width="1" height="1" fill="#F7E8C4"/><rect x="2" y="9" width="1" height="1" fill="#F7E8C4"/><rect x="3" y="9" width="1" height="1" fill="#F7E8C4"/><rect x="6" y="9" width="1" height="1" fill="#B8692E"/><rect x="7" y="9" width="1" height="1" fill="#B8692E"/><rect x="8" y="9" width="1" height="1" fill="#B8692E"/><rect x="2" y="10" width="1" height="1" fill="#F7E8C4"/><rect x="3" y="10" width="1" height="1" fill="#F7E8C4"/><rect x="4" y="10" width="1" height="1" fill="#F7E8C4"/><rect x="4" y="11" width="1" height="1" fill="#F7E8C4"/><rect x="5" y="11" width="1" height="1" fill="#F7E8C4"/><rect x="6" y="11" width="1" height="1" fill="#F7E8C4"/><rect x="7" y="11" width="1" height="1" fill="#F7E8C4"/></svg><span><span data-t="w1">خراريف</span><small data-t="w1b">ألعاب القصص</small></span></a></li>
+          <li><a href="#vr"><span class="cur"></span><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1" width="1" height="1" fill="#7FC58C"/><rect x="3" y="1" width="1" height="1" fill="#7FC58C"/><rect x="4" y="1" width="1" height="1" fill="#7FC58C"/><rect x="5" y="1" width="1" height="1" fill="#7FC58C"/><rect x="6" y="1" width="1" height="1" fill="#7FC58C"/><rect x="7" y="1" width="1" height="1" fill="#7FC58C"/><rect x="8" y="1" width="1" height="1" fill="#7FC58C"/><rect x="9" y="1" width="1" height="1" fill="#7FC58C"/><rect x="1" y="2" width="1" height="1" fill="#7FC58C"/><rect x="10" y="2" width="1" height="1" fill="#7FC58C"/><rect x="0" y="3" width="1" height="1" fill="#7FC58C"/><rect x="1" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="2" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="3" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="4" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="5" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="6" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="7" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="8" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="9" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="10" y="3" width="1" height="1" fill="#B9F5C2"/><rect x="11" y="3" width="1" height="1" fill="#7FC58C"/><rect x="0" y="4" width="1" height="1" fill="#B9F5C2"/><rect x="1" y="4" width="1" height="1" fill="#1D2029"/><rect x="2" y="4" width="1" height="1" fill="#1D2029"/><rect x="3" y="4" width="1" height="1" fill="#1D2029"/><rect x="4" y="4" width="1" height="1" fill="#1D2029"/><rect x="5" y="4" width="1" height="1" fill="#1D2029"/><rect x="6" y="4" width="1" height="1" fill="#1D2029"/><rect x="7" y="4" width="1" height="1" fill="#1D2029"/><rect x="8" y="4" width="1" height="1" fill="#1D2029"/><rect x="9" y="4" width="1" height="1" fill="#1D2029"/><rect x="10" y="4" width="1" height="1" fill="#1D2029"/><rect x="11" y="4" width="1" height="1" fill="#B9F5C2"/><rect x="0" y="5" width="1" height="1" fill="#B9F5C2"/><rect x="1" y="5" width="1" height="1" fill="#1D2029"/><rect x="2" y="5" width="1" height="1" fill="#5aa0ff"/><rect x="3" y="5" width="1" height="1" fill="#1D2029"/><rect x="4" y="5" width="1" height="1" fill="#1D2029"/><rect x="5" y="5" width="1" height="1" fill="#1D2029"/><rect x="6" y="5" width="1" height="1" fill="#1D2029"/><rect x="7" y="5" width="1" height="1" fill="#1D2029"/><rect x="8" y="5" width="1" height="1" fill="#1D2029"/><rect x="9" y="5" width="1" height="1" fill="#5aa0ff"/><rect x="10" y="5" width="1" height="1" fill="#1D2029"/><rect x="11" y="5" width="1" height="1" fill="#B9F5C2"/><rect x="0" y="6" width="1" height="1" fill="#B9F5C2"/><rect x="1" y="6" width="1" height="1" fill="#1D2029"/><rect x="2" y="6" width="1" height="1" fill="#1D2029"/><rect x="3" y="6" width="1" height="1" fill="#1D2029"/><rect x="4" y="6" width="1" height="1" fill="#1D2029"/><rect x="5" y="6" width="1" height="1" fill="#1D2029"/><rect x="6" y="6" width="1" height="1" fill="#1D2029"/><rect x="7" y="6" width="1" height="1" fill="#1D2029"/><rect x="8" y="6" width="1" height="1" fill="#1D2029"/><rect x="9" y="6" width="1" height="1" fill="#1D2029"/><rect x="10" y="6" width="1" height="1" fill="#1D2029"/><rect x="11" y="6" width="1" height="1" fill="#B9F5C2"/><rect x="0" y="7" width="1" height="1" fill="#B9F5C2"/><rect x="1" y="7" width="1" height="1" fill="#1D2029"/><rect x="2" y="7" width="1" height="1" fill="#5aa0ff"/><rect x="3" y="7" width="1" height="1" fill="#1D2029"/><rect x="4" y="7" width="1" height="1" fill="#1D2029"/><rect x="5" y="7" width="1" height="1" fill="#1D2029"/><rect x="6" y="7" width="1" height="1" fill="#1D2029"/><rect x="7" y="7" width="1" height="1" fill="#1D2029"/><rect x="8" y="7" width="1" height="1" fill="#1D2029"/><rect x="9" y="7" width="1" height="1" fill="#5aa0ff"/><rect x="10" y="7" width="1" height="1" fill="#1D2029"/><rect x="11" y="7" width="1" height="1" fill="#B9F5C2"/><rect x="0" y="8" width="1" height="1" fill="#B9F5C2"/><rect x="1" y="8" width="1" height="1" fill="#1D2029"/><rect x="2" y="8" width="1" height="1" fill="#1D2029"/><rect x="3" y="8" width="1" height="1" fill="#1D2029"/><rect x="4" y="8" width="1" height="1" fill="#1D2029"/><rect x="5" y="8" width="1" height="1" fill="#1D2029"/><rect x="6" y="8" width="1" height="1" fill="#1D2029"/><rect x="7" y="8" width="1" height="1" fill="#1D2029"/><rect x="8" y="8" width="1" height="1" fill="#1D2029"/><rect x="9" y="8" width="1" height="1" fill="#1D2029"/><rect x="10" y="8" width="1" height="1" fill="#1D2029"/><rect x="11" y="8" width="1" height="1" fill="#B9F5C2"/><rect x="1" y="9" width="1" height="1" fill="#B9F5C2"/><rect x="2" y="9" width="1" height="1" fill="#1D2029"/><rect x="3" y="9" width="1" height="1" fill="#1D2029"/><rect x="4" y="9" width="1" height="1" fill="#1D2029"/><rect x="5" y="9" width="1" height="1" fill="#B9F5C2"/><rect x="6" y="9" width="1" height="1" fill="#B9F5C2"/><rect x="7" y="9" width="1" height="1" fill="#1D2029"/><rect x="8" y="9" width="1" height="1" fill="#1D2029"/><rect x="9" y="9" width="1" height="1" fill="#1D2029"/><rect x="10" y="9" width="1" height="1" fill="#B9F5C2"/><rect x="2" y="10" width="1" height="1" fill="#B9F5C2"/><rect x="3" y="10" width="1" height="1" fill="#B9F5C2"/><rect x="4" y="10" width="1" height="1" fill="#B9F5C2"/><rect x="7" y="10" width="1" height="1" fill="#B9F5C2"/><rect x="8" y="10" width="1" height="1" fill="#B9F5C2"/><rect x="9" y="10" width="1" height="1" fill="#B9F5C2"/></svg><span><span data-t="w2">الواقع الافتراضي</span><small data-t="w2b">ألعاب VR</small></span></a></li>
+          <li><a href="#pc"><span class="cur"></span><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="0" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="2" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="3" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="4" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="5" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="6" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="7" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="8" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="9" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="10" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="11" y="0" width="1" height="1" fill="#D8CFB8"/><rect x="0" y="1" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="2" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="3" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="4" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="5" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="6" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="7" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="8" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="9" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="10" y="1" width="1" height="1" fill="#3a3a3a"/><rect x="11" y="1" width="1" height="1" fill="#D8CFB8"/><rect x="0" y="2" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="2" width="1" height="1" fill="#3a3a3a"/><rect x="2" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="3" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="4" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="5" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="6" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="7" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="8" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="9" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="10" y="2" width="1" height="1" fill="#0F3A1C"/><rect x="11" y="2" width="1" height="1" fill="#D8CFB8"/><rect x="0" y="3" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="3" width="1" height="1" fill="#3a3a3a"/><rect x="2" y="3" width="1" height="1" fill="#0F3A1C"/><rect x="4" y="3" width="1" height="1" fill="#F2A93B"/><rect x="7" y="3" width="1" height="1" fill="#C8392B"/><rect x="10" y="3" width="1" height="1" fill="#0F3A1C"/><rect x="11" y="3" width="1" height="1" fill="#D8CFB8"/><rect x="0" y="4" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="4" width="1" height="1" fill="#3a3a3a"/><rect x="2" y="4" width="1" height="1" fill="#0F3A1C"/><rect x="4" y="4" width="1" height="1" fill="#F2A93B"/><rect x="5" y="4" width="1" height="1" fill="#F2A93B"/><rect x="11" y="4" width="1" height="1" fill="#D8CFB8"/><rect x="0" y="5" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="5" width="1" height="1" fill="#3a3a3a"/><rect x="2" y="5" width="1" height="1" fill="#0F3A1C"/><rect x="5" y="5" width="1" height="1" fill="#F2A93B"/><rect x="8" y="5" width="1" height="1" fill="#C8392B"/><rect x="10" y="5" width="1" height="1" fill="#0F3A1C"/><rect x="11" y="5" width="1" height="1" fill="#D8CFB8"/><rect x="0" y="6" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="6" width="1" height="1" fill="#3a3a3a"/><rect x="2" y="6" width="1" height="1" fill="#0F3A1C"/><rect x="3" y="6" width="1" height="1" fill="#0F3A1C"/><rect x="4" y="6" width="1" height="1" fill="#0F3A1C"/><rect x="5" y="6" width="1" height="1" fill="#0F3A1C"/><rect x="6" y="6" width="1" height="1" fill="#0F3A1C"/><rect x="7" y="6" width="1" height="1" fill="#0F3A1C"/><rect x="8" y="6" width="1" height="1" fill="#0F3A1C"/><rect x="9" y="6" width="1" height="1" fill="#0F3A1C"/><rect x="10" y="6" width="1" height="1" fill="#3a3a3a"/><rect x="11" y="6" width="1" height="1" fill="#D8CFB8"/><rect x="0" y="7" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="2" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="3" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="4" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="5" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="6" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="7" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="8" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="9" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="10" y="7" width="1" height="1" fill="#3a3a3a"/><rect x="11" y="7" width="1" height="1" fill="#D8CFB8"/><rect x="0" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="1" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="2" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="3" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="4" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="5" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="6" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="7" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="8" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="9" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="10" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="11" y="8" width="1" height="1" fill="#D8CFB8"/><rect x="4" y="9" width="1" height="1" fill="#D8CFB8"/><rect x="5" y="9" width="1" height="1" fill="#D8CFB8"/><rect x="6" y="9" width="1" height="1" fill="#D8CFB8"/><rect x="7" y="9" width="1" height="1" fill="#D8CFB8"/><rect x="2" y="10" width="1" height="1" fill="#D8CFB8"/><rect x="3" y="10" width="1" height="1" fill="#D8CFB8"/><rect x="4" y="10" width="1" height="1" fill="#D8CFB8"/><rect x="5" y="10" width="1" height="1" fill="#D8CFB8"/><rect x="6" y="10" width="1" height="1" fill="#D8CFB8"/><rect x="7" y="10" width="1" height="1" fill="#D8CFB8"/><rect x="8" y="10" width="1" height="1" fill="#D8CFB8"/><rect x="9" y="10" width="1" height="1" fill="#D8CFB8"/></svg><span><span data-t="w3">الكمبيوتر</span><small data-t="w3b">ألعاب PC</small></span></a></li>
+          <li><a href="#console"><span class="cur"></span><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1" width="1" height="1" fill="#E8E2D6"/><rect x="3" y="1" width="1" height="1" fill="#E8E2D6"/><rect x="4" y="1" width="1" height="1" fill="#E8E2D6"/><rect x="5" y="1" width="1" height="1" fill="#E8E2D6"/><rect x="6" y="1" width="1" height="1" fill="#E8E2D6"/><rect x="7" y="1" width="1" height="1" fill="#E8E2D6"/><rect x="8" y="1" width="1" height="1" fill="#E8E2D6"/><rect x="9" y="1" width="1" height="1" fill="#E8E2D6"/><rect x="1" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="2" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="3" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="4" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="5" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="6" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="7" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="8" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="9" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="10" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="11" y="2" width="1" height="1" fill="#E8E2D6"/><rect x="0" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="1" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="2" y="3" width="1" height="1" fill="#2a2a30"/><rect x="3" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="4" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="5" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="6" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="7" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="8" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="9" y="3" width="1" height="1" fill="#C8392B"/><rect x="10" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="11" y="3" width="1" height="1" fill="#E8E2D6"/><rect x="0" y="4" width="1" height="1" fill="#E8E2D6"/><rect x="1" y="4" width="1" height="1" fill="#2a2a30"/><rect x="2" y="4" width="1" height="1" fill="#2a2a30"/><rect x="3" y="4" width="1" height="1" fill="#2a2a30"/><rect x="4" y="4" width="1" height="1" fill="#E8E2D6"/><rect x="5" y="4" width="1" height="1" fill="#E8E2D6"/><rect x="6" y="4" width="1" height="1" fill="#E8E2D6"/><rect x="7" y="4" width="1" height="1" fill="#E8E2D6"/><rect x="8" y="4" width="1" height="1" fill="#F2A93B"/><rect x="10" y="4" width="1" height="1" fill="#2F6B4F"/><rect x="11" y="4" width="1" height="1" fill="#E8E2D6"/><rect x="0" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="1" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="2" y="5" width="1" height="1" fill="#2a2a30"/><rect x="3" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="4" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="5" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="6" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="7" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="8" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="9" y="5" width="1" height="1" fill="#2E4C7A"/><rect x="10" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="11" y="5" width="1" height="1" fill="#E8E2D6"/><rect x="0" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="1" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="2" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="3" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="4" y="6" width="1" height="1" fill="#141210"/><rect x="5" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="6" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="7" y="6" width="1" height="1" fill="#141210"/><rect x="8" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="9" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="10" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="11" y="6" width="1" height="1" fill="#E8E2D6"/><rect x="0" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="1" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="2" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="3" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="4" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="5" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="6" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="7" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="8" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="9" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="10" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="11" y="7" width="1" height="1" fill="#E8E2D6"/><rect x="0" y="8" width="1" height="1" fill="#E8E2D6"/><rect x="1" y="8" width="1" height="1" fill="#E8E2D6"/><rect x="2" y="8" width="1" height="1" fill="#E8E2D6"/><rect x="9" y="8" width="1" height="1" fill="#E8E2D6"/><rect x="10" y="8" width="1" height="1" fill="#E8E2D6"/><rect x="11" y="8" width="1" height="1" fill="#E8E2D6"/><rect x="0" y="9" width="1" height="1" fill="#E8E2D6"/><rect x="1" y="9" width="1" height="1" fill="#E8E2D6"/><rect x="10" y="9" width="1" height="1" fill="#E8E2D6"/><rect x="11" y="9" width="1" height="1" fill="#E8E2D6"/></svg><span><span data-t="w4">السوني</span><small data-t="w4b">ألعاب الكونسول</small></span></a></li>
+        </ul>
+        <div class="coin"><span>1P  GABŌ</span><span class="b" data-t="coin">PRESS START</span><span>HI-SCORE 画房</span></div>
+      </div>
+      <div class="ctrl">
+        <div><button class="joy" id="joy" aria-label="Move selection"><span class="base"></span><span class="stick"></span><span class="ball"></span></button><small>MOVE</small></div>
+        <div><button class="abtn" id="abtn" aria-label="Start">A</button><small>START</small></div>
+      </div>
+    </div>
+    <div class="sofar mg">
+      <h3 data-t="sf">ألعابنا حتى الآن</h3>
+      <a class="game" href="#kharareef" style="text-decoration:none"><img src="assets/elders-tale.jpg" alt="" loading="lazy"><div class="tx"><span class="chips" style="color:var(--lamp)"><span data-t="w1">خراريف</span><span>PC</span><span>VR</span></span><h4>ماكر الشياهيين</h4><p style="color:#D9CFBD;margin:4px 0 0" data-t="t1b">سعد يدخل كهف ماكر الشياهيين يدوّر خويه المفقود، ومعه رفيقه الصقر طول الرحلة.</p></div></a>
+    </div>
+  </div></section>
+</section>
+
+<!-- ================= KHARAREEF ================= -->
+<style>
+.kh{background:var(--night);color:var(--moon);position:relative;overflow:hidden}
+.kh canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.kh .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative}
+.kh .mm{width:min(260px,50vw);height:auto;animation:bob 6s ease-in-out infinite;filter:drop-shadow(0 0 40px rgba(242,169,59,.35))}
+.kh h2{font:400 clamp(80px,12vw,150px)/1 'Rakkas',serif;color:var(--moon)}
+.kh .en{font:800 clamp(16px,2vw,22px) 'Bricolage Grotesque',sans-serif;letter-spacing:.3em;color:var(--lamp);direction:ltr;display:block}
+.kh .lead{color:#E5D9BC;max-width:56ch}.kh .say{font:700 clamp(28px,3.4vw,40px)/1.3 'Aref Ruqaa',serif;margin:10px 0}
+.frame{position:relative;border:4px solid var(--lamp);border-radius:6px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px rgba(0,0,0,.45);margin:0}
+.frame img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.1);transition:transform 7s ease-out}.frame.in img{transform:scale(1)}
+.frame::before{content:"";position:absolute;top:0;left:0;right:0;height:26px;z-index:1;background:linear-gradient(135deg,var(--night) 50%,transparent 50%) 0 0/26px 26px,linear-gradient(225deg,var(--night) 50%,transparent 50%) 0 0/26px 26px}
+.frame figcaption{position:absolute;bottom:0;inset-inline:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(10,14,30,.88));font-size:14px}
+.tales{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px;position:relative}
+.tale{border-radius:18px;padding:24px 26px;background:var(--moon);color:var(--night)}.tale.soon{background:none;border:2px dashed rgba(247,232,196,.5);color:var(--moon)}
+.tale .lb{font-weight:800;font-size:14px;color:var(--red)}.tale.soon .lb{color:var(--lamp)}
+.tale h4{font:400 clamp(32px,3.6vw,44px)/1.2 'Rakkas',serif;margin:4px 0}
+.sky{display:block;width:100%;height:auto;margin-top:40px}
+@media(max-width:860px){.kh .top,.tales{grid-template-columns:1fr}.frame{max-width:460px}}
+</style>
+<section class="page" id="p-kharareef">
+  <section class="band kh" style="padding-bottom:0">
+    <canvas class="dust" data-c="night" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <svg class="mm mg" viewBox="0 0 240 240" aria-hidden="true"><use href="#moonmark"/></svg>
+          <span class="en mg" style="--d:1">KHARAREEF · 昔話</span>
+          <h2 class="mg" style="--d:2" data-t="k0">خراريف</h2>
+          <p class="say mg" style="--d:3" data-t="k3">كان يا ما كان… حكايا الأولين، نلعبها اليوم</p>
+          <p class="lead mg" style="--d:4" data-t="k1">في ليالي نجد، كان الأجداد يجمعون الصغار حول النار ويحكون «الخراريف». كل لعبة في هالسلسلة خرّوفة جديدة… نلعبها اليوم.</p>
+        </div>
+        <figure class="frame mg" id="frame"><img src="assets/elders-tale.jpg" alt="رسمة أنمي: جد بالشماغ يحكي للأطفال في مجلس نجدي بالليل، والحكاية تطير في السماء على شكل صقر من نور" loading="lazy"><figcaption data-t="k2">ليلة خراريف: الجد يحكي، والحكاية تطير</figcaption></figure>
+      </div>
+      <div class="tales">
+        <article class="tale mg"><span class="lb" data-t="t1">الخرّوفة ١</span><h4>ماكر الشياهيين</h4><p data-t="t1b">سعد يدخل كهف ماكر الشياهيين يدوّر خويه المفقود، ومعه رفيقه الصقر طول الرحلة.</p><div class="chips"><span>PC</span><span>VR</span></div></article>
+        <article class="tale soon mg" style="--d:1"><span class="lb" data-t="t3">الخرّوفة ٢</span><h4 data-t="soon">قريبًا</h4><p data-t="t3b">حكاية جديدة من الأولين تنرسم الحين في المرسم.</p></article>
+      </div>
+    </div>
+    <svg class="sky" viewBox="0 0 1420 150" aria-hidden="true"  style="display:block">
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#F2A93B" stop-opacity="0.55"></stop><stop offset="1" stop-color="#F2A93B" stop-opacity="0"></stop></radialGradient></defs>
+<rect x="0" y="42" width="230" height="96" fill="#0E1428"></rect>
+<path d="M0 42 L8 30 L16 42 Z M20 42 L28 30 L36 42 Z M40 42 L48 30 L56 42 Z M60 42 L68 30 L76 42 Z M80 42 L88 30 L96 42 Z M100 42 L108 30 L116 42 Z M120 42 L128 30 L136 42 Z M140 42 L148 30 L156 42 Z M160 42 L168 30 L176 42 Z M180 42 L188 30 L196 42 Z M200 42 L208 30 L216 42 Z " fill="#0E1428"></path>
+<path d="M62.0 76 L69.0 62 L76.0 76 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M142.5 76 L149.5 62 L156.5 76 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M16 92 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8" fill="none" stroke="#F2A93B" stroke-opacity="0.35" stroke-width="2"></path>
+<rect x="244" y="66" width="170" height="72" fill="#0E1428"></rect>
+<path d="M244 66 L252 54 L260 66 Z M264 66 L272 54 L280 66 Z M284 66 L292 54 L300 66 Z M304 66 L312 54 L320 66 Z M324 66 L332 54 L340 66 Z M344 66 L352 54 L360 66 Z M364 66 L372 54 L380 66 Z M384 66 L392 54 L400 66 Z " fill="#0E1428"></path>
+<path d="M288.0 100 L295.0 86 L302.0 100 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M347.5 100 L354.5 86 L361.5 100 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M260 116 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8" fill="none" stroke="#F2A93B" stroke-opacity="0.35" stroke-width="2"></path>
+<rect x="900" y="34" width="210" height="104" fill="#0E1428"></rect>
+<path d="M900 34 L908 22 L916 34 Z M920 34 L928 22 L936 34 Z M940 34 L948 22 L956 34 Z M960 34 L968 22 L976 34 Z M980 34 L988 22 L996 34 Z M1000 34 L1008 22 L1016 34 Z M1020 34 L1028 22 L1036 34 Z M1040 34 L1048 22 L1056 34 Z M1060 34 L1068 22 L1076 34 Z M1080 34 L1088 22 L1096 34 Z " fill="#0E1428"></path>
+<path d="M956.0 68 L963.0 54 L970.0 68 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M1029.5 68 L1036.5 54 L1043.5 68 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M916 84 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8" fill="none" stroke="#F2A93B" stroke-opacity="0.35" stroke-width="2"></path>
+<rect x="1124" y="60" width="160" height="78" fill="#0E1428"></rect>
+<path d="M1124 60 L1132 48 L1140 60 Z M1144 60 L1152 48 L1160 60 Z M1164 60 L1172 48 L1180 60 Z M1184 60 L1192 48 L1200 60 Z M1204 60 L1212 48 L1220 60 Z M1224 60 L1232 48 L1240 60 Z M1244 60 L1252 48 L1260 60 Z M1264 60 L1272 48 L1280 60 Z " fill="#0E1428"></path>
+<path d="M1165.0 94 L1172.0 80 L1179.0 94 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M1221.0 94 L1228.0 80 L1235.0 94 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M1140 110 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8" fill="none" stroke="#F2A93B" stroke-opacity="0.35" stroke-width="2"></path>
+<rect x="1296" y="40" width="124" height="98" fill="#0E1428"></rect>
+<path d="M1296 40 L1304 28 L1312 40 Z M1316 40 L1324 28 L1332 40 Z M1336 40 L1344 28 L1352 40 Z M1356 40 L1364 28 L1372 40 Z M1376 40 L1384 28 L1392 40 Z M1396 40 L1404 28 L1412 40 Z " fill="#0E1428"></path>
+<path d="M1326.2 74 L1333.2 60 L1340.2 74 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M1369.6 74 L1376.6 60 L1383.6 74 Z" fill="#F2A93B" opacity="0.85"></path>
+<path d="M1312 90 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8" fill="none" stroke="#F2A93B" stroke-opacity="0.35" stroke-width="2"></path>
+<path d="M470 138 Q480 66 474 26" stroke="#0E1428" stroke-width="9" fill="none" stroke-linecap="round"></path>
+<path d="M474 26 q-40 -6 -58 22 M474 26 q-34 -26 -62 -8 M474 26 q10 -34 -14 -48 M474 26 q34 -24 60 -6 M474 26 q42 2 58 28" stroke="#0E1428" stroke-width="8" fill="none" stroke-linecap="round"></path>
+<path d="M830 138 Q840 50 834 10" stroke="#0E1428" stroke-width="9" fill="none" stroke-linecap="round"></path>
+<path d="M834 10 q-40 -6 -58 22 M834 10 q-34 -26 -62 -8 M834 10 q10 -34 -14 -48 M834 10 q34 -24 60 -6 M834 10 q42 2 58 28" stroke="#0E1428" stroke-width="8" fill="none" stroke-linecap="round"></path>
+<path d="M1270 138 Q1280 88 1274 48" stroke="#0E1428" stroke-width="9" fill="none" stroke-linecap="round"></path>
+<path d="M1274 48 q-40 -6 -58 22 M1274 48 q-34 -26 -62 -8 M1274 48 q10 -34 -14 -48 M1274 48 q34 -24 60 -6 M1274 48 q42 2 58 28" stroke="#0E1428" stroke-width="8" fill="none" stroke-linecap="round"></path>
+<ellipse cx="650" cy="118" rx="120" ry="70" fill="url(#glow)"></ellipse>
+<path d="M650 96 C664 112 666 124 658 134 L642 134 C634 124 636 112 650 96 Z" fill="#F2A93B"></path>
+<path d="M650 112 C656 120 656 128 652 134 L648 134 C644 128 644 120 650 112 Z" fill="#A3302A"></path>
+<path d="M628 138 L672 138" stroke="#F7E8C4" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"></path>
+<rect x="0" y="136" width="1420" height="14" fill="#0E1428"></rect>
+</svg>
+  </section>
+</section>
+
+<!-- ================= VR ================= -->
+<style>
+.vr{background:radial-gradient(80% 60% at 50% 30%,#3B3F8C,#1A1B3F 60%,#0C0C22);color:#EEF0FF;position:relative;overflow:hidden}
+.vr::before{content:"";position:absolute;left:-20%;right:-20%;bottom:-10%;height:55%;background:linear-gradient(rgba(140,160,255,.35) 2px,transparent 2px) 0 0/100% 50px,linear-gradient(90deg,rgba(140,160,255,.35) 2px,transparent 2px) 0 0/50px 100%;transform:perspective(420px) rotateX(62deg);transform-origin:bottom;animation:grid 2.4s linear infinite;-webkit-mask:linear-gradient(transparent,#000 40%);mask:linear-gradient(transparent,#000 40%)}
+.vr .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.vr h2{font-size:clamp(44px,6.4vw,80px)}.vr .lead{color:#C9CCF5;max-width:52ch}
+.hs{position:relative;perspective:900px;display:grid;place-items:center}
+.hs .waves{position:absolute;width:90%;aspect-ratio:1;border-radius:50%}
+.hs .waves i{position:absolute;inset:0;border:2px solid rgba(160,180,255,.55);border-radius:50%;animation:wave 3.6s linear infinite;opacity:0}
+.hs .waves i:nth-child(2){animation-delay:1.2s}.hs .waves i:nth-child(3){animation-delay:2.4s}
+@keyframes wave{0%{transform:scale(.35);opacity:.9}100%{transform:scale(1.15);opacity:0}}
+.hs svg{width:100%;max-width:560px;height:auto;position:relative;animation:sway 7s ease-in-out infinite;will-change:transform;filter:drop-shadow(0 30px 30px rgba(0,0,0,.5))}
+@keyframes sway{0%,100%{transform:rotateY(-12deg) translateY(0)}50%{transform:rotateY(12deg) translateY(-14px)}}
+.glint{animation:glint 4s ease-in-out infinite}@keyframes glint{0%,60%{transform:translateX(-260px)}100%{transform:translateX(420px)}}
+.vrf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;position:relative}
+.vrf article{background:rgba(20,22,60,.7);border:2px solid rgba(160,180,255,.5);border-radius:18px;padding:22px 22px;backdrop-filter:blur(4px)}
+.vrf h3{font-size:clamp(24px,2.4vw,30px);color:#fff}.vrf p{color:#C9CCF5;margin:6px 0 0}.vrf .lb{font-weight:800;font-size:13px;color:var(--lamp)}
+@media(max-width:860px){.vr .wrap,.vrf{grid-template-columns:1fr}.hs{order:-1}}
+</style>
+<section class="page" id="p-vr">
+  <section class="band vr"><div class="wrap">
+    <div>
+      <span class="tag mg" style="background:#fff;color:#1A1B3F">VR · 仮想現実</span>
+      <h2 class="mg" style="--d:1;margin-top:14px" data-t="v0">الواقع الافتراضي</h2>
+      <p class="lead mg" style="--d:2" data-t="v1">ألعاب ما تتفرج عليها… تدخلها بنفسك. نصمم عوالم VR ممتعة ومضحكة، تلعبها لحالك أو مع أصحابك.</p>
+      <div class="btns mg" style="--d:3"><a class="btn p" href="#games" data-t="back">رجوع للألعاب</a></div>
+    </div>
+    <div class="hs"><div class="waves"><i></i><i></i><i></i></div><svg viewBox="0 0 600 400" role="img" aria-label="نظارة واقع افتراضي مع يدي تحكم"><defs><linearGradient id="vis" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3F52"/><stop offset=".55" stop-color="#1D2029"/><stop offset="1" stop-color="#121319"/></linearGradient><clipPath id="vc"><rect x="100" y="96" width="400" height="196" rx="70"/></clipPath></defs><ellipse cx="300" cy="160" rx="262" ry="74" fill="none" stroke="#2a2c35" stroke-width="20"/><ellipse cx="300" cy="160" rx="262" ry="74" fill="none" stroke="#3b3e4a" stroke-width="6" stroke-dasharray="2 14"/><path d="M272 110 C268 34 332 34 328 110" fill="none" stroke="#2a2c35" stroke-width="22" stroke-linecap="round"/><rect x="30" y="140" width="26" height="40" rx="8" fill="#4a4f62" stroke="#0B0C10" stroke-width="3"/><rect x="544" y="140" width="26" height="40" rx="8" fill="#4a4f62" stroke="#0B0C10" stroke-width="3"/><rect x="108" y="116" width="384" height="192" rx="66" fill="#A3A8B6" stroke="#0B0C10" stroke-width="4"/><rect x="100" y="96" width="400" height="196" rx="70" fill="url(#vis)" stroke="#0B0C10" stroke-width="5"/><rect x="122" y="106" width="356" height="58" rx="40" fill="#fff" opacity=".07"/><g clip-path="url(#vc)"><g transform="skewX(-22)"><rect class="glint" x="60" y="60" width="46" height="280" fill="#fff" opacity=".16"/></g></g><circle cx="150" cy="142" r="14" fill="#05060a" stroke="#454a5c" stroke-width="3"/><circle cx="146" cy="138" r="4" fill="#33405e"/><circle cx="450" cy="142" r="14" fill="#05060a" stroke="#454a5c" stroke-width="3"/><circle cx="446" cy="138" r="4" fill="#33405e"/><circle cx="150" cy="248" r="14" fill="#05060a" stroke="#454a5c" stroke-width="3"/><circle cx="146" cy="244" r="4" fill="#33405e"/><circle cx="450" cy="248" r="14" fill="#05060a" stroke="#454a5c" stroke-width="3"/><circle cx="446" cy="244" r="4" fill="#33405e"/><rect x="268" y="262" width="64" height="15" rx="7.5" fill="#05060a"/><circle cx="286" cy="269.5" r="3" fill="#7a2020"/><circle cx="314" cy="269.5" r="3" fill="#33405e"/><path d="M258 308 Q300 268 342 308 Z" fill="#14152f" stroke="#0B0C10" stroke-width="4" stroke-linejoin="round"/><rect x="497" y="150" width="8" height="34" rx="3" fill="#5c6176"/><g transform="translate(118 300) rotate(-16) scale(.8)"><path d="M-24 8 C-34 60 -22 112 0 120 C22 112 34 60 24 8 Z" fill="#22242b" stroke="#0B0C10" stroke-width="4"/><path d="M-6 40 L-2 100" stroke="#3c4050" stroke-width="3" stroke-linecap="round"/><ellipse cx="0" cy="0" rx="48" ry="30" fill="#2E3240" stroke="#0B0C10" stroke-width="4"/><ellipse cx="0" cy="-6" rx="40" ry="18" fill="#ffffff" opacity=".06"/><circle cx="-14" cy="-2" r="12" fill="#14161D" stroke="#4a4f62" stroke-width="3"/><circle cx="-14" cy="-2" r="5" fill="#2E3240"/><circle cx="14" cy="-10" r="6.5" fill="#4a4f62"/><circle cx="24" cy="6" r="6.5" fill="#4a4f62"/><path d="M30 -18 L44 -10" stroke="#5c6176" stroke-width="5" stroke-linecap="round"/></g><g transform="translate(482 300) rotate(16) scale(-.8 .8)"><path d="M-24 8 C-34 60 -22 112 0 120 C22 112 34 60 24 8 Z" fill="#22242b" stroke="#0B0C10" stroke-width="4"/><path d="M-6 40 L-2 100" stroke="#3c4050" stroke-width="3" stroke-linecap="round"/><ellipse cx="0" cy="0" rx="48" ry="30" fill="#2E3240" stroke="#0B0C10" stroke-width="4"/><ellipse cx="0" cy="-6" rx="40" ry="18" fill="#ffffff" opacity=".06"/><circle cx="-14" cy="-2" r="12" fill="#14161D" stroke="#4a4f62" stroke-width="3"/><circle cx="-14" cy="-2" r="5" fill="#2E3240"/><circle cx="14" cy="-10" r="6.5" fill="#4a4f62"/><circle cx="24" cy="6" r="6.5" fill="#4a4f62"/><path d="M30 -18 L44 -10" stroke="#5c6176" stroke-width="5" stroke-linecap="round"/></g></svg></div>
+  </div>
+  <div class="wrap" style="display:block"><div class="vrf">
+    <article class="mg"><span class="lb" data-t="avail">متوفرة</span><h3>ماكر الشياهيين VR</h3><p data-t="v2">ادخل الكهف بنفسك، والصقر طاير جنبك.</p></article>
+    <article class="mg" style="--d:1"><span class="lb" data-t="soon">قريبًا</span><h3 data-t="v3">ألعاب ضحك مع الأصحاب</h3><p data-t="v3b">تجارب جماعية خفيفة ومضحكة.</p></article>
+    <article class="mg" style="--d:2"><span class="lb" data-t="soon">قريبًا</span><h3 data-t="v4">عوالم مرسومة باليد</h3><p data-t="v4b">رسوماتنا تتحول لأماكن تمشي فيها.</p></article>
+  </div></div></section>
+</section>
+
+<!-- ================= PC (retro) ================= -->
+<style>
+.pc{background:#0F1A12;color:#B9F5C2;position:relative;overflow:hidden;font-family:'DotGothic16',var(--bd)}
+.pc::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(rgba(0,0,0,.22) 0 2px,transparent 2px 4px);pointer-events:none}
+.pc .wrap{position:relative;z-index:1}
+.pc h2{font:clamp(22px,3.4vw,40px)/1.4 'Press Start 2P','DotGothic16',monospace;color:var(--lamp);text-shadow:4px 4px 0 #C8392B}
+html[lang=ar] .pc h2{font:800 clamp(40px,6vw,70px)/1.2 var(--bd)}
+.pc .lead{max-width:60ch;color:#9FE0AA;font-size:18px}
+.desk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;align-items:end;margin-top:30px}
+.mon{position:relative;background:#D8CFB8;border:6px solid #141210;border-radius:22px 22px 10px 10px;padding:22px 22px 44px;box-shadow:inset -10px -10px 0 #BDB29A,0 14px 0 #000}
+.mon .scr{position:relative;background:#000;border:6px solid #3a3a3a;border-radius:18px/14px;overflow:hidden;aspect-ratio:16/10}
+.mon canvas{width:100%;height:100%;display:block;image-rendering:pixelated;cursor:pointer;outline:none}
+.mon canvas:focus-visible{box-shadow:inset 0 0 0 4px var(--lamp)}
+.mon .scr::after{content:"";position:absolute;inset:0;background:radial-gradient(transparent 60%,rgba(0,0,0,.55)),repeating-linear-gradient(rgba(0,0,0,.25) 0 2px,transparent 2px 4px);pointer-events:none}
+.mon .lbl{position:absolute;left:24px;bottom:12px;font:10px 'Press Start 2P',monospace;color:#5a5240;direction:ltr}
+.mon .led{position:absolute;right:26px;bottom:16px;width:12px;height:12px;border-radius:50%;background:#3BE06A;box-shadow:0 0 10px #3BE06A;animation:blink 1.4s steps(2) infinite}
+.side{display:flex;flex-direction:column;gap:20px;align-items:center}
+.side svg{width:100%;max-width:240px;height:auto}
+.stickk{animation:wig 1.2s ease-in-out infinite;transform-origin:120px 150px}@keyframes wig{25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.redb{animation:press 1.2s steps(1) infinite}@keyframes press{50%{transform:translateY(4px)}}
+.pcl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px}
+.pcl article{border:3px solid #3BE06A;padding:20px 22px;background:#0A120C;box-shadow:6px 6px 0 #C8392B}
+.pcl h3{font:400 clamp(30px,3.4vw,40px)/1.2 'Rakkas',serif;color:#FFF3C9}.pcl .lb{font:11px 'Press Start 2P',monospace;color:var(--lamp)}
+.howto{font:12px/1.8 'Press Start 2P',monospace;color:#7FC58C;margin-top:10px;direction:ltr}
+html[lang=ar] .howto,html[lang=ja] .howto{font:700 15px var(--bd);direction:inherit}
+@media(max-width:860px){.desk,.pcl{grid-template-columns:1fr}.side{flex-direction:row;justify-content:center}.side svg{max-width:150px}}
+</style>
+<section class="page" id="p-pc">
+  <section class="band pc"><div class="wrap">
+    <h2 class="mg" data-t="p0">ألعاب الكمبيوتر</h2>
+    <p class="lead mg" style="--d:1" data-t="p1">من أول بكسل… إلى عوالم ثلاثية الأبعاد. نحب روح الأتاري والأركيد القديمة، ونصنع ألعاب ويندوز بلمسة سعودية.</p>
+    <div class="desk">
+      <div class="mon mg" style="--d:2"><div class="scr"><canvas id="falcon" width="320" height="200" tabindex="0" aria-label="Mini game: guide the falcon through the cave"></canvas></div><span class="lbl">GABŌ-86</span><span class="led"></span></div>
+      <div class="side mg" style="--d:3"><svg viewBox="0 0 240 220" role="img" aria-label="ذراع تحكم أتاري كلاسيكي"><path d="M30 200 C10 210 0 214 -10 216" stroke="#141210" stroke-width="6" fill="none"/><path d="M30 130 L120 96 L220 130 L130 168 Z" fill="#2a2a2a" stroke="#000" stroke-width="5" stroke-linejoin="round"/><path d="M30 130 L130 168 L130 206 L30 168 Z" fill="#111" stroke="#000" stroke-width="5" stroke-linejoin="round"/><path d="M130 168 L220 130 L220 168 L130 206 Z" fill="#1c1c1c" stroke="#000" stroke-width="5" stroke-linejoin="round"/><path d="M140 186 l8 -10 l8 10 l8 -10 l8 10" stroke="#B8692E" stroke-width="4" fill="none"/><g class="redb"><ellipse cx="72" cy="124" rx="18" ry="8" fill="#7a1d14"/><ellipse cx="72" cy="119" rx="18" ry="8" fill="#C8392B" stroke="#000" stroke-width="3"/></g><ellipse cx="124" cy="134" rx="26" ry="11" fill="#000"/><g class="stickk"><rect x="117" y="56" width="14" height="80" rx="6" fill="#141210"/><ellipse cx="124" cy="56" rx="12" ry="7" fill="#2a2a2a" stroke="#000" stroke-width="3"/></g></svg><svg viewBox="0 0 160 240" role="img" aria-label="جهاز كمبيوتر قديم"><rect x="20" y="10" width="120" height="222" rx="8" fill="#D8CFB8" stroke="#141210" stroke-width="5"/><rect x="112" y="16" width="22" height="210" fill="#BDB29A"/><rect x="34" y="30" width="82" height="16" fill="#BDB29A" stroke="#141210" stroke-width="3"/><rect x="40" y="36" width="50" height="4" fill="#141210"/><rect x="34" y="56" width="82" height="16" fill="#BDB29A" stroke="#141210" stroke-width="3"/><rect x="40" y="62" width="50" height="4" fill="#141210"/><circle cx="50" cy="104" r="9" fill="#C8392B" stroke="#141210" stroke-width="3"/><rect x="70" y="100" width="10" height="8" fill="#3BE06A" class="led2"/><rect x="38" y="140" width="64" height="5" fill="#BDB29A"/><rect x="38" y="152" width="64" height="5" fill="#BDB29A"/><rect x="38" y="164" width="64" height="5" fill="#BDB29A"/><rect x="38" y="176" width="64" height="5" fill="#BDB29A"/><rect x="38" y="188" width="64" height="5" fill="#BDB29A"/><rect x="38" y="200" width="64" height="5" fill="#BDB29A"/><rect x="38" y="212" width="64" height="5" fill="#BDB29A"/><text x="70" y="128" text-anchor="middle" font-family="Press Start 2P,monospace" font-size="9" fill="#5a5240">GABO</text></svg></div>
+    </div>
+    <p class="howto mg" data-t="p2">جرّب: اضغط على الشاشة أو زر المسافة عشان يطير الصقر بين صخور الكهف.</p>
+    <div class="pcl">
+      <article class="mg"><span class="lb" data-t="avail">متوفرة</span><h3>ماكر الشياهيين</h3><p data-t="p3">نسخة الكمبيوتر (ويندوز) من الخرّوفة الأولى.</p></article>
+      <article class="mg" style="--d:1"><span class="lb" data-t="soon">قريبًا</span><h3 data-t="p4">ألعاب جديدة</h3><p data-t="p4b">ألعاب تختيم ثنائية تنرسم الحين.</p></article>
+    </div>
+  </div></section>
+</section>
+
+<!-- ================= CONSOLE ================= -->
+<style>
+.con{background:linear-gradient(160deg,#F5EFE3,#E3D8C4);position:relative;overflow:hidden}
+.con .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.con h2{font-size:clamp(44px,6.4vw,80px)}.con .lead{color:var(--soft);max-width:52ch}
+.pad{position:relative}.pad svg{width:100%;max-width:620px;height:auto;animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 26px 24px rgba(20,18,16,.3))}
+.fb{animation:hit 3.2s infinite}.fb.b2{animation-delay:.4s}.fb.b3{animation-delay:.8s}.fb.b4{animation-delay:1.2s}
+@keyframes hit{0%,20%,100%{filter:none;transform:none}8%{filter:brightness(1.7) drop-shadow(0 0 8px #F2A93B);transform:translateY(2px)}}
+.fb{transform-box:fill-box;transform-origin:center}
+.combo{position:absolute;top:6%;inset-inline-start:4%;font:800 clamp(28px,4vw,48px) 'Bricolage Grotesque',sans-serif;color:var(--red);-webkit-text-stroke:2px var(--ink);transform:rotate(-8deg);animation:combo 3.2s infinite;direction:ltr}
+@keyframes combo{0%,30%{opacity:0;transform:rotate(-8deg) scale(.4)}40%{opacity:1;transform:rotate(-8deg) scale(1.15)}55%,85%{opacity:1;transform:rotate(-8deg) scale(1)}100%{opacity:0}}
+.conl{border:3px dashed var(--ink);border-radius:18px;padding:22px 24px;margin-top:22px;background:var(--paper)}
+@media(max-width:860px){.con .wrap{grid-template-columns:1fr}.pad{order:-1}}
+</style>
+<section class="page" id="p-console">
+  <section class="band con"><div class="wrap">
+    <div>
+      <span class="tag mg">CONSOLE · コンソール</span>
+      <h2 class="mg" style="--d:1;margin-top:14px" data-t="s0">ألعاب السوني</h2>
+      <p class="lead mg" style="--d:2" data-t="s1">نحلم نوصل حكاياتنا لشاشات الصالة وأجهزة الكونسول، عشان تجتمع العائلة وتلعب مع بعض مثل ليالي الخراريف.</p>
+      <div class="conl mg" style="--d:3"><b data-t="soon">قريبًا</b><p style="margin:4px 0 0" data-t="s2">أول ألعابنا للكونسول تنرسم الحين في المرسم.</p></div>
+    </div>
+    <div class="pad"><span class="combo">COMBO!</span><svg viewBox="0 0 620 390" role="img" aria-label="يد تحكم لأجهزة الكونسول"><path d="M120 96 C130 70 190 66 214 92" fill="#2a2a30" stroke="#141210" stroke-width="5"/><path d="M500 96 C490 70 430 66 406 92" fill="#2a2a30" stroke="#141210" stroke-width="5"/><path d="M150 92 C110 92 80 122 70 172 L40 300 C30 352 72 372 102 350 C132 330 160 292 192 272 L428 272 C460 292 488 330 518 350 C548 372 590 352 580 300 L550 172 C540 122 510 92 470 92 C430 84 402 98 380 102 L240 102 C218 98 190 84 150 92 Z" fill="#F1EEE8" stroke="#141210" stroke-width="6" stroke-linejoin="round"/><path d="M60 330 l10 -18 l10 18 l10 -18 l10 18" fill="none" stroke="#B8692E" stroke-width="5" stroke-linejoin="round"/><path d="M520 330 l10 -18 l10 18 l10 -18 l10 18" fill="none" stroke="#B8692E" stroke-width="5" stroke-linejoin="round"/><rect x="248" y="112" width="124" height="70" rx="14" fill="#1d1d22"/><rect x="256" y="118" width="108" height="20" rx="8" fill="#fff" opacity=".06"/><path d="M126 158 h22 v-22 h24 v22 h22 v24 h-22 v22 h-24 v-22 h-22 Z" fill="#2a2a30" stroke="#141210" stroke-width="3" stroke-linejoin="round"/><g class="fb b1"><circle cx="460" cy="132" r="17" fill="#C8392B" stroke="#141210" stroke-width="4"/><circle cx="455" cy="127" r="5" fill="#fff" opacity=".45"/></g><g class="fb b2"><circle cx="496" cy="168" r="17" fill="#F2A93B" stroke="#141210" stroke-width="4"/><circle cx="491" cy="163" r="5" fill="#fff" opacity=".45"/></g><g class="fb b3"><circle cx="460" cy="204" r="17" fill="#2F6B4F" stroke="#141210" stroke-width="4"/><circle cx="455" cy="199" r="5" fill="#fff" opacity=".45"/></g><g class="fb b4"><circle cx="424" cy="168" r="17" fill="#2E4C7A" stroke="#141210" stroke-width="4"/><circle cx="419" cy="163" r="5" fill="#fff" opacity=".45"/></g><circle cx="238" cy="236" r="32" fill="#2a2a30" stroke="#141210" stroke-width="4"/><circle cx="238" cy="236" r="21" fill="#3a3a42"/><circle cx="238" cy="236" r="13" fill="none" stroke="#55555f" stroke-width="2"/><circle cx="382" cy="236" r="32" fill="#2a2a30" stroke="#141210" stroke-width="4"/><circle cx="382" cy="236" r="21" fill="#3a3a42"/><circle cx="382" cy="236" r="13" fill="none" stroke="#55555f" stroke-width="2"/><rect x="290" y="196" width="40" height="7" rx="3.5" fill="#F2A93B"/><rect x="214" y="122" width="14" height="22" rx="5" fill="#2a2a30"/><rect x="392" y="122" width="14" height="22" rx="5" fill="#2a2a30"/></svg></div>
+  </div></section>
+</section>
+
+<!-- ================= ANIME & MANGA ================= -->
+<style>
+.an{background:#fff;color:#141210}
+.an h2{font-size:clamp(44px,6.4vw,84px)}
+.tone{background-image:radial-gradient(#141210 1.3px,transparent 1.6px);background-size:8px 8px}
+.speedl{background:repeating-conic-gradient(from 0deg at 50% 50%,#141210 0 1.4deg,transparent 1.4deg 7deg)}
+.manga{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(150px,auto);gap:12px;margin-top:26px}
+.pn{position:relative;border:5px solid #141210;overflow:hidden;background:#fff;opacity:0;transform:scale(.85) rotate(-2deg)}
+.pn.in{animation:slam .55s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes slam{to{opacity:1;transform:none}}
+.pn1{grid-column:span 4;grid-row:span 2}.pn2{grid-column:span 2;grid-row:span 2}.pn3{grid-column:span 2}.pn4{grid-column:span 2}.pn5{grid-column:span 2}
+.pn1 img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.35) brightness(1.05);display:block}
+.pn1 .tone{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.35}
+.bub{position:absolute;background:#fff;border:4px solid #141210;border-radius:50%/45%;padding:14px 22px;font:700 clamp(16px,1.8vw,22px)/1.35 var(--hd);max-width:60%;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-18px;inset-inline-start:30%;border:10px solid transparent;border-top:16px solid #141210}
+.pn2{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#F5EFE3 radial-gradient(rgba(20,18,16,.12) 1.2px,transparent 1.5px) 0 0/8px 8px}.pn2 svg{width:92%;height:auto}.eyecap{margin:0;font:700 clamp(22px,2.4vw,30px) var(--hd);background:#fff;border:3px solid #141210;padding:6px 16px;border-radius:999px}
+.pn2 .blinker{animation:blk 4s infinite;transform-origin:50% 50%;transform-box:fill-box}@keyframes blk{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+.pn3 .speedl{position:absolute;inset:-50%;animation:spin 30s linear infinite}
+.sfx{position:absolute;inset:0;display:grid;place-items:center;font:clamp(40px,6vw,74px) 'Yuji Syuku',serif;color:#C8392B;-webkit-text-stroke:3px #141210;transform:rotate(-10deg)}
+.sfx span{background:#fff;padding:0 12px}
+.pn4,.pn5{padding:18px 20px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.pn4 h3,.pn5 h3{font-size:clamp(22px,2.2vw,28px)}.pn5{background:#141210;color:#F5EFE3}
+@media(max-width:860px){.manga{grid-template-columns:repeat(2,minmax(0,1fr))}.pn1,.pn2,.pn3,.pn4,.pn5{grid-column:span 2;grid-row:auto}.pn1{min-height:320px}.pn3{min-height:180px}}
+</style>
+<section class="page" id="p-anime">
+  <section class="band an"><div class="wrap">
+    <span class="tag mg">ANIME · MANGA · 漫画</span>
+    <h2 class="mg" style="--d:1;margin-top:14px" data-t="an0">أنمي ومانجا</h2>
+    <p class="mg" style="--d:2;max-width:60ch;color:var(--soft)" data-t="an1">هذا قلب أسلوبنا: عيون لامعة، وخطوط حبر جريئة، وظلال سكرين تون، ولحظات تُروى مثل صفحة مانجا… بس الحكاية سعودية.</p>
+    <div class="manga">
+      <div class="pn pn1"><img src="assets/elders-tale.jpg" alt="الرسمة بأسلوب صفحة مانجا بالأبيض والأسود" loading="lazy"><div class="tone"></div><div class="bub" style="top:6%;inset-inline-start:5%" data-t="an2">كان يا ما كان…</div></div>
+      <div class="pn pn2 tone2"><svg viewBox="0 0 300 220" role="img" aria-label="عين أنمي مرسومة بالحبر"><defs><radialGradient id="irb" cx=".45" cy=".35"><stop offset="0" stop-color="#FFE7A8"/><stop offset=".45" stop-color="#F2A93B"/><stop offset=".8" stop-color="#B8692E"/><stop offset="1" stop-color="#5A2E14"/></radialGradient></defs><path d="M40 40 Q150 -4 262 46" fill="none" stroke="#141210" stroke-width="9" stroke-linecap="round"/><g class="blinker"><clipPath id="ecb"><path d="M30 118 Q150 30 272 112 Q150 196 30 118 Z"/></clipPath><path d="M30 118 Q150 30 272 112 Q150 196 30 118 Z" fill="#FBF7EE"/><g clip-path="url(#ecb)"><ellipse cx="150" cy="116" rx="52" ry="62" fill="url(#irb)" stroke="#141210" stroke-width="5"/><ellipse cx="150" cy="124" rx="22" ry="28" fill="#141210"/><path d="M112 140 Q150 168 188 140" fill="none" stroke="#FFE7A8" stroke-width="4" opacity=".7"/><ellipse cx="170" cy="96" rx="14" ry="10" fill="#fff"/><circle cx="130" cy="136" r="6" fill="#fff"/></g><path d="M22 122 Q140 18 280 104 L290 92 M268 98 L284 78 M254 90 L266 70" fill="none" stroke="#141210" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 150 Q150 196 250 140" fill="none" stroke="#141210" stroke-width="4" stroke-linecap="round"/></g></svg><p class="eyecap" data-t="an5">أول ما نرسم… العين</p></div>
+      <div class="pn pn3"><div class="speedl"></div><div class="sfx"><span>ドン!</span></div></div>
+      <div class="pn pn4"><h3 data-t="an3">تصميم الشخصيات</h3><p style="margin:0" data-t="an3b">كل شخصية لها ملامح وتعابير ولبس يحكي من وين جت.</p></div>
+      <div class="pn pn5"><h3 data-t="an4">حبر وسكرين تون</h3><p style="margin:0" data-t="an4b">نرسم باليد ونلوّن ديجتال، بخطوط المانجا اليابانية وروح نجد.</p></div>
+    </div>
+  </div></section>
+</section>
+</main>
+
+<footer style="background:#141210;color:#C9BEAC;text-align:center;padding:0 16px 26px;font-size:14px"><svg class="sadu-strip" viewBox="0 0 160 16" preserveAspectRatio="none" style="margin:0 -16px 20px;width:calc(100% + 32px)"><use href="#sadu"/></svg><span data-t="ft">© ٢٠٢٦ قابو · GABŌ · 画房 — من المرسم إلى العالم</span></footer>
+
+<script>
+{
+const T={
+g1:["حيّاك الله في قابو","Welcome to GABŌ","画房へようこそ"],
+g2:["باب بيت نجدي… وخلفه حكايات الأولين","A Najdi door… and behind it, the tales of our elders","ナジュドの扉の向こうに、昔話が待っています"],
+g3:["افتح الباب","Open the door","扉を開ける"],
+name:["قابو","GABŌ","画房"],
+n0:["الرئيسية","Home","ホーム"],n1:["من نحن","About","私たち"],n2:["ألعابنا","Games","ゲーム"],n3:["أنمي ومانجا","Anime & manga","アニメ・漫画"],
+h0:["استوديو ألعاب سعودي للكمبيوتر والواقع الافتراضي","A Saudi game studio for PC and VR","PCとVRのサウジアラビアのゲームスタジオ"],
+h1:["من المرسم… إلى العالم","From the atelier to the world","画房から世界へ"],
+h2:["قابو (画房) تعني «المرسم»: 画 رسمة، و房 غرفة. هنا تبدأ كل لعبة كرسمة على ورق، وتنتهي حكاية يلعبها العالم.","GABŌ (画房) means “the atelier”: 画 is a drawing, 房 is a room. Every game here starts as a drawing on paper and ends as a tale the world can play.","画房（ガボウ）は「絵を描く部屋」。すべてのゲームは一枚の絵から始まり、世界中で遊ばれる物語になります。"],
+h3:["ادخل عالم الألعاب","Enter our games","ゲームの世界へ"],h4:["من نحن","About us","私たちについて"],
+w0:["عوالمنا","Our worlds","私たちの世界"],
+w1:["خراريف","Kharareef","昔話"],w1b:["ألعاب القصص","Story games","物語ゲーム"],
+w2:["الواقع الافتراضي","Virtual reality","VR"],w2b:["ألعاب VR","VR games","VRゲーム"],
+w3:["الكمبيوتر","PC","PC"],w3b:["ألعاب PC","PC games","PCゲーム"],
+w4:["السوني","Sony consoles","ソニー"],w4b:["ألعاب الكونسول","Console games","家庭用ゲーム機"],
+w5:["أنمي ومانجا","Anime & manga","アニメ・漫画"],w5b:["أسلوبنا في الرسم","Our art style","私たちの画風"],
+f0:["أول ألعابنا","Our first game","最初のゲーム"],f1:["اقرأ الحكاية","Read the tale","物語を読む"],
+a0:["من نحن","About us","私たちについて"],a3:["رسمة","drawing","絵"],a4:["غرفة","room","部屋"],a5:["مرسم · GABŌ","the atelier · قابو","アトリエ · قابو"],
+a6:["اسمنا هو معنانا: غرفة نرسم فيها الحكاية قبل ما نبرمجها.","Our name is our meaning: a room where we draw the tale before we code it.","名前がそのまま私たちの意味。プログラムする前に、物語を描く部屋です。"],
+a7:["مرسم سعودي… يصنع عوالم","A Saudi atelier that builds worlds","世界をつくる、サウジのアトリエ"],
+a1:["قابو استوديو ألعاب سعودي مستقل يصنع ألعاب الكمبيوتر والواقع الافتراضي. نرسم كل شيء بأيدينا أولًا: الشخصيات، والعوالم، والمشاهد، ثم نحوّلها إلى ألعاب تُلعب.","GABŌ is an independent Saudi studio making PC and VR games. We draw everything by hand first: characters, worlds and scenes. Then we turn them into games you can play.","画房は、PCとVRのゲームをつくるサウジアラビアのインディースタジオです。キャラクターも世界も場面も、まず手で描き、それを遊べるゲームにします。"],
+a2:["نؤمن أن حكايات أجدادنا تستاهل يعيشها العالم كله، بروح الأنمي وبهوية سعودية واضحة.","We believe our grandparents’ tales deserve to be lived by the whole world, with an anime spirit and a clear Saudi identity.","祖父母が語ってくれた物語を、アニメの心とサウジのアイデンティティで、世界中の人に届けたいと考えています。"],
+q1:["كل لعبة عندنا تبدأ برسمة… وتنتهي حكاية.","Every game starts as a drawing and ends as a tale.","すべてのゲームは一枚の絵から始まり、物語になる。"],
+m0:["رسالتنا ورؤيتنا وهدفنا","Mission, vision and goal","使命・ビジョン・目標"],
+m1:["الرسالة","Mission","使命"],m1b:["ننقل سوالف الأولين وحكايات المجالس إلى ألعاب تُرسم باليد وتُلعب في كل مكان.","We carry the stories told in our elders’ majlis into hand-drawn games played everywhere.","マジュリスで語られてきた昔話を、手描きのゲームにして世界へ届けます。"],
+m2:["الرؤية","Vision","ビジョン"],m2b:["أن يعرف العالم كله استوديو سعودي اسمه قابو، وأن نرفع حضور السوق السعودي في صناعة الألعاب.","For the whole world to know a Saudi studio called GABŌ, and to raise Saudi Arabia’s place in the games industry.","世界中の人が「画房」というサウジのスタジオを知り、サウジのゲーム産業が世界で輝くこと。"],
+m4:["الهدف","Goal","目標"],m4b:["نوصل «ماكر الشياهيين» للعالم، ونبني اسم قابو كاستوديو سعودي يعرفه كل لاعب، ونساهم في نمو سوق الألعاب السعودي.","To take Makar Al-Shiyaheen to the world, build GABŌ into a Saudi studio every player knows, and help the Saudi games market grow.","『マーキル・アッシャヤーヒーン』を世界へ届け、すべてのプレイヤーが知るサウジのスタジオになり、サウジのゲーム市場を育てること。"],
+m3:["قيمنا","Values","大切にすること"],m3b:["الأصالة في كل تفصيلة، والحِرفة في كل إطار، والمتعة في كل لعبة تلعبها مع من تحب.","Authenticity in every detail, craft in every frame, and joy in every game you play with people you love.","細部に宿る本物らしさ、一枚一枚に込める職人の技、そして大切な人と遊ぶ楽しさ。"],
+q2:["كل سالفة من الأولين… مغامرة تنتظرك.","Every tale from our elders is an adventure waiting for you.","昔話のひとつひとつが、きみを待つ冒険。"],q3:["الباب النجدي يفتح… والعالم يدخل.","The Najdi door opens, and the world walks in.","ナジュドの扉が開けば、世界が入ってくる。"],q4:["من نجد… إلى كل شاشة.","From Najd to every screen.","ナジュドから、すべての画面へ。"],
+gh:["اختر عالمك","SELECT YOUR WORLD","ワールドをえらべ"],coin:["اضغط ابدأ","PRESS START","スタートをおしてね"],sf:["ألعابنا حتى الآن","Our games so far","これまでのゲーム"],
+k0:["خراريف","Kharareef","昔話"],k3:["كان يا ما كان… حكايا الأولين، نلعبها اليوم","Once upon a time… our elders’ tales, played today","むかしむかし…昔話を、今遊ぶ。"],
+k1:["في ليالي نجد، كان الأجداد يجمعون الصغار حول النار ويحكون «الخراريف». كل لعبة في هالسلسلة خرّوفة جديدة… نلعبها اليوم.","On Najd nights, grandparents gathered the children around the fire to tell “kharareef”, old tales. Every game in this series is one of those tales, played today.","ナジュドの夜、祖父母は焚き火のまわりに子どもたちを集め、「ハラーリーフ（昔話）」を語りました。このシリーズのゲームは、その一つひとつを今遊べる物語にしたものです。"],
+k2:["ليلة خراريف: الجد يحكي، والحكاية تطير","A Kharareef night: grandfather tells, and the tale takes flight","昔話の夜：祖父が語り、物語が空を舞う"],
+t1:["الخرّوفة ١","Tale 01","第一話"],t1b:["سعد يدخل كهف ماكر الشياهيين يدوّر خويه المفقود، ومعه رفيقه الصقر طول الرحلة.","Saad enters the cave of Makar Al-Shiyaheen to find his lost friend, with his falcon companion at his side.","サアドは行方不明の親友を探して「マーキル・アッシャヤーヒーン」の洞窟へ。相棒の鷹がずっと寄り添います。"],
+t3:["الخرّوفة ٢","Tale 02","第二話"],t3b:["حكاية جديدة من الأولين تنرسم الحين في المرسم.","A new tale from our elders is being drawn in the atelier now.","新しい昔話を、いま画房で描いています。"],
+soon:["قريبًا","Coming soon","近日公開"],avail:["متوفرة","Available","配信中"],back:["رجوع للألعاب","Back to games","ゲームにもどる"],
+v0:["الواقع الافتراضي","Virtual reality","仮想現実"],v1:["ألعاب ما تتفرج عليها… تدخلها بنفسك. نصمم عوالم VR ممتعة ومضحكة، تلعبها لحالك أو مع أصحابك.","Games you don’t just watch, you step inside. We build fun, funny VR worlds to play alone or with friends.","見るだけじゃない、自分で入り込むゲーム。ひとりでも友だちとでも遊べる、楽しくて笑えるVRの世界をつくります。"],
+v2:["ادخل الكهف بنفسك، والصقر طاير جنبك.","Walk into the cave yourself, with the falcon flying beside you.","鷹と並んで、自分の足で洞窟へ。"],
+v3:["ألعاب ضحك مع الأصحاب","Laugh-out-loud games with friends","友だちと笑えるゲーム"],v3b:["تجارب جماعية خفيفة ومضحكة.","Light, funny multiplayer moments.","気軽で笑えるマルチプレイ。"],
+v4:["عوالم مرسومة باليد","Hand-drawn worlds","手描きの世界"],v4b:["رسوماتنا تتحول لأماكن تمشي فيها.","Our drawings become places you can walk through.","描いた絵が、歩ける場所になる。"],
+p0:["ألعاب الكمبيوتر","PC GAMES","PCゲーム"],p1:["من أول بكسل… إلى عوالم ثلاثية الأبعاد. نحب روح الأتاري والأركيد القديمة، ونصنع ألعاب ويندوز بلمسة سعودية.","From the first pixel to full 3D worlds. We love the spirit of Atari and old arcades, and we make Windows games with a Saudi touch.","最初のドットから3Dの世界まで。アタリやアーケードの魂を愛し、サウジらしさのあるWindowsゲームをつくります。"],
+p2:["جرّب: اضغط على الشاشة أو زر المسافة عشان يطير الصقر بين صخور الكهف.","TRY IT: TAP THE SCREEN OR PRESS SPACE TO FLY THE FALCON THROUGH THE CAVE.","やってみよう：画面をタップかスペースキーで、鷹を洞窟の岩の間に飛ばそう。"],
+p3:["نسخة الكمبيوتر (ويندوز) من الخرّوفة الأولى.","The PC (Windows) version of our first tale.","第一話のPC（Windows）版。"],p4:["ألعاب جديدة","New games","新しいゲーム"],p4b:["ألعاب تختيم ثنائية تنرسم الحين.","Co-op adventures being drawn right now.","いま描いている協力プレイの冒険。"],
+s0:["ألعاب السوني","Sony console games","ソニーのゲーム機向け"],s1:["نحلم نوصل حكاياتنا لشاشات الصالة وأجهزة الكونسول، عشان تجتمع العائلة وتلعب مع بعض مثل ليالي الخراريف.","We dream of bringing our tales to living-room screens and consoles, so families can gather and play together, like Kharareef nights.","リビングの大きな画面とゲーム機に物語を届けて、昔話の夜のように家族みんなで遊んでほしい。"],
+s2:["أول ألعابنا للكونسول تنرسم الحين في المرسم.","Our first console game is being drawn in the atelier now.","最初の家庭用ゲームを、いま画房で描いています。"],
+an0:["أنمي ومانجا","Anime & manga","アニメ・漫画"],an1:["هذا قلب أسلوبنا: عيون لامعة، وخطوط حبر جريئة، وظلال سكرين تون، ولحظات تُروى مثل صفحة مانجا… بس الحكاية سعودية.","This is the heart of our style: shining eyes, bold ink lines, screentone shadows and moments told like a manga page, with a Saudi tale inside.","これが私たちの画風の心。輝く瞳、力強い墨の線、スクリーントーンの影、漫画のページのような瞬間。そして物語はサウジのもの。"],
+an2:["كان يا ما كان…","Once upon a time…","むかしむかし…"],an5:["أول ما نرسم… العين","We always start with the eyes","まず、瞳から描く"],
+an3:["تصميم الشخصيات","Character design","キャラクターデザイン"],an3b:["كل شخصية لها ملامح وتعابير ولبس يحكي من وين جت.","Every character’s face, expressions and clothes tell where they come from.","顔も表情も服も、そのキャラクターの故郷を語ります。"],
+an4:["حبر وسكرين تون","Ink and screentone","墨とスクリーントーン"],an4b:["نرسم باليد ونلوّن ديجتال، بخطوط المانجا اليابانية وروح نجد.","Drawn by hand and coloured digitally, with Japanese manga lines and the soul of Najd.","手で描いてデジタルで彩る。日本の漫画の線に、ナジュドの魂を。"],
+ft:["© ٢٠٢٦ قابو · GABŌ · 画房 — من المرسم إلى العالم","© 2026 GABŌ · 画房 · قابو — From the atelier to the world","© 2026 画房 · GABŌ · قابو — 画房から世界へ"]
+};
+const IDX={ar:0,en:1,ja:2};
+const setLang=l=>{const i=IDX[l]??0;const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-t]').forEach(el=>{const v=T[el.dataset.t];if(v)el.textContent=v[i]});
+  document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));
+  try{localStorage.setItem('gabo-lang',l)}catch(e){}};
+document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let saved='ar';try{saved=localStorage.getItem('gabo-lang')||'ar'}catch(e){}setLang(saved);
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.mg,.pil,.pn,.frame').forEach(x=>x.classList.add('in'));io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.pn').forEach((p,i)=>p.style.animationDelay=(i*160)+'ms');
+const watch=()=>document.querySelectorAll('.page.on .band,.page.on .marq').forEach(el=>io.observe(el));
+
+/* router */
+const PAGES=['home','about','games','kharareef','vr','pc','console','anime'];
+const wipe=document.getElementById('wipe');let cur=null;
+const show=id=>{document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+id));cur=id;
+  const top=['home','about','games','anime'].includes(id)?id:'games';
+  document.querySelectorAll('.links a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+top)&&a.setAttribute('aria-current','page'));
+  scrollTo(0,0);requestAnimationFrame(watch);game.visible(id==='pc')};
+const route=(first)=>{const id=PAGES.includes(location.hash.slice(1))?location.hash.slice(1):'home';if(id===cur)return;
+  if(first||reduce){show(id);return}
+  wipe.classList.add('shut');setTimeout(()=>{show(id);setTimeout(()=>wipe.classList.remove('shut'),120)},470)};
+addEventListener('hashchange',()=>route(false));
+
+/* gate */
+const gate=document.getElementById('gate'),stamp=null;
+const finish=()=>{gate.classList.add('gone');document.body.classList.remove('locked');setTimeout(()=>{gate.style.display='none'},1000)};
+const openDoor=()=>{if(gate.classList.contains('open'))return;
+  if(reduce){gate.classList.add('open');finish();return}
+  gate.classList.add('knock');
+  setTimeout(()=>gate.classList.add('open'),820);
+  setTimeout(()=>gate.classList.add('blast'),1900);
+  setTimeout(()=>gate.classList.add('white'),2450);
+  setTimeout(finish,2600)};
+document.getElementById('enter').addEventListener('click',openDoor);
+gate.querySelector('.scene').addEventListener('click',openDoor);
+
+/* arcade menu */
+const items=[...document.querySelectorAll('#menu a')];let sel=0;
+const pick=i=>{sel=(i+items.length)%items.length;items.forEach((a,k)=>a.classList.toggle('sel',k===sel))};
+items.forEach((a,k)=>a.addEventListener('pointerenter',()=>pick(k)));
+const joy=document.getElementById('joy');
+const nudge=d=>{pick(sel+d);joy.classList.add(d<0?'up':'dn');setTimeout(()=>joy.classList.remove('up','dn'),160)};
+joy.addEventListener('click',()=>nudge(1));
+document.getElementById('abtn').addEventListener('click',()=>{location.hash=items[sel].getAttribute('href')});
+document.getElementById('crt').addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();nudge(1)}else if(e.key==='ArrowUp'){e.preventDefault();nudge(-1)}else if(e.key==='Enter'){e.preventDefault();location.hash=items[sel].getAttribute('href')}});
+
+/* sparkle dust */
+const dust=cv=>{if(reduce)return;const night=cv.dataset.c==='night';const cols=night?['#F7E8C4','#F2A93B','#FFE7A8']:['#F2A93B','#C8392B','#B8692E'];
+  const ctx=cv.getContext('2d');let W=0,H=0;const P=[];
+  const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)};
+  const ro=new ResizeObserver(size);ro.observe(cv);
+  for(let k=0;k<(night?50:34);k++)P.push({x:Math.random(),y:Math.random(),s:2+Math.random()*5,p:Math.random()*6.28,v:.0003+Math.random()*.0007,c:cols[k%cols.length]});
+  const star=(x,y,s)=>{ctx.beginPath();ctx.moveTo(x,y-s);ctx.quadraticCurveTo(x,y,x+s,y);ctx.quadraticCurveTo(x,y,x,y+s);ctx.quadraticCurveTo(x,y,x-s,y);ctx.quadraticCurveTo(x,y,x,y-s);ctx.fill()};
+  let vis=false;const vo=new IntersectionObserver(e=>{vis=e[0].isIntersecting});vo.observe(cv);
+  const loop=t=>{if(vis&&W){ctx.clearRect(0,0,W,H);for(const q of P){q.y-=q.v;if(q.y<-.05)q.y=1.05;const a=.5+.5*Math.sin(t/500+q.p);ctx.globalAlpha=a;ctx.fillStyle=q.c;star(q.x*W+Math.sin(t/1500+q.p)*12,q.y*H,q.s*(.6+a*.6))}}requestAnimationFrame(loop)};
+  requestAnimationFrame(loop)};
+document.querySelectorAll('canvas.dust').forEach(dust);
+
+/* falcon mini game */
+const game=(()=>{const cv=document.getElementById('falcon'),c=cv.getContext('2d');c.imageSmoothingEnabled=false;
+  let st='ready',y=90,vy=0,cols=[],f=0,score=0,best=0,on=false,raf=0;
+  const BIRD=["....kk......","...kyyk.....","kkkyyyyk..rr","kyyyyyywkrrr","kyyyyyyyyk..",".kyyyyyyk...","..kkkkkk....",".....k.k...."];
+  const PAL={k:'#141210',y:'#F2A93B',w:'#fff',r:'#C8392B'};
+  const bird=(x,yy,wing)=>{BIRD.forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch!=='.'){c.fillStyle=PAL[ch];c.fillRect(x+i*2,yy+j*2,2,2)}}));c.fillStyle='#B8692E';c.fillRect(x+4,yy+(wing?2:8),8,4)};
+  const reset=()=>{y=90;vy=0;cols=[];f=0;score=0};
+  const flap=()=>{if(st==='ready'){st='play';reset()}else if(st==='over'){st='ready';reset();draw();return}vy=-3.6};
+  const draw=()=>{c.fillStyle='#120C08';c.fillRect(0,0,320,200);
+    for(let i=0;i<40;i++){c.fillStyle=i%3?'#2a1c12':'#3a2618';c.fillRect((i*53-f*.3)%340-10,(i*37)%200,3,3)}
+    cols.forEach(o=>{c.fillStyle='#6B3E1F';c.fillRect(o.x,0,26,o.g);c.fillRect(o.x,o.g+68,26,200);c.fillStyle='#8E5C34';c.fillRect(o.x+4,0,6,o.g);c.fillRect(o.x+4,o.g+68,6,200);
+      c.fillStyle='#B8692E';for(let k=0;k<26;k+=8){c.fillRect(o.x+k,o.g-6,6,6);c.fillRect(o.x+k,o.g+68,6,6)}});
+    bird(60,Math.round(y),(f>>3)%2);
+    c.fillStyle='#F2A93B';c.font='10px "Press Start 2P",monospace';c.fillText('SCORE '+score,8,16);c.fillText('BEST '+best,232,16);
+    if(st!=='play'){c.fillStyle='rgba(0,0,0,.55)';c.fillRect(40,70,240,64);c.fillStyle='#FFF3C9';c.font='12px "Press Start 2P",monospace';
+      c.fillText(st==='ready'?'TAP TO FLY':'GAME OVER',st==='ready'?100:106,98);c.font='8px "Press Start 2P",monospace';c.fillStyle='#B9F5C2';c.fillText(st==='ready'?'SPACE / CLICK':'TAP TO RETRY',st==='ready'?110:112,118)}};
+  const step=()=>{raf=0;if(!on)return;
+    if(st==='play'){f++;vy+=.2;y+=vy;if(f%95===1)cols.push({x:320,g:24+Math.random()*90,p:false});
+      cols.forEach(o=>{o.x-=1.7;if(!o.p&&o.x<48){o.p=true;score++}});cols=cols.filter(o=>o.x>-30);
+      const hit=y<0||y>184||cols.some(o=>o.x<84&&o.x+26>60&&(y<o.g||y+16>o.g+68));if(hit){st='over';best=Math.max(best,score)}}
+    draw();if(st==='play')raf=requestAnimationFrame(step)};
+  cv.addEventListener('pointerdown',e=>{e.preventDefault();cv.focus();flap();if(!raf)raf=requestAnimationFrame(step)});
+  cv.addEventListener('keydown',e=>{if(e.key===' '||e.key==='ArrowUp'||e.key==='Enter'){e.preventDefault();flap();if(!raf)raf=requestAnimationFrame(step)}});
+  draw();
+  return{visible:v=>{on=v;if(!v&&st==='play'){st='ready';reset()}if(v)draw()}}})();
+
+route(true);
+}
+</script>
+</body>
+</html>
