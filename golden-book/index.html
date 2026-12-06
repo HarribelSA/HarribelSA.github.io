@@ -114,6 +114,15 @@ section.ch{padding-block:64px 40px;border-bottom:var(--border)}
 .step .n{font-family:var(--f-display);font-size:2.6rem;line-height:1;color:var(--red)}
 .step h4{font-family:var(--f-display);font-size:1.5rem;text-transform:uppercase;margin-bottom:4px}
 
+/* VR gear + controls */
+.gear{display:grid;grid-template-columns:1fr 1.25fr;gap:22px;margin-bottom:26px;border:var(--border);background:var(--paper);box-shadow:8px 8px 0 var(--ink);padding:22px}
+@media (max-width:860px){.gear{grid-template-columns:1fr}}
+.gear h3{font-family:var(--f-display);font-size:clamp(1.8rem,3.6vw,2.6rem);text-transform:uppercase;margin-bottom:10px}
+.pads svg{width:100%;height:auto;background-image:radial-gradient(var(--ink) 1px,transparent 1.3px);background-size:9px 9px;border:3px solid var(--ink);background-color:var(--paper2)}
+.keys{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.keys li{display:flex;gap:10px;align-items:baseline}
+.keys li > b{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--red);color:var(--paper);border:2px solid var(--ink);font-family:var(--f-display);font-weight:400}
+
 /* studio */
 .studio{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media (max-width:860px){.studio{grid-template-columns:1fr}}
@@ -212,10 +221,52 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 <section class="ch" id="play"><div class="wrap">
   <div class="chead"><span class="num">04</span><div><small><span lang="en">Chapter four</span><span lang="ar">الفصل الرابع</span> <span class="jp">第四章</span></small><h2><span lang="en">How you play</span><span lang="ar">كيف تلعب</span></h2></div></div>
+
+  <div class="gear">
+    <div class="gear-txt">
+      <span class="chip red" style="display:inline-block;margin-bottom:12px">Meta Quest 3</span>
+      <h3><span lang="en">Put on the headset. Pick up the controllers.</span><span lang="ar">البس النظارة… وامسك يدين التحكم.</span></h3>
+      <p><span lang="en">The Golden Book is played in virtual reality on a <b>Meta Quest 3</b> headset with its two <b>Touch Plus controllers</b>. You are Saad: you look around by turning your head, and the controllers become your hands.</span><span lang="ar">الكتاب الذهبي تنلعب في الواقع الافتراضي على نظارة <b>Meta Quest 3</b> مع <b>يدين التحكم</b> (Touch Plus). أنت سعد: تلفّت راسك عشان تشوف حولك، ويدين التحكم تصير يدينك.</span></p>
+    </div>
+    <div class="pads">
+      <svg viewBox="0 0 520 300" role="img" aria-label="Meta Quest 3 controllers with numbered buttons">
+        <g fill="none" stroke="#0E0D0C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+          <!-- left controller -->
+          <path d="M70 150c0-55 40-95 95-95s95 40 95 95-28 70-55 70h-80c-27 0-55-15-55-70Z" fill="#EEEAE1"/>
+          <path d="M125 210l-12 70h70l-12-70" fill="#E2DDD1"/>
+          <circle cx="135" cy="135" r="24" fill="#0E0D0C"/><circle cx="135" cy="135" r="11" fill="#3A3733"/>
+          <circle cx="195" cy="120" r="12" fill="#EEEAE1"/><circle cx="205" cy="160" r="12" fill="#EEEAE1"/>
+          <!-- right controller -->
+          <path d="M260 150c0-55 40-95 95-95s95 40 95 95-28 70-55 70h-80c-27 0-55-15-55-70Z" fill="#EEEAE1" transform="translate(10 0)"/>
+          <path d="M325 210l-12 70h70l-12-70" fill="#E2DDD1" transform="translate(10 0)"/>
+          <circle cx="385" cy="135" r="24" fill="#0E0D0C"/><circle cx="385" cy="135" r="11" fill="#3A3733"/>
+          <circle cx="325" cy="120" r="12" fill="#EEEAE1"/><circle cx="315" cy="160" r="12" fill="#EEEAE1"/>
+        </g>
+        <!-- numbered callouts -->
+        <g font-family="Anton,Impact,sans-serif" font-size="22" text-anchor="middle">
+          <circle cx="60" cy="95" r="17" fill="#D8231B" stroke="#0E0D0C" stroke-width="3"/><text x="60" y="103" fill="#EEEAE1">1</text>
+          <path d="M74 103 L112 125" stroke="#0E0D0C" stroke-width="3"/>
+          <circle cx="460" cy="95" r="17" fill="#D8231B" stroke="#0E0D0C" stroke-width="3"/><text x="460" y="103" fill="#EEEAE1">2</text>
+          <path d="M446 103 L408 125" stroke="#0E0D0C" stroke-width="3"/>
+          <circle cx="260" cy="250" r="17" fill="#D8231B" stroke="#0E0D0C" stroke-width="3"/><text x="260" y="258" fill="#EEEAE1">3</text>
+          <path d="M243 250 L190 250 M277 250 L330 250" stroke="#0E0D0C" stroke-width="3"/>
+          <circle cx="260" cy="40" r="17" fill="#D8231B" stroke="#0E0D0C" stroke-width="3"/><text x="260" y="48" fill="#EEEAE1">4</text>
+          <path d="M243 45 L185 70 M277 45 L335 70" stroke="#0E0D0C" stroke-width="3"/>
+        </g>
+      </svg>
+      <ol class="keys">
+        <li><b>1</b><span lang="en"><b>Left thumbstick</b>: walk around the camp and Saad's home.</span><span lang="ar"><b>العصا اليسرى</b>: تمشي في المخيم وبيت سعد.</span></li>
+        <li><b>2</b><span lang="en"><b>Right thumbstick</b>: turn.</span><span lang="ar"><b>العصا اليمنى</b>: تلف يمين ويسار.</span></li>
+        <li><b>3</b><span lang="en"><b>Grip</b> (side button): grab and hold objects: the photo, the rice, the spices, the firewood.</span><span lang="ar"><b>زر القبضة</b> (الزر الجانبي): تمسك الأغراض وتشيلها: الصورة، والرز، والبهارات، والحطب.</span></li>
+        <li><b>4</b><span lang="en"><b>Trigger</b>: point the laser at the Golden Book and pick from the menu.</span><span lang="ar"><b>الزناد</b>: توجّه الليزر على الكتاب الذهبي وتختار من القائمة.</span></li>
+      </ol>
+    </div>
+  </div>
+
   <div class="howto">
     <article class="step"><img src="media/book.jpg" alt="The Golden Book menu" loading="lazy"><div class="in"><span class="n">01</span><div><h4><span lang="en">The Golden Book</span><span lang="ar">الكتاب الذهبي</span></h4><p><span lang="en">Your menu lives inside the world: a golden book by the campfire with the story, settings and saves.</span><span lang="ar">قائمتك داخل عالم اللعبة: كتاب ذهبي عند النار، فيه القصة والإعدادات والحفظ.</span></p></div></div></article>
     <article class="step"><img src="media/chapter.jpg" alt="Stage one: explore the house" loading="lazy"><div class="in"><span class="n">02</span><div><h4><span lang="en">Explore Saad's home</span><span lang="ar">استكشف بيت سعد</span></h4><p><span lang="en">Stage one. Walk through a Saudi home, the majlis, the photos, the memories.</span><span lang="ar">المرحلة الأولى. تمشي في بيت سعودي: المجلس، والصور، والذكريات.</span></p></div></div></article>
-    <article class="step"><img src="media/fire.jpg" alt="First-person hands by the fire" loading="lazy"><div class="in"><span class="n">03</span><div><h4><span lang="en">First-person, your hands</span><span lang="ar">منظور أول شخص… بيدينك</span></h4><p><span lang="en">Reach, grab and interact with everything in VR on Meta Quest.</span><span lang="ar">تمد يدك وتمسك وتتفاعل مع كل شي في الواقع الافتراضي على Meta Quest.</span></p></div></div></article>
+    <article class="step"><img src="media/fire.jpg" alt="First-person hands by the fire" loading="lazy"><div class="in"><span class="n">03</span><div><h4><span lang="en">First-person, your hands</span><span lang="ar">منظور أول شخص… بيدينك</span></h4><p><span lang="en">Reach out with the Quest 3 controllers to grab and use everything around you.</span><span lang="ar">تمد يدك بيدين تحكم Quest 3، وتمسك وتستخدم كل شي حولك.</span></p></div></div></article>
     <article class="step"><img src="media/supplies.jpg" alt="Packing supplies into a box" loading="lazy"><div class="in"><span class="n">04</span><div><h4><span lang="en">Gather supplies</span><span lang="ar">اجمع أغراض الرحلة</span></h4><p><span lang="en">Pack what you need for the journey, then head out to the cave.</span><span lang="ar">جهّز أغراضك للرحلة… وبعدها، على الكهف.</span></p></div></div></article>
   </div>
 </div></section>
