@@ -118,7 +118,7 @@ section.ch{padding-block:64px 40px;border-bottom:var(--border)}
 .gear{display:grid;grid-template-columns:1fr 1.25fr;gap:22px;margin-bottom:26px;border:var(--border);background:var(--paper);box-shadow:8px 8px 0 var(--ink);padding:22px}
 @media (max-width:860px){.gear{grid-template-columns:1fr}}
 .gear h3{font-family:var(--f-display);font-size:clamp(1.8rem,3.6vw,2.6rem);text-transform:uppercase;margin-bottom:10px}
-.pads svg{width:100%;height:auto;background-image:radial-gradient(var(--ink) 1px,transparent 1.3px);background-size:9px 9px;border:3px solid var(--ink);background-color:var(--paper2)}
+.pads svg{width:100%;height:auto;direction:ltr;border:3px solid var(--ink);background-color:#F6F3EC}
 .keys{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
 .keys li{display:flex;gap:10px;align-items:baseline}
 .keys li > b{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--red);color:var(--paper);border:2px solid var(--ink);font-family:var(--f-display);font-weight:400}
@@ -229,36 +229,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <p><span lang="en">The Golden Book is played in virtual reality on a <b>Meta Quest 3</b> headset with its two <b>Touch Plus controllers</b>. You are Saad: you look around by turning your head, and the controllers become your hands.</span><span lang="ar">الكتاب الذهبي تنلعب في الواقع الافتراضي على نظارة <b>Meta Quest 3</b> مع <b>يدين التحكم</b> (Touch Plus). أنت سعد: تلفّت راسك عشان تشوف حولك، ويدين التحكم تصير يدينك.</span></p>
     </div>
     <div class="pads">
-      <svg viewBox="0 0 520 300" role="img" aria-label="Meta Quest 3 controllers with numbered buttons">
-        <g fill="none" stroke="#0E0D0C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-          <!-- left controller -->
-          <path d="M70 150c0-55 40-95 95-95s95 40 95 95-28 70-55 70h-80c-27 0-55-15-55-70Z" fill="#EEEAE1"/>
-          <path d="M125 210l-12 70h70l-12-70" fill="#E2DDD1"/>
-          <circle cx="135" cy="135" r="24" fill="#0E0D0C"/><circle cx="135" cy="135" r="11" fill="#3A3733"/>
-          <circle cx="195" cy="120" r="12" fill="#EEEAE1"/><circle cx="205" cy="160" r="12" fill="#EEEAE1"/>
-          <!-- right controller -->
-          <path d="M260 150c0-55 40-95 95-95s95 40 95 95-28 70-55 70h-80c-27 0-55-15-55-70Z" fill="#EEEAE1" transform="translate(10 0)"/>
-          <path d="M325 210l-12 70h70l-12-70" fill="#E2DDD1" transform="translate(10 0)"/>
-          <circle cx="385" cy="135" r="24" fill="#0E0D0C"/><circle cx="385" cy="135" r="11" fill="#3A3733"/>
-          <circle cx="325" cy="120" r="12" fill="#EEEAE1"/><circle cx="315" cy="160" r="12" fill="#EEEAE1"/>
-        </g>
-        <!-- numbered callouts -->
-        <g font-family="Anton,Impact,sans-serif" font-size="22" text-anchor="middle">
-          <circle cx="60" cy="95" r="17" fill="#D8231B" stroke="#0E0D0C" stroke-width="3"/><text x="60" y="103" fill="#EEEAE1">1</text>
-          <path d="M74 103 L112 125" stroke="#0E0D0C" stroke-width="3"/>
-          <circle cx="460" cy="95" r="17" fill="#D8231B" stroke="#0E0D0C" stroke-width="3"/><text x="460" y="103" fill="#EEEAE1">2</text>
-          <path d="M446 103 L408 125" stroke="#0E0D0C" stroke-width="3"/>
-          <circle cx="260" cy="250" r="17" fill="#D8231B" stroke="#0E0D0C" stroke-width="3"/><text x="260" y="258" fill="#EEEAE1">3</text>
-          <path d="M243 250 L190 250 M277 250 L330 250" stroke="#0E0D0C" stroke-width="3"/>
-          <circle cx="260" cy="40" r="17" fill="#D8231B" stroke="#0E0D0C" stroke-width="3"/><text x="260" y="48" fill="#EEEAE1">4</text>
-          <path d="M243 45 L185 70 M277 45 L335 70" stroke="#0E0D0C" stroke-width="3"/>
-        </g>
+      <svg viewBox="0 0 680 380" role="img" aria-label="Meta Quest 3 controllers: which buttons you use in The Golden Book">
+      <style>.body{fill:#EEEAE1;stroke:#0E0D0C;stroke-width:3}.use{fill:#D8231B;stroke:#0E0D0C;stroke-width:2.5}.off{fill:#E2DDD1;stroke:#0E0D0C;stroke-width:2}.ld{stroke:#0E0D0C;stroke-width:1.5;stroke-dasharray:4 3;fill:none}.lb{font:700 15px "Archivo","IBM Plex Sans Arabic",sans-serif;fill:#0E0D0C}.ls{font:400 13px "Archivo","IBM Plex Sans Arabic",sans-serif;fill:#3A3733}.lh{font:20px "Anton","Lalezar",sans-serif;fill:#0E0D0C}.bt{font:700 12px "Space Mono",monospace;fill:#0E0D0C}</style>
+      <rect x="198" y="190" width="56" height="120" rx="24" class="body"/>
+      <ellipse cx="228" cy="150" rx="74" ry="58" class="body"/>
+      <rect x="196" y="86" width="64" height="12" rx="6" class="use"/>
+      <rect x="244" y="214" width="10" height="70" rx="5" class="use"/>
+      <circle cx="206" cy="146" r="20" class="use"/><circle cx="206" cy="146" r="8" fill="none" stroke="#0E0D0C" stroke-width="2"/>
+      <circle cx="256" cy="130" r="11" class="off"/><circle cx="262" cy="164" r="11" class="off"/>
+      <text class="bt" x="256" y="134" text-anchor="middle">Y</text><text class="bt" x="262" y="168" text-anchor="middle">X</text>
+      <circle cx="236" cy="186" r="5" class="off"/>
+      <rect x="422" y="190" width="56" height="120" rx="24" class="body"/>
+      <ellipse cx="452" cy="150" rx="74" ry="58" class="body"/>
+      <rect x="420" y="86" width="64" height="12" rx="6" class="use"/>
+      <rect x="426" y="214" width="10" height="70" rx="5" class="use"/>
+      <circle cx="474" cy="146" r="20" class="use"/><circle cx="474" cy="146" r="8" fill="none" stroke="#0E0D0C" stroke-width="2"/>
+      <circle cx="424" cy="130" r="11" class="off"/><circle cx="418" cy="164" r="11" class="off"/>
+      <text class="bt" x="424" y="134" text-anchor="middle">B</text><text class="bt" x="418" y="168" text-anchor="middle">A</text>
+      <circle cx="444" cy="186" r="5" class="off"/>
+      <path class="ld" d="M196 92L156 70M186 146L156 146M244 250L156 250M231 190L156 204M484 92L524 70M494 146L524 146M436 250L524 250M449 190L524 204"/><text class="lb" x="150" y="66" text-anchor="end" lang="en">Trigger</text><text class="lb" x="150" y="66" text-anchor="end" lang="ar">الزناد</text><text class="ls" x="150" y="84" text-anchor="end" lang="en">pick from the book</text><text class="ls" x="150" y="84" text-anchor="end" lang="ar">تختار من الكتاب</text><text class="lb" x="150" y="142" text-anchor="end" lang="en">Left stick</text><text class="lb" x="150" y="142" text-anchor="end" lang="ar">العصا اليسرى</text><text class="ls" x="150" y="160" text-anchor="end" lang="en">walk</text><text class="ls" x="150" y="160" text-anchor="end" lang="ar">تمشي</text><text class="lb" x="150" y="246" text-anchor="end" lang="en">Grip</text><text class="lb" x="150" y="246" text-anchor="end" lang="ar">القبضة</text><text class="ls" x="150" y="264" text-anchor="end" lang="en">grab objects</text><text class="ls" x="150" y="264" text-anchor="end" lang="ar">تمسك الأغراض</text><text class="ls" x="150" y="208" text-anchor="end" lang="en">Menu button</text><text class="ls" x="150" y="208" text-anchor="end" lang="ar">زر القائمة</text><text class="lb" x="530" y="66" text-anchor="start" lang="en">Trigger</text><text class="lb" x="530" y="66" text-anchor="start" lang="ar">الزناد</text><text class="ls" x="530" y="84" text-anchor="start" lang="en">aim the laser</text><text class="ls" x="530" y="84" text-anchor="start" lang="ar">تختار بالليزر</text><text class="lb" x="530" y="142" text-anchor="start" lang="en">Right stick</text><text class="lb" x="530" y="142" text-anchor="start" lang="ar">العصا اليمنى</text><text class="ls" x="530" y="160" text-anchor="start" lang="en">turn</text><text class="ls" x="530" y="160" text-anchor="start" lang="ar">تلف</text><text class="lb" x="530" y="246" text-anchor="start" lang="en">Grip</text><text class="lb" x="530" y="246" text-anchor="start" lang="ar">القبضة</text><text class="ls" x="530" y="264" text-anchor="start" lang="en">grab objects</text><text class="ls" x="530" y="264" text-anchor="start" lang="ar">تمسك الأغراض</text><text class="ls" x="530" y="208" text-anchor="start" lang="en">Meta button</text><text class="ls" x="530" y="208" text-anchor="start" lang="ar">زر Meta</text><text class="lh" x="228" y="338" text-anchor="middle" lang="en">LEFT HAND</text><text class="lh" x="228" y="338" text-anchor="middle" lang="ar">اليد اليسرى</text><text class="lh" x="452" y="338" text-anchor="middle" lang="en">RIGHT HAND</text><text class="lh" x="452" y="338" text-anchor="middle" lang="ar">اليد اليمنى</text>
+      <rect x="252" y="356" width="16" height="12" rx="2" class="use"/><text class="ls" x="276" y="366" text-anchor="start" lang="en">red = buttons you use in the game</text><text class="ls" x="276" y="366" text-anchor="start" lang="ar">الأحمر = أزرار تستخدمها في اللعبة</text>
       </svg>
       <ol class="keys">
-        <li><b>1</b><span lang="en"><b>Left thumbstick</b>: walk around the camp and Saad's home.</span><span lang="ar"><b>العصا اليسرى</b>: تمشي في المخيم وبيت سعد.</span></li>
-        <li><b>2</b><span lang="en"><b>Right thumbstick</b>: turn.</span><span lang="ar"><b>العصا اليمنى</b>: تلف يمين ويسار.</span></li>
-        <li><b>3</b><span lang="en"><b>Grip</b> (side button): grab and hold objects: the photo, the rice, the spices, the firewood.</span><span lang="ar"><b>زر القبضة</b> (الزر الجانبي): تمسك الأغراض وتشيلها: الصورة، والرز، والبهارات، والحطب.</span></li>
-        <li><b>4</b><span lang="en"><b>Trigger</b>: point the laser at the Golden Book and pick from the menu.</span><span lang="ar"><b>الزناد</b>: توجّه الليزر على الكتاب الذهبي وتختار من القائمة.</span></li>
+        <li><b>1</b><span lang="en"><b>Trigger</b> (index finger): a laser comes out of your hand. Aim it at the Golden Book and press to pick from the menu.</span><span lang="ar"><b>الزناد</b> (تحت السبابة): يطلع ليزر من يدك، توجّهه على الكتاب الذهبي وتضغط عشان تختار من القائمة.</span></li>
+        <li><b>2</b><span lang="en"><b>Grip</b> (side of the handle): squeeze near an object to grab it, let go to put it down, like packing the rice and spices into the box.</span><span lang="ar"><b>القبضة</b> (جنب المقبض): تضغطها وأنت قريب من غرض عشان تمسكه، وتفكّها عشان تحطه… مثل حطّ الرز والبهارات في الصندوق.</span></li>
+        <li><b>3</b><span lang="en"><b>Thumbsticks</b>: left to walk, right to turn.</span><span lang="ar"><b>العصا</b>: اليسرى للمشي، واليمنى للّف.</span></li>
+        <li><b>4</b><span lang="en"><b>Your head</b>: just look around. The headset follows your head.</span><span lang="ar"><b>راسك</b>: تلفّت وشوف حولك بشكل طبيعي، النظارة تتبع حركة راسك.</span></li>
       </ol>
     </div>
   </div>
