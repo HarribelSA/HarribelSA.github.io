@@ -75,6 +75,14 @@ section.ch{padding-block:60px 40px;border-bottom:var(--border)}
 .chead h2{font-family:var(--f-display);font-size:clamp(2.2rem,5.6vw,4rem);text-transform:uppercase}
 .narr{background:var(--ink);color:var(--paper);border:var(--border);padding:20px 24px;font-size:1.12rem;box-shadow:8px 8px 0 var(--red)}
 .narr + .narr,.narr + .star,.star + .narr{margin-top:16px}
+.win{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:24px;align-items:center;margin-top:16px}
+@media (max-width:760px){.win{grid-template-columns:1fr}}
+.wtxt{display:grid;gap:16px}
+.wtxt .narr,.wtxt .star{margin:0!important}
+.clip{margin:0;border:var(--border);background:#F5F6FA;box-shadow:8px 8px 0 var(--red);transform:rotate(-1.5deg)}
+.clip img{display:block;width:100%;height:auto}
+.clip figcaption{font:700 .72rem var(--f-mono);letter-spacing:.06em;padding:8px 10px;border-top:3px solid var(--ink);background:var(--paper);color:var(--ink)}
+.win + .narr{margin-top:16px}
 .star{display:flex;gap:16px;align-items:center;border:var(--border);background:var(--haz);box-shadow:8px 8px 0 var(--ink);padding:16px 20px}
 .star .ico{font-size:2.6rem;line-height:1;color:var(--red);-webkit-text-stroke:2px var(--ink)}
 .star b{display:block;font-family:var(--f-display);font-size:1.7rem;font-weight:400;text-transform:uppercase}
@@ -180,8 +188,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <section class="ch" id="story"><div class="wrap">
   <div class="chead"><span class="num">01</span><div><small><span lang="en">Chapter one</span><span lang="ar">الفصل الأول</span> <span class="jp">第一章</span></small><h2><span lang="en">My story</span><span lang="ar">حكايتي</span></h2></div></div>
   <p class="narr"><span lang="en">It started at <b>Tuwaiq Academy</b>, in the <b>Emerging Technologies &amp; Virtual Worlds bootcamp</b>. I walked in with one passion: learning the technologies that blend the real and the virtual, <b>VR, AR and mixed reality</b>, and building worlds people can step inside.</span><span lang="ar">البداية كانت في <b>أكاديمية طويق</b>، في <b>معسكر التقنيات الناشئة والعوالم الافتراضية</b>. دخلته ومعي شغف واحد: أتعلّم التقنيات اللي تمزج الواقع بالافتراضي، <b>الواقع الافتراضي والمعزز والمختلط</b>، وأبني عوالم يدخلها الناس بأنفسهم.</span></p>
+  <div class="win">
+    <figure class="clip"><img src="media/rana-distinguished.png" alt="Tuwaiq Academy distinguished bootcamp students, 27 Sep to 1 Oct: Developer Rana Al-Rashidi" loading="lazy"><figcaption><span lang="en">Tuwaiq Academy announcement · week one</span><span lang="ar">إعلان أكاديمية طويق · أول أسبوع</span></figcaption></figure>
+    <div class="wtxt">
   <div class="star"><span class="ico" aria-hidden="true">★</span><div><b><span lang="en">Distinguished student, week one</span><span lang="ar">من الطلاب المتميزين… من أول أسبوع</span></b><small><span lang="en">Tuwaiq Academy · 27 Sep – 1 Oct · Developer Rana Al-Rashidi, Emerging Technologies &amp; Virtual Worlds bootcamp</span><span lang="ar">أكاديمية طويق · 27 سبتمبر – 1 أكتوبر · المطوّرة رنا الرشيدي، معسكر التقنيات الناشئة والعوالم الافتراضية</span></small></div></div>
   <p class="narr"><span lang="en">In the very <b>first week</b> of the bootcamp, I was named one of Tuwaiq Academy's <b>distinguished students</b>. That gave me the push to aim higher, all the way to the graduation project.</span><span lang="ar">ومن <b>أول أسبوع</b> في المعسكر، صرت من <b>الطلاب المتميزين</b> في أكاديمية طويق. وهذا عطاني دفعة أطمح لأبعد… لين وصلنا مشروع التخرّج.</span></p>
+    </div>
+  </div>
   <p class="narr"><span lang="en">Fire Fighters VR was our <b>graduation project</b>. Four of us, the <b>XR Developers Team</b>, set out to build something people don't just watch, but do together: a fire crew where nobody can finish the mission alone.</span><span lang="ar">ورجال الإطفاء VR كان <b>مشروع تخرّجنا</b>. كنا أربع، <b>فريق XR Developers</b>، وحطّينا هدفنا نبني شي ما يتفرج عليه الناس بس… يعيشونه مع بعض: طاقم إطفاء ما أحد يقدر يخلّص المهمة لحاله.</span></p>
   <p class="narr"><span lang="en">I was the <b>lead programmer and VR developer</b>. I wrote the core systems, connected the <b>Logitech G29</b> wheel and pedals so the truck really drives, programmed the <b>ESP32</b> that turns on a real emergency lamp in the room, rigged the firefighters with <b>IK</b> and animations, and built the fire-station mission and the truck driving.</span><span lang="ar">كنت <b>المبرمجة الرئيسية ومطوّرة الـ VR</b>. برمجت الأنظمة الأساسية، وربطت <b>دركسون Logitech G29</b> والدواسات عشان الشاحنة تنساق فعلًا، وبرمجت <b>ESP32</b> اللي يشغّل لمبة طوارئ حقيقية في الغرفة، وركّبت هياكل شخصيات رجال الإطفاء بالـ <b>IK</b> والحركات، وبنيت مهمة محطة الإطفاء وقيادة الشاحنة.</span></p>
 </div></section>
@@ -214,16 +227,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <header><h3><span lang="en">The Driver</span><span lang="ar">السائق</span></h3><span class="plat">WINDOWS · PC VR</span></header>
       <div class="in">
         <svg class="pad" viewBox="0 0 520 220" role="img" aria-label="Steering wheel and pedals">
-          <g fill="none" stroke="#0E0D0C" stroke-width="6" stroke-linecap="round">
-            <circle cx="170" cy="105" r="78" fill="#EEEAE1"/><circle cx="170" cy="105" r="22" fill="#D8231B"/>
-            <path d="M97 120h52M191 120h52M170 127v55"/>
-          </g>
-          <g stroke="#0E0D0C" stroke-width="5" fill="#E2DDD1">
-            <rect x="330" y="80" width="40" height="110" rx="8"/><rect x="385" y="80" width="40" height="110" rx="8"/><rect x="440" y="80" width="40" height="110" rx="8"/>
-          </g>
+          <g transform="translate(170 92)">
+  <rect x="-52.2" y="55.8" width="104.4" height="36.0" rx="9.0" fill="#3a3836" stroke="#0E0D0C" stroke-width="4.5"/>
+  <path d="M-27.0 -46.8l-27.0 -12.6M27.0 -46.8l27.0 -12.6" stroke="#0E0D0C" stroke-width="8.1" stroke-linecap="round"/>
+  <circle r="72.0" fill="none" stroke="#0E0D0C" stroke-width="19.8"/>
+  <circle r="72.0" fill="none" stroke="#4a4744" stroke-width="9.0" stroke-dasharray="2.7 5.4"/>
+  <path d="M-66.6 -5.4h43.2l9.0 18.0v16.2h-52.2zM66.6 -5.4h-43.2l-9.0 18.0v16.2h52.2zM-14.4 27.0h28.8l7.2 41.4h-43.2z" fill="#2b2a28" stroke="#0E0D0C" stroke-width="3.6" stroke-linejoin="round"/>
+  <circle r="25.2" fill="#2b2a28" stroke="#0E0D0C" stroke-width="4.5"/>
+  <circle r="13.5" fill="#D8231B" stroke="#0E0D0C" stroke-width="3.6"/>
+  <g stroke="#0E0D0C" stroke-width="1.8"><circle cx="-50.4" cy="7.2" r="4.5" fill="#F2B705"/><circle cx="-37.8" cy="7.2" r="4.5" fill="#EEEAE1"/><circle cx="37.8" cy="7.2" r="4.5" fill="#3B8EDB"/><circle cx="50.4" cy="7.2" r="4.5" fill="#3DBE6A"/><circle cx="63.0" cy="-1.8" r="3.6" fill="#D8231B"/><circle cx="-63.0" cy="-1.8" r="3.6" fill="#EEEAE1"/></g>
+  <path d="M0 -73.8v9.0" stroke="#D8231B" stroke-width="7.2"/>
+</g>
           <g fill="#0E0D0C" font-family="Space Mono,monospace" font-size="15" font-weight="700" text-anchor="middle">
-            <text x="350" y="212">CLUTCH</text><text x="405" y="212">BRAKE</text><text x="460" y="212">GAS</text><text x="170" y="212">LOGITECH G29</text>
-          </g>
+          <rect x="318" y="190" width="182" height="8" fill="#0E0D0C"/>
+          <g transform="translate(350 0)"><rect x="-22" y="70" width="44" height="118" rx="8" fill="#3a3836" stroke="#0E0D0C" stroke-width="5"/><rect x="-15" y="82" width="30" height="92" rx="5" fill="#9a958d" stroke="#0E0D0C" stroke-width="3"/><path d="M-9 94h18M-9 106h18M-9 118h18M-9 130h18M-9 142h18M-9 154h18" stroke="#0E0D0C" stroke-width="3"/><text x="0" y="210">CLUTCH</text></g><g transform="translate(409 0)"><rect x="-22" y="70" width="44" height="118" rx="8" fill="#3a3836" stroke="#0E0D0C" stroke-width="5"/><rect x="-15" y="82" width="30" height="92" rx="5" fill="#9a958d" stroke="#0E0D0C" stroke-width="3"/><path d="M-9 94h18M-9 106h18M-9 118h18M-9 130h18M-9 142h18M-9 154h18" stroke="#0E0D0C" stroke-width="3"/><text x="0" y="210">BRAKE</text></g><g transform="translate(468 0)"><rect x="-22" y="70" width="44" height="118" rx="8" fill="#3a3836" stroke="#0E0D0C" stroke-width="5"/><rect x="-15" y="82" width="30" height="92" rx="5" fill="#9a958d" stroke="#0E0D0C" stroke-width="3"/><path d="M-9 94h18M-9 106h18M-9 118h18M-9 130h18M-9 142h18M-9 154h18" stroke="#0E0D0C" stroke-width="3"/><text x="0" y="210">GAS</text></g>
+          <text x="170" y="212">LOGITECH G29</text></g>
         </svg>
         <ul>
           <li><span lang="en"><b>Logitech G29</b> steering wheel and pedals to drive the truck</span><span lang="ar"><b>دركسون Logitech G29</b> والدواسات لسواقة الشاحنة</span></li>
@@ -266,7 +284,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <div class="chead"><span class="num">05</span><div><small><span lang="en">Chapter five</span><span lang="ar">الفصل الخامس</span> <span class="jp">第五章</span></small><h2><span lang="en">The hardware</span><span lang="ar">الأجهزة</span></h2></div></div>
   <div class="hw">
     <article class="hwc"><svg viewBox="0 0 200 110" aria-hidden="true"><g fill="none" stroke="#0E0D0C" stroke-width="6"><rect x="30" y="12" width="140" height="70" rx="6" fill="#EEEAE1"/><path d="M80 98h40M100 82v16"/></g></svg><h4><span lang="en">Windows PC</span><span lang="ar">كمبيوتر ويندوز</span></h4><p><span lang="en">Runs the Driver station and the PC VR headset.</span><span lang="ar">يشغّل محطة السائق ونظارة الـ VR.</span></p></article>
-    <article class="hwc"><svg viewBox="0 0 200 110" aria-hidden="true"><g fill="none" stroke="#0E0D0C" stroke-width="6"><circle cx="100" cy="55" r="44" fill="#EEEAE1"/><circle cx="100" cy="55" r="12" fill="#D8231B"/><path d="M58 64h30M112 64h30M100 67v30"/></g></svg><h4>Logitech G29</h4><p><span lang="en">Wheel and pedals: physics-based driving.</span><span lang="ar">دركسون ودواسات: سواقة بفيزياء حقيقية.</span></p></article>
+    <article class="hwc"><svg viewBox="0 0 200 110" aria-hidden="true"><g transform="translate(100 48)">
+  <rect x="-29.0" y="31.0" width="58.0" height="20.0" rx="5.0" fill="#3a3836" stroke="#0E0D0C" stroke-width="2.5"/>
+  <path d="M-15.0 -26.0l-15.0 -7.0M15.0 -26.0l15.0 -7.0" stroke="#0E0D0C" stroke-width="4.5" stroke-linecap="round"/>
+  <circle r="40.0" fill="none" stroke="#0E0D0C" stroke-width="11.0"/>
+  <circle r="40.0" fill="none" stroke="#4a4744" stroke-width="5.0" stroke-dasharray="1.5 3.0"/>
+  <path d="M-37.0 -3.0h24.0l5.0 10.0v9.0h-29.0zM37.0 -3.0h-24.0l-5.0 10.0v9.0h29.0zM-8.0 15.0h16.0l4.0 23.0h-24.0z" fill="#2b2a28" stroke="#0E0D0C" stroke-width="2.0" stroke-linejoin="round"/>
+  <circle r="14.0" fill="#2b2a28" stroke="#0E0D0C" stroke-width="2.5"/>
+  <circle r="7.5" fill="#D8231B" stroke="#0E0D0C" stroke-width="2.0"/>
+  <g stroke="#0E0D0C" stroke-width="1.0"><circle cx="-28.0" cy="4.0" r="2.5" fill="#F2B705"/><circle cx="-21.0" cy="4.0" r="2.5" fill="#EEEAE1"/><circle cx="21.0" cy="4.0" r="2.5" fill="#3B8EDB"/><circle cx="28.0" cy="4.0" r="2.5" fill="#3DBE6A"/><circle cx="35.0" cy="-1.0" r="2.0" fill="#D8231B"/><circle cx="-35.0" cy="-1.0" r="2.0" fill="#EEEAE1"/></g>
+  <path d="M0 -41.0v5.0" stroke="#D8231B" stroke-width="4.0"/>
+</g></svg><h4>Logitech G29</h4><p><span lang="en">Wheel and pedals: physics-based driving.</span><span lang="ar">دركسون ودواسات: سواقة بفيزياء حقيقية.</span></p></article>
     <article class="hwc"><svg viewBox="0 0 200 110" aria-hidden="true"><g stroke="#0E0D0C" stroke-width="6" fill="#EEEAE1"><rect x="35" y="25" width="130" height="58" rx="24"/></g><g fill="#0E0D0C"><circle cx="78" cy="54" r="14"/><circle cx="122" cy="54" r="14"/></g></svg><h4>Meta Quest 3</h4><p><span lang="en">Standalone headset for the Assistant.</span><span lang="ar">نظارة مستقلة للمساعد.</span></p></article>
     <article class="hwc"><svg viewBox="0 0 200 110" aria-hidden="true"><g stroke="#0E0D0C" stroke-width="5"><rect x="55" y="30" width="90" height="60" rx="6" fill="#2b2b2b"/><g fill="#F2B705"><rect x="70" y="18" width="6" height="12"/><rect x="85" y="18" width="6" height="12"/><rect x="100" y="18" width="6" height="12"/><rect x="115" y="18" width="6" height="12"/></g></g><circle cx="100" cy="60" r="12" fill="#D8231B" stroke="#0E0D0C" stroke-width="4"/></svg><h4>ESP32</h4><p><span lang="en">Microcontroller + relay that drives a real lamp.</span><span lang="ar">متحكّم صغير مع ريلاي يشغّل لمبة حقيقية.</span></p></article>
   </div>
