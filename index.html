@@ -268,6 +268,9 @@ section.ch{padding-block:clamp(56px,8vw,100px);border-bottom:var(--border)}
 .ep p{font-size:.92rem;color:var(--ink2)}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font:700 .68rem var(--f-mono);border:2px solid var(--ink);padding:1px 6px;text-transform:uppercase}
+.mp{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.mp span{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);background:var(--paper);box-shadow:3px 3px 0 var(--red);padding:4px 8px 4px 6px;font:700 .7rem var(--f-mono);letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.mp svg{width:20px;height:20px;flex:none;color:var(--red)}
 .elinks{display:flex;flex-wrap:wrap;gap:8px}
 .elinks a{font:700 .74rem var(--f-mono);text-transform:uppercase;text-decoration:none;background:var(--ink);color:var(--paper);padding:5px 9px}
 .elinks a:hover{background:var(--red)}
@@ -874,7 +877,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const CAT = {xr:'XR', cyber:'Cyber', drone:'Drone', code:'Code', art:'Art & 3D', biz:'Business'};
 const CUR = {xr:'xr', cyber:'cyber', drone:'drone', code:'game', art:'art', biz:'biz'};
 const P = [
-  {w:'xr', t:'Fire Fighters VR', s:'Online multiplayer firefighting simulator', d:'Online multiplayer VR: two players join the same session from anywhere, one on Windows PC VR with a G29 wheel, the other on Meta Quest 3. Take the emergency call, drive the fire truck and put out the fire together, talking over voice chat.', tags:['Unity','C#','Online multiplayer','Cross-play','Meta Quest'], l:[['More','fire-fighters/'],['GitHub',GH+'Fire-Fighters-Multiyplayer-VR'],['Demo · Windows PC VR',GH+'Fire-Fighters-Multiyplayer-VR/releases/download/v1.0.0/FireFighters-Windows.zip'],['Demo · Quest 3 APK',GH+'Fire-Fighters-Multiyplayer-VR/releases/download/v1.0.1/FireFightersVR.apk']], y:'2026'},
+  {w:'xr', mp:1, t:'Fire Fighters VR', s:'Online multiplayer firefighting simulator', d:'Online multiplayer VR: two players join the same session from anywhere, one on Windows PC VR with a G29 wheel, the other on Meta Quest 3. Take the emergency call, drive the fire truck and put out the fire together, talking over voice chat.', tags:['Unity','C#','Online multiplayer','Cross-play','Meta Quest'], l:[['More','fire-fighters/'],['GitHub',GH+'Fire-Fighters-Multiyplayer-VR'],['Demo · Windows PC VR',GH+'Fire-Fighters-Multiyplayer-VR/releases/download/v1.0.0/FireFighters-Windows.zip'],['Demo · Quest 3 APK',GH+'Fire-Fighters-Multiyplayer-VR/releases/download/v1.0.1/FireFightersVR.apk']], y:'2026'},
   {w:'xr', t:'The Golden Book', s:'Makr Al-Shayaheen · VR adventure', d:'A VR adventure inside Makr Al-Shayaheen, the cave where Shaheen falcons nest.', tags:['VR','Unity'], l:[['More','golden-book/']]},
   {w:'xr', t:'Darb AR', s:'Interactive smart transit card', d:'A public transport app that combines augmented reality, an interactive NFC card and a chatbot.', tags:['AR','NFC','Chatbot','UI/UX'], l:[]},
   {w:'drone', also:'xr', t:'AR Drone Training', s:'Assemble a drone in AR', d:'An augmented reality app that teaches drone assembly step by step.', tags:['Unity','C#','AR'], l:[]},
@@ -900,11 +903,19 @@ const B = [
   {t:'DigiPen Animation Studio', o:'DigiPen · 2023', s:'ANI', c:'art'},
   {t:'Business Model Canvas', o:'Social Development Bank · 2022', s:'BMC'},
 ];
+const MP_ICONS = [
+  ['2 players','<circle cx="8" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.8"/><path d="M2.5 20c0-3.6 2.5-6 5.5-6s5.5 2.4 5.5 6M13 15.2c1-.8 2.2-1.2 3.5-1.2 2.7 0 5 2.2 5 5.6"/>'],
+  ['Online','<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/>'],
+  ['Voice chat','<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/>'],
+  ['PC + Quest cross-play','<rect x="2" y="4" width="11" height="8" rx="1"/><path d="M5.5 15.5h4M7.5 12v3.5"/><path d="M13.5 13.5h7.5a1.5 1.5 0 0 1 1.5 1.5v2.5a1.5 1.5 0 0 1-1.5 1.5h-1.8l-1.3-1.6h-1.8L14.8 19h-1.3a1.5 1.5 0 0 1-1.5-1.5V15a1.5 1.5 0 0 1 1.5-1.5z"/>'],
+  ['Private room code','<rect x="4.5" y="10.5" width="15" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/>'],
+];
+const mpRow = () => `<div class="mp" aria-label="Online multiplayer features">${MP_ICONS.map(([l,i])=>`<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${i}</svg>${esc(l)}</span>`).join('')}</div>`;
 let epn = 0;
 const ep = p => `<article class="ep" data-cursor="${CUR[p.w]}">
   <div class="eh"><span>EP.${String(++epn).padStart(2,'0')} · ${esc(CAT[p.w])}${p.also?' / '+esc(CAT[p.also]):''}</span>${p.y?`<b>${p.y}</b>`:''}</div>
   <h3>${esc(p.t)}<small>${esc(p.s)}</small></h3>
-  <div style="display:grid;gap:10px;align-content:start"><p>${esc(p.d)}</p><div class="tags">${p.tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>
+  <div style="display:grid;gap:10px;align-content:start"><p>${esc(p.d)}</p><div class="tags">${p.tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>${p.mp?mpRow():''}</div>
   <div class="elinks">${p.l.length ? p.l.map(([a,h])=>/^https?:/.test(h) ? `<a href="${h}" target="_blank" rel="noopener">${esc(a)} ↗</a>` : `<a href="${h}" style="background:var(--red);color:var(--paper)">${esc(a)} →</a>`).join('') : '<span class="tag" style="border-style:dashed">Case study</span>'}</div></article>`;
 const REPOS = [
   {n:'Fire-Fighters-Multiyplayer-VR', d:'Cooperative VR multiplayer firefighting training simulator.', lang:'C#', up:'Nov 2026', w:'xr'},
@@ -1289,7 +1300,7 @@ document.querySelectorAll('.rana-mount').forEach(el => el.innerHTML = RANA);
 /* ---------- first-person Quest viewer ---------- */
 const INK='#0E0D0C', PAP='#EEEAE1', RED='#D8231B', GOLD='#E8B53A', SKIN='#efd3b6';
 const VR = {
-  fire:{name:'Fire Fighters VR', sub:'Online multiplayer VR · Windows + Meta Quest', d:'Online multiplayer: you and a teammate join one session from different places and devices with a private room code, answer the emergency call, drive the fire truck and put the fire out together, talking over voice chat. Windows PC VR and Meta Quest 3 play together. Built in Unity with C# and Unity Multiplayer Services.', tags:['Unity','C#','Online multiplayer','Cross-play','Meta Quest','XR Interaction Toolkit'], more:[['More','fire-fighters/']], gh:GH+'Fire-Fighters-Multiyplayer-VR',
+  fire:{mp:1, name:'Fire Fighters VR', sub:'Online multiplayer VR · Windows + Meta Quest', d:'Online multiplayer: you and a teammate join one session from different places and devices with a private room code, answer the emergency call, drive the fire truck and put the fire out together, talking over voice chat. Windows PC VR and Meta Quest 3 play together. Built in Unity with C# and Unity Multiplayer Services.', tags:['Unity','C#','Online multiplayer','Cross-play','Meta Quest','XR Interaction Toolkit'], more:[['More','fire-fighters/']], gh:GH+'Fire-Fighters-Multiyplayer-VR',
     demos:[['Demo · Windows PC VR (Driver)',GH+'Fire-Fighters-Multiyplayer-VR/releases/download/v1.0.0/FireFighters-Windows.zip'],['Demo · Quest 3 APK (Assistant)',GH+'Fire-Fighters-Multiyplayer-VR/releases/download/v1.0.1/FireFightersVR.apk'],['All releases',GH+'Fire-Fighters-Multiyplayer-VR/releases']],
     act:'HOLD CLICK · SPRAY WATER', score:'FIRES OUT', sky:['#120a09','#6b1610'], ground:'#1f1b19', grid:'rgba(238,234,225,.16)', spawn:['flame','house','flame','smoke','flame','hydrant','house'], buddy:{k:'firefighter',x:-1.5,z:3.4}, hands:'hose', walk:1.8},
   golden:{name:'The Golden Book', sub:'Makr Al-Shayaheen · Saudi VR adventure', d:'A VR adventure inside Makr Al-Shayaheen, the cave where Shaheen falcons nest. Follow your guide through the cave, watch the falcons fly over you, and collect the pages of the golden book.', tags:['VR','Unity','Meta Quest'], more:[['More','golden-book/']],
@@ -1326,7 +1337,7 @@ function vrLoad(k){
   document.getElementById('vrName').textContent = S.name.toUpperCase();
   document.getElementById('vrScoreL').textContent = S.score; document.getElementById('vrScore').textContent = k==='drone' ? '1/5' : '0';
   document.getElementById('vrAct').textContent = (fine ? S.act : S.act.replace('CLICK','TOUCH'));
-  document.getElementById('vrInfo').innerHTML = `<h4>${esc(S.name)}</h4><p style="font:700 .74rem var(--f-mono);letter-spacing:.08em;color:var(--red);margin-bottom:6px">${esc(S.sub.toUpperCase())}</p><p>${esc(S.d)}</p><div class="row"><div class="tags">${S.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><div class="elinks">${S.gh?`<a href="${S.gh}" target="_blank" rel="noopener">GitHub ↗</a>`:(S.more?'':'<span class="tag" style="border-style:dashed">Case study</span>')}${(S.demos||[]).map(([l,h])=>`<a href="${h}" target="_blank" rel="noopener" style="background:var(--red)">${esc(l)} ↗</a>`).join('')}${(S.more||[]).map(([l,h])=>`<a href="${h}" style="background:var(--red);color:var(--paper)">${esc(l)} →</a>`).join('')}</div></div>`;
+  document.getElementById('vrInfo').innerHTML = `<h4>${esc(S.name)}</h4><p style="font:700 .74rem var(--f-mono);letter-spacing:.08em;color:var(--red);margin-bottom:6px">${esc(S.sub.toUpperCase())}</p><p>${esc(S.d)}</p>${S.mp?mpRow():''}<div class="row"><div class="tags">${S.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><div class="elinks">${S.gh?`<a href="${S.gh}" target="_blank" rel="noopener">GitHub ↗</a>`:(S.more?'':'<span class="tag" style="border-style:dashed">Case study</span>')}${(S.demos||[]).map(([l,h])=>`<a href="${h}" target="_blank" rel="noopener" style="background:var(--red)">${esc(l)} ↗</a>`).join('')}${(S.more||[]).map(([l,h])=>`<a href="${h}" style="background:var(--red);color:var(--paper)">${esc(l)} →</a>`).join('')}</div></div>`;
 }
 document.querySelectorAll('.vr-tab').forEach(b => b.addEventListener('click', () => vrLoad(b.dataset.vr)));
 vrView.addEventListener('pointermove', e => { const r = vrView.getBoundingClientRect(); yawT = ((e.clientX-r.left)/r.width - .5) * 1.3; pitchT = ((e.clientY-r.top)/r.height - .5); ptr = {x:(e.clientX-r.left)*vw/r.width, y:(e.clientY-r.top)*vh/r.height}; });
@@ -1838,6 +1849,7 @@ const AR_RAW = {
  'All':'الكل','Cyber':'سيبراني','Drone':'درون','Code':'برمجة','Art & 3D':'فن وثلاثي الأبعاد',
  'Fire Fighters VR':'Fire Fighters VR — رجال الإطفاء','Online multiplayer firefighting simulator':'محاكي إطفاء جماعي أونلاين','Online multiplayer VR: two players join the same session from anywhere, one on Windows PC VR with a G29 wheel, the other on Meta Quest 3. Take the emergency call, drive the fire truck and put out the fire together, talking over voice chat.':'لعب جماعي أونلاين بالواقع الافتراضي: لاعبين يدخلون نفس الجلسة من أي مكان، واحد على كمبيوتر ويندوز بدركسون G29 والثاني على Meta Quest 3. تستقبلون البلاغ وتسوقون شاحنة الإطفاء وتطفون الحريق سوا، وتتكلمون مع بعض بالمحادثة الصوتية.',
  'Online multiplayer':'لعب جماعي أونلاين','Cross-play':'لعب بين الأجهزة',
+ '2 players':'لاعبين اثنين','Online':'أونلاين','Voice chat':'محادثة صوتية','PC + Quest cross-play':'كمبيوتر + كويست سوا','Private room code':'رمز غرفة خاص',
  'Case study':'دراسة حالة','The Golden Book':'الكتاب الذهبي','Saudi VR adventure':'مغامرة سعودية بالواقع الافتراضي','A virtual reality adventure set in a Saudi world.':'مغامرة بالواقع الافتراضي داخل عالم سعودي.',
  'Darb AR':'درب AR','Interactive smart transit card':'بطاقة نقل ذكية تفاعلية','A public transport app that combines augmented reality, an interactive NFC card and a chatbot.':'تطبيق نقل عام يجمع الواقع المعزز وبطاقة NFC تفاعلية ومساعد محادثة.',
  'AR Drone Training':'تدريب الدرون بالواقع المعزز','Assemble a drone in AR':'ركّب درون بالواقع المعزز','An augmented reality app that teaches drone assembly step by step.':'تطبيق واقع معزز يعلّمك تجميع الدرون خطوة بخطوة.',
