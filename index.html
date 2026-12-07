@@ -1933,5 +1933,123 @@ const h = location.hash.slice(1); if (['xr','cyber','drone'].includes(h)) apply(
 })();
 </script>
 
+<style>
+#ffgate{position:fixed;inset:0;z-index:99999;visibility:hidden;pointer-events:none;overflow:hidden}
+#ffgate.on{visibility:visible;pointer-events:all}
+#ffgate .door{position:absolute;inset:0;background:repeating-linear-gradient(180deg,#C21F18 0 24px,#9E140F 24px 29px,#0E0D0C 29px 32px);transform:translateY(-102%);transition:transform .55s cubic-bezier(.75,0,.25,1);display:grid;place-items:center;box-shadow:0 10px 0 #0E0D0C}
+#ffgate .door::after{content:"";position:absolute;left:0;right:0;bottom:0;height:26px;background:repeating-linear-gradient(-45deg,#F2B705 0 18px,#0E0D0C 18px 36px);border-top:4px solid #0E0D0C}
+#ffgate.down .door{transform:none}
+#ffgate.up .door{transition-duration:.85s}
+#ffgate .plate{background:#EEEAE1;color:#0E0D0C;border:5px solid #0E0D0C;box-shadow:10px 10px 0 #0E0D0C;padding:22px 34px;text-align:center;transform:rotate(-2deg);margin-top:-8vh}
+#ffgate .plate .k{font:700 3.4rem/1 "Noto Sans JP",sans-serif;color:#D8231B}
+#ffgate .plate .t{font:400 clamp(2rem,6vw,3.6rem)/1.1 "Anton","Lalezar",Impact,sans-serif;text-transform:uppercase;margin-top:6px}
+#ffgate .plate .s{font:700 .8rem "Space Mono",monospace;letter-spacing:.14em;margin-top:8px}
+#ffgate .lamps{display:flex;gap:14px;justify-content:center;margin-bottom:12px}
+#ffgate .lamps i{width:26px;height:16px;border:3px solid #0E0D0C;background:#D8231B;animation:ffblink .35s steps(2) infinite}
+#ffgate .lamps i+i{background:#3B8EDB;animation-delay:.175s}
+@keyframes ffblink{50%{opacity:.25}}
+#ffgate .trk{position:absolute;left:0;bottom:30px;width:min(340px,60vw);transform:translateX(-110%);z-index:2}
+#ffgate.run .trk{animation:ffdrive 1.15s cubic-bezier(.5,0,.6,1) forwards}
+@keyframes ffdrive{to{transform:translateX(calc(100vw + 10%))}}
+@media (prefers-reduced-motion:reduce){#ffgate{display:none!important}}
+</style>
+<div id="ffgate" aria-hidden="true">
+  <div class="door"><div class="plate"><div class="lamps"><i></i><i></i></div><div class="k">消防</div><div class="t" data-ff-title>Fire Fighters VR</div><div class="s">EMERGENCY · 998 · VR</div></div></div>
+  <svg class="trk" viewBox="0 0 214 106"><g stroke="#0E0D0C" stroke-width="4" stroke-linejoin="round" transform="translate(2 2)"><rect x="0" y="22" width="150" height="62" fill="#D8231B"/><path d="M150 84V36h34l26 26v22z" fill="#D8231B"/><path d="M158 42h24l20 20h-44z" fill="#9fd0e8"/><rect x="0" y="52" width="210" height="10" fill="#EEEAE1" stroke-width="3"/><g fill="#E2DDD1" stroke-width="3"><rect x="10" y="30" width="38" height="18"/><rect x="56" y="30" width="38" height="18"/><rect x="102" y="30" width="38" height="18"/></g><path d="M4 8h150M4 20h150M14 8v12M34 8v12M54 8v12M74 8v12M94 8v12M114 8v12M134 8v12" stroke="#EEEAE1" stroke-width="4"/><rect x="160" y="26" width="22" height="10" fill="#F2B705"><animate attributeName="fill" values="#F2B705;#D8231B;#F2B705" dur=".4s" repeatCount="indefinite"/></rect><g fill="#0E0D0C"><circle cx="40" cy="86" r="16"/><circle cx="168" cy="86" r="16"/></g><g fill="#9a958d" stroke-width="3"><circle cx="40" cy="86" r="6"/><circle cx="168" cy="86" r="6"/></g></g></svg>
+</div>
+<script>
+(() => {
+  const g = document.getElementById('ffgate');
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="fire-fighters/"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault();
+    try { if (localStorage.getItem('rana-lang') === 'ar') g.querySelector('[data-ff-title]').textContent = 'رجال الإطفاء VR'; else g.querySelector('[data-ff-title]').textContent = 'Fire Fighters VR'; sessionStorage.setItem('ff-gate', '1'); } catch (err) {}
+    g.classList.add('on'); void g.offsetWidth; g.classList.add('down');
+    setTimeout(() => g.classList.add('run'), 350);
+    setTimeout(() => { location.href = a.getAttribute('href'); }, 1250);
+  });
+  addEventListener('pageshow', ev => { if (ev.persisted) g.classList.remove('on', 'down', 'run', 'up'); });
+})();
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Lalezar&family=Anton&display=swap">
+<style>
+#gbgate{position:fixed;inset:0;z-index:99999;visibility:hidden;pointer-events:none;perspective:1800px;overflow:hidden}
+#gbgate.on{visibility:visible;pointer-events:all}
+#gbgate .half{position:absolute;top:0;bottom:0;width:50.2%;background:
+  radial-gradient(1.4px 1.4px at 20% 30%,#F7E8C4 50%,transparent 51%) 0 0/90px 70px,
+  radial-gradient(1px 1px at 70% 60%,#F7E8C4 50%,transparent 51%) 0 0/60px 80px,
+  radial-gradient(circle at 50% 50%,#243058 0,#1B2340 60%,#121830 100%);
+  transition:transform .65s cubic-bezier(.75,0,.25,1);backface-visibility:hidden}
+#gbgate .half.l{left:0;transform:translateX(-102%);transform-origin:left center;box-shadow:inset -6px 0 0 #0E0D0C}
+#gbgate .half.r{right:0;transform:translateX(102%);transform-origin:right center;box-shadow:inset 6px 0 0 #0E0D0C}
+#gbgate .half::before{content:"";position:absolute;inset:26px;border:3px solid #F2A93B;outline:1px solid #B8692E;outline-offset:6px}
+#gbgate .half.l::before{right:-3px;border-right:0}#gbgate .half.r::before{left:-3px;border-left:0}
+#gbgate .half::after{content:"";position:absolute;top:0;bottom:0;width:18px;background:
+  linear-gradient(135deg,transparent 50%,#141210 50%) 0 0/18px 18px,linear-gradient(45deg,#C8392B 50%,transparent 50%) 0 0/18px 18px,#B8692E}
+#gbgate .half.l::after{left:0}#gbgate .half.r::after{right:0}
+#gbgate.close .half{transform:none}
+#gbgate.open .half{transition:transform 1.15s cubic-bezier(.6,0,.2,1)}
+#gbgate.open .half.l{transform:rotateY(-105deg)}
+#gbgate.open .half.r{transform:rotateY(105deg)}
+#gbgate .c{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#F7E8C4;z-index:3}
+#gbgate .c > div{display:grid;justify-items:center;gap:6px}
+#gbgate .c *{opacity:0;transform:translateY(18px);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1)}
+#gbgate .c > div{opacity:1;transform:none}
+#gbgate.show .c *{opacity:1;transform:none}
+#gbgate.show .c .st{transition-delay:.05s}#gbgate.show .c .em{transition-delay:.15s}#gbgate.show .c .t1{transition-delay:.35s}#gbgate.show .c .t2{transition-delay:.5s}#gbgate.show .c .sr{transition-delay:.65s}#gbgate.show .c .ou{transition-delay:.8s}
+#gbgate.hide .c *{opacity:0;transform:translateY(-14px) scale(.98);transition-delay:0s!important;transition-duration:.35s}
+#gbgate .em{width:min(130px,26vw);height:auto;filter:drop-shadow(0 0 18px rgba(242,169,59,.55));animation:gbpulse 2.2s ease-in-out infinite}
+@keyframes gbpulse{50%{filter:drop-shadow(0 0 34px rgba(242,169,59,.9))}}
+#gbgate .st{font:700 .8rem "Space Mono",monospace;letter-spacing:.3em;color:#F2A93B}
+#gbgate .t1{font:700 clamp(2.6rem,8vw,5.6rem)/1.15 "Aref Ruqaa","Anton",serif;background:linear-gradient(100deg,#B8692E 0%,#F2A93B 30%,#FFF4D2 45%,#F2A93B 60%,#B8692E 100%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gbshine 2.4s linear infinite;text-shadow:none}
+@keyframes gbshine{to{background-position:-250% 0}}
+#gbgate .t2{font:700 clamp(1.4rem,4vw,2.4rem) "Aref Ruqaa","Lalezar",serif;color:#F7E8C4}
+#gbgate .sr{margin-top:6px;display:flex;gap:10px;align-items:center;font:400 1.05rem "Lalezar","Anton",sans-serif;letter-spacing:.06em;color:#F7E8C4}
+#gbgate .sr i{width:60px;height:10px;background:linear-gradient(135deg,transparent 50%,#141210 50%) 0 0/10px 10px,linear-gradient(45deg,#C8392B 50%,transparent 50%) 0 0/10px 10px,#B8692E}
+#gbgate .ou{font:700 .78rem "Space Mono",monospace;letter-spacing:.2em;color:#F2A93B}
+#gbgate .dust{position:absolute;inset:0;z-index:2;pointer-events:none}
+#gbgate .dust b{position:absolute;bottom:-10px;width:5px;height:5px;border-radius:50%;background:#F2A93B;box-shadow:0 0 8px #F2A93B;opacity:0;animation:gbdust 3s linear infinite}
+#gbgate.show .dust b{opacity:1}
+@keyframes gbdust{0%{transform:translateY(0) translateX(0);opacity:0}15%{opacity:1}100%{transform:translateY(-105vh) translateX(40px);opacity:0}}
+#gbgate .falcon{position:absolute;top:22%;left:0;width:120px;z-index:4;transform:translateX(-160px);opacity:0}
+#gbgate.show .falcon{opacity:1;animation:gbfly 2.2s cubic-bezier(.4,0,.6,1) .3s forwards}
+@keyframes gbfly{0%{transform:translate(-160px,40px) rotate(8deg)}50%{transform:translate(48vw,-10px) rotate(-4deg)}100%{transform:translate(calc(100vw + 160px),-60px) rotate(-10deg)}}
+#gbgate .falcon .w{transform-box:view-box;transform-origin:60px 34px;animation:gbflap .32s ease-in-out infinite alternate}
+@keyframes gbflap{to{transform:scaleY(-.55)}}
+@media (prefers-reduced-motion:reduce){#gbgate{display:none!important}}
+</style>
+<div id="gbgate" aria-hidden="true">
+  <div class="half l"></div><div class="half r"></div>
+  <div class="dust"><b style="left:8%;animation-delay:.1s"></b><b style="left:18%;animation-delay:1.2s"></b><b style="left:29%;animation-delay:.6s"></b><b style="left:41%;animation-delay:1.8s"></b><b style="left:52%;animation-delay:.3s"></b><b style="left:63%;animation-delay:1.5s"></b><b style="left:74%;animation-delay:.9s"></b><b style="left:85%;animation-delay:2.1s"></b><b style="left:93%;animation-delay:.5s"></b></div>
+  <svg class="falcon" viewBox="0 0 120 70"><g fill="#1B2340" stroke="#F2A93B" stroke-width="2" stroke-linejoin="round"><path class="w" d="M60 32C50 18 30 8 4 10 20 16 34 24 44 34L60 38 76 34C86 24 100 16 116 10 90 8 70 18 60 32Z"/><path d="M54 36L60 54 66 36Z"/><circle cx="60" cy="31" r="5"/><path d="M60 26l4 -3 -1 5z" fill="#F2A93B" stroke="none"/></g></svg>
+  <div class="c"><div>
+    <span class="st" data-gb="st">GABŌ STUDIO · 画房</span>
+    <img class="em" src="golden-book/media/emblem.png" alt="">
+    <span class="t1" data-gb="t1">The Golden Book</span>
+    <span class="t2" data-gb="t2">Makar Al-Shiyaheen</span>
+    <span class="sr"><i></i><span data-gb="sr">KHARAREEF · TALE ONE</span><i></i></span>
+    <span class="ou" data-gb="ou">ONCE UPON A TIME · VR</span>
+  </div></div>
+</div>
+<script>
+window.gbText = function(g){ let ar=false; try{ ar = localStorage.getItem('rana-lang')==='ar'; }catch(e){}
+  if(!ar) return; const T={st:'استديو قابو · 画房',t1:'الكتاب الذهبي',t2:'ماكر الشياهين',sr:'خراريف · الخرّوفة الأولى',ou:'كان يا ما كان · VR'};
+  g.querySelectorAll('[data-gb]').forEach(n=>n.textContent=T[n.dataset.gb]); };
+</script>
+<script>
+(() => {
+  const g = document.getElementById('gbgate'); gbText(g);
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="golden-book/"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault(); gbText(g); try { sessionStorage.setItem('gb-gate','1'); } catch (err) {}
+    g.classList.add('on'); void g.offsetWidth; g.classList.add('close');
+    setTimeout(() => g.classList.add('show'), 550);
+    setTimeout(() => { location.href = a.getAttribute('href'); }, 2300);
+  });
+  addEventListener('pageshow', ev => { if (ev.persisted) g.className = ''; });
+})();
+</script>
 </body>
 </html>
