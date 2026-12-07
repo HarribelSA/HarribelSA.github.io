@@ -1964,10 +1964,11 @@ const h = location.hash.slice(1); if (['xr','cyber','drone'].includes(h)) apply(
     const a = e.target.closest('a[href^="fire-fighters/"]');
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     e.preventDefault();
+    try { const au = new Audio('media/sfx/siren.mp3'); au.volume = .55; au.play().catch(() => {}); } catch (err) {}
     try { if (localStorage.getItem('rana-lang') === 'ar') g.querySelector('[data-ff-title]').textContent = 'رجال الإطفاء VR'; else g.querySelector('[data-ff-title]').textContent = 'Fire Fighters VR'; sessionStorage.setItem('ff-gate', '1'); } catch (err) {}
     g.classList.add('on'); void g.offsetWidth; g.classList.add('down');
     setTimeout(() => g.classList.add('run'), 350);
-    setTimeout(() => { location.href = a.getAttribute('href'); }, 1250);
+    setTimeout(() => { location.href = a.getAttribute('href'); }, 1900);
   });
   addEventListener('pageshow', ev => { if (ev.persisted) g.classList.remove('on', 'down', 'run', 'up'); });
 })();
@@ -2043,10 +2044,11 @@ window.gbText = function(g){ let ar=false; try{ ar = localStorage.getItem('rana-
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href^="golden-book/"]');
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    e.preventDefault(); gbText(g); try { sessionStorage.setItem('gb-gate','1'); } catch (err) {}
+    e.preventDefault(); gbText(g);
+    try { const au = new Audio('media/sfx/falcon.mp3'); au.volume = .6; setTimeout(() => au.play().catch(() => {}), 450); } catch (err) {} try { sessionStorage.setItem('gb-gate','1'); } catch (err) {}
     g.classList.add('on'); void g.offsetWidth; g.classList.add('close');
     setTimeout(() => g.classList.add('show'), 550);
-    setTimeout(() => { location.href = a.getAttribute('href'); }, 2300);
+    setTimeout(() => { location.href = a.getAttribute('href'); }, 2500);
   });
   addEventListener('pageshow', ev => { if (ev.persisted) g.className = ''; });
 })();
