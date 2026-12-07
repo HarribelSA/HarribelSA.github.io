@@ -187,6 +187,45 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 </style>
 </head>
 <body>
+<style>
+#ffgate{position:fixed;inset:0;z-index:99999;visibility:hidden;pointer-events:none;overflow:hidden}
+#ffgate.on{visibility:visible;pointer-events:all}
+#ffgate .door{position:absolute;inset:0;background:repeating-linear-gradient(180deg,#C21F18 0 24px,#9E140F 24px 29px,#0E0D0C 29px 32px);transform:translateY(-102%);transition:transform .55s cubic-bezier(.75,0,.25,1);display:grid;place-items:center;box-shadow:0 10px 0 #0E0D0C}
+#ffgate .door::after{content:"";position:absolute;left:0;right:0;bottom:0;height:26px;background:repeating-linear-gradient(-45deg,#F2B705 0 18px,#0E0D0C 18px 36px);border-top:4px solid #0E0D0C}
+#ffgate.down .door{transform:none}
+#ffgate.up .door{transition-duration:.85s}
+#ffgate .plate{background:#EEEAE1;color:#0E0D0C;border:5px solid #0E0D0C;box-shadow:10px 10px 0 #0E0D0C;padding:22px 34px;text-align:center;transform:rotate(-2deg);margin-top:-8vh}
+#ffgate .plate .k{font:700 3.4rem/1 "Noto Sans JP",sans-serif;color:#D8231B}
+#ffgate .plate .t{font:400 clamp(2rem,6vw,3.6rem)/1.1 "Anton","Lalezar",Impact,sans-serif;text-transform:uppercase;margin-top:6px}
+#ffgate .plate .s{font:700 .8rem "Space Mono",monospace;letter-spacing:.14em;margin-top:8px}
+#ffgate .lamps{display:flex;gap:14px;justify-content:center;margin-bottom:12px}
+#ffgate .lamps i{width:26px;height:16px;border:3px solid #0E0D0C;background:#D8231B;animation:ffblink .35s steps(2) infinite}
+#ffgate .lamps i+i{background:#3B8EDB;animation-delay:.175s}
+@keyframes ffblink{50%{opacity:.25}}
+#ffgate .trk{position:absolute;left:0;bottom:30px;width:min(340px,60vw);transform:translateX(-110%);z-index:2}
+#ffgate.run .trk{animation:ffdrive 1.15s cubic-bezier(.5,0,.6,1) forwards}
+@keyframes ffdrive{to{transform:translateX(calc(100vw + 10%))}}
+@media (prefers-reduced-motion:reduce){#ffgate{display:none!important}}
+</style>
+<div id="ffgate" aria-hidden="true">
+  <div class="door"><div class="plate"><div class="lamps"><i></i><i></i></div><div class="k">消防</div><div class="t" data-ff-title>Fire Fighters VR</div><div class="s">EMERGENCY · 998 · VR</div></div></div>
+  <svg class="trk" viewBox="0 0 214 106"><g stroke="#0E0D0C" stroke-width="4" stroke-linejoin="round" transform="translate(2 2)"><rect x="0" y="22" width="150" height="62" fill="#D8231B"/><path d="M150 84V36h34l26 26v22z" fill="#D8231B"/><path d="M158 42h24l20 20h-44z" fill="#9fd0e8"/><rect x="0" y="52" width="210" height="10" fill="#EEEAE1" stroke-width="3"/><g fill="#E2DDD1" stroke-width="3"><rect x="10" y="30" width="38" height="18"/><rect x="56" y="30" width="38" height="18"/><rect x="102" y="30" width="38" height="18"/></g><path d="M4 8h150M4 20h150M14 8v12M34 8v12M54 8v12M74 8v12M94 8v12M114 8v12M134 8v12" stroke="#EEEAE1" stroke-width="4"/><rect x="160" y="26" width="22" height="10" fill="#F2B705"><animate attributeName="fill" values="#F2B705;#D8231B;#F2B705" dur=".4s" repeatCount="indefinite"/></rect><g fill="#0E0D0C"><circle cx="40" cy="86" r="16"/><circle cx="168" cy="86" r="16"/></g><g fill="#9a958d" stroke-width="3"><circle cx="40" cy="86" r="6"/><circle cx="168" cy="86" r="6"/></g></g></svg>
+</div>
+<script>
+(() => {
+  const g = document.getElementById('ffgate');
+  let go = false; try { go = sessionStorage.getItem('ff-gate') === '1'; sessionStorage.removeItem('ff-gate'); } catch (e) {}
+  if (!go || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  try { if (localStorage.getItem('rana-lang') === 'ar') g.querySelector('[data-ff-title]').textContent = 'رجال الإطفاء VR'; } catch (e) {}
+  g.classList.add('on', 'down');
+  addEventListener('DOMContentLoaded', () => {
+    setTimeout(() => g.classList.add('run'), 150);
+    setTimeout(() => { g.classList.add('up'); g.classList.remove('down'); }, 750);
+    setTimeout(() => g.classList.remove('on', 'run', 'up'), 1700);
+  });
+})();
+</script>
+
 
 <header class="bar"><div class="wrap">
   <a class="back" href="../#xr"><span lang="en">← Back to the portfolio</span><span lang="ar">→ رجوع لملف الأعمال</span></a>
