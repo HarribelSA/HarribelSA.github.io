@@ -309,10 +309,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   }
   btn.addEventListener('click', () => setLang(html.lang === 'ar' ? 'en' : 'ar'));
   tabs.forEach(t => t.addEventListener('click', () => setTrailer(t.dataset.v)));
+  /* the page speaks the same language as the portfolio (shared setting); #ar / #en only pick the trailer */
   let l = 'en'; try { if (localStorage.getItem('rana-lang') === 'ar') l = 'ar'; } catch {}
-  const h = location.hash; if (h === '#ar' || h === '#en') { l = h.slice(1); }
   setLang(l);
-  if (h === '#ar' || h === '#en') document.getElementById('trailer').scrollIntoView();
+  const h = location.hash;
+  if (h === '#ar' || h === '#en') { setTrailer(h.slice(1)); document.getElementById('trailer').scrollIntoView(); }
 })();
 </script>
 </body>
