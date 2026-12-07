@@ -59,7 +59,11 @@ html[lang=en] [lang=ar], html[lang=ar] [lang=en]{display:none!important}
 .hero h1{font-family:var(--f-display);font-size:clamp(3.4rem,11vw,9rem);text-transform:uppercase;letter-spacing:.01em;color:var(--gold);text-shadow:5px 5px 0 var(--ink)}
 .hero .sub{font-family:var(--f-display);font-size:clamp(1.6rem,4.4vw,3rem);margin-top:8px;text-transform:uppercase}
 .hero .lede{max-width:62ch;margin-top:18px;font-size:1.12rem;color:#efe7d8}
-.stamp{position:absolute;top:28px;inset-inline-end:28px;z-index:3;transform:rotate(-8deg);border:5px solid var(--red);color:var(--red);background:rgba(238,234,225,.92);font-family:var(--f-display);font-size:clamp(1.4rem,3.4vw,2.4rem);padding:8px 18px;text-transform:uppercase;box-shadow:5px 5px 0 var(--ink)}
+.stamp{position:absolute;top:34px;inset-inline-end:3vw;z-index:3;display:grid;justify-items:center;gap:4px;transform:rotate(-8deg);border:6px double var(--red);outline:3px solid var(--red);outline-offset:5px;color:var(--red);background:rgba(238,234,225,.94);font-family:var(--f-display);font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.05;padding:12px 30px;text-transform:uppercase;box-shadow:10px 10px 0 var(--ink);animation:slam .7s cubic-bezier(.2,1.6,.4,1) .4s both}
+.stamp small{font:700 .74rem var(--f-mono);letter-spacing:.16em;color:var(--ink)}
+@keyframes slam{0%{opacity:0;transform:rotate(-22deg) scale(2.4)}60%{opacity:1}100%{opacity:1;transform:rotate(-8deg) scale(1)}}
+@media (max-width:700px){.stamp{top:18px;font-size:2rem;padding:8px 16px}.stamp small{font-size:.6rem}}
+@media (prefers-reduced-motion:reduce){.stamp{animation:none}}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{font:700 .9rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:3px solid var(--ink);padding:10px 18px;box-shadow:4px 4px 0 var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
 .btn.red{background:var(--red);color:var(--paper)}
@@ -235,7 +239,7 @@ window.gbText = function(g){ let ar=false; try{ ar = localStorage.getItem('rana-
 
 <section class="hero" aria-label="The Golden Book">
   <img class="bg" src="media/camp.jpg" alt="">
-  <div class="stamp"><span lang="en">Coming soon</span><span lang="ar">قريبًا</span></div>
+  <div class="stamp" role="note"><small>GABŌ STUDIO · 画房</small><span lang="en">Coming soon</span><span lang="ar">قريبًا</span><small><span lang="en">KHARAREEF · TALE ONE</span><span lang="ar">خراريف · الخرّوفة الأولى</span></small></div>
   <div class="wrap">
     <div class="kicker">
       <span class="chip red">VR · Meta Quest</span>
