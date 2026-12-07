@@ -82,6 +82,8 @@ section.ch{padding-block:64px 40px;border-bottom:var(--border)}
 .panel{position:relative;border:var(--border);background:var(--paper2);overflow:hidden;box-shadow:6px 6px 0 var(--ink);margin:0}
 .panel img{width:100%;height:100%;object-fit:cover}
 .panel.tall{grid-row:span 2}
+.panel.wide img{aspect-ratio:2.55/1;height:auto}
+.page .panel.p3 img{aspect-ratio:16/10}
 .p6{grid-column:span 6}.p4{grid-column:span 4}.p3{grid-column:span 3}.p2{grid-column:span 2}
 @media (max-width:760px){.p4,.p3,.p2{grid-column:span 6}.panel.tall{grid-row:auto}}
 .panel .cap{position:absolute;inset-inline-start:12px;bottom:12px;max-width:min(78%,520px);background:var(--paper);border:3px solid var(--ink);padding:10px 14px;font-size:.98rem;line-height:1.5;box-shadow:4px 4px 0 var(--ink)}
@@ -188,14 +190,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <div class="chead"><span class="num">02</span><div><small><span lang="en">Chapter two</span><span lang="ar">الفصل الثاني</span> <span class="jp">第二章</span></small><h2><span lang="en">The tale</span><span lang="ar">الحكاية</span></h2></div></div>
   <div class="page">
     <p class="narr"><span lang="en">Once upon a time… on the nights of Najd, the elders gathered the young around the fire and told <b>kharareef</b>: tales passed down from one generation to the next. This is one of them.</span><span lang="ar">كان يا ما كان… في ليالي نجد، كان الأجداد يجمعون الصغار حول النار ويحكون <b>الخراريف</b>: حكايات تنتقل من جيل لجيل. وهذي وحدة منها.</span></p>
-    <figure class="panel p4"><img src="media/waleed-manga.jpg" alt="A lone figure walking into the desert at night" loading="lazy">
-      <figcaption class="cap"><span lang="en"><b>Waleed</b> loved exploring. Three years ago he walked out toward a mysterious cave… and never came back.</span><span lang="ar"><b>وليد</b> كان يعشق الاستكشاف. قبل ثلاث سنوات طلع لكهفٍ غامض… وما رجع.</span></figcaption></figure>
-    <figure class="panel p2 tall"><img src="media/book.jpg" alt="The Golden Book menu floating by the campfire" loading="lazy">
+    <figure class="panel p6 wide"><img src="media/cave-manga.jpg" alt="Saad and his falcon looking toward the cave of Makar Al-Shiyaheen, drawn as manga" loading="lazy">
       <figcaption class="cap top"><span lang="en">The elders call it <b>Makar Al-Shiyaheen</b>: the lair where Shaheen falcons nest.</span><span lang="ar">يسمّونه الأولين <b>ماكر الشياهين</b>: الوكر اللي تعشّش فيه صقور الشاهين.</span></figcaption></figure>
-    <figure class="panel p4"><img src="media/friends-manga.jpg" alt="A framed photo of Saad and Waleed together" loading="lazy">
+    <figure class="panel p3"><img src="media/waleed-manga.jpg" alt="A lone figure walking into the desert at night" loading="lazy">
+      <figcaption class="cap"><span lang="en"><b>Waleed</b> loved exploring. Three years ago he walked out toward a mysterious cave… and never came back.</span><span lang="ar"><b>وليد</b> كان يعشق الاستكشاف. قبل ثلاث سنوات طلع لكهفٍ غامض… وما رجع.</span></figcaption></figure>
+    <figure class="panel p3"><img src="media/friends-manga.jpg" alt="A framed photo of Saad and Waleed together" loading="lazy">
       <div class="bubble"><span lang="en">Everyone gave up on him… not me.</span><span lang="ar">الكل نسى… إلا أنا.</span></div>
       <figcaption class="cap"><span lang="en">An old photo of two friends. <b>Saad</b> never stopped looking.</span><span lang="ar">صورة قديمة لخويين. <b>سعد</b> ما وقف يدوّر.</span></figcaption></figure>
-    <figure class="panel p3"><img src="media/falcon.jpg" alt="Saad's falcon resting by the campfire" loading="lazy">
+    <figure class="panel p3"><img src="media/falcon-manga.jpg" alt="Saad's falcon by the campfire, drawn as manga" loading="lazy">
       <span class="sfx" aria-hidden="true">KYAA!</span>
       <figcaption class="cap"><span lang="en">His <b>falcon</b> is the heart of the journey: his companion, and his guide.</span><span lang="ar"><b>الصقر</b> أساس الرحلة: رفيقه… ودليله.</span></figcaption></figure>
     <figure class="panel p3"><img src="media/fire-manga.jpg" alt="Saad's hands warming at the fire" loading="lazy">
