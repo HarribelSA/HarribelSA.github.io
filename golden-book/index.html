@@ -75,9 +75,6 @@ section.ch{padding-block:64px 40px;border-bottom:var(--border)}
 /* trailer */
 .tv{border:var(--border);box-shadow:10px 10px 0 var(--ink);background:var(--ink)}
 .tv video{width:100%;aspect-ratio:16/9;background:#000}
-.tabs{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
-.tab{font:700 .85rem var(--f-mono);letter-spacing:.06em;border:3px solid var(--ink);background:var(--paper);padding:8px 16px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
-.tab[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .note{font:700 .74rem var(--f-mono);letter-spacing:.06em;margin-top:14px;color:var(--ink2)}
 
 /* manga page: panels */
@@ -179,10 +176,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 <section class="ch" id="trailer"><div class="wrap">
   <div class="chead"><span class="num">01</span><div><small><span lang="en">Chapter one</span><span lang="ar">الفصل الأول</span> <span class="jp">第一章</span></small><h2><span lang="en">The trailer</span><span lang="ar">الإعلان</span></h2></div></div>
-  <div class="tabs" role="group" aria-label="Trailer language">
-    <button class="tab" type="button" data-v="ar" aria-pressed="false">العربية</button>
-    <button class="tab" type="button" data-v="en" aria-pressed="true">English</button>
-  </div>
   <div class="tv">
     <video id="vid" controls playsinline preload="metadata" poster="media/poster-en.jpg">
       <source id="vidsrc" src="media/trailer-en.mp4" type="video/mp4">
@@ -296,24 +289,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 (() => {
   const html = document.documentElement, btn = document.getElementById('langBtn');
   const vid = document.getElementById('vid'), src = document.getElementById('vidsrc');
-  const tabs = document.querySelectorAll('.tab');
+  /* one language switch for everything: the page text AND the trailer follow it */
   function setTrailer(v){
-    tabs.forEach(t => t.setAttribute('aria-pressed', t.dataset.v === v));
     if (src.getAttribute('src') === `media/trailer-${v}.mp4`) return;
+    const t = vid.currentTime, playing = !vid.paused;
     src.setAttribute('src', `media/trailer-${v}.mp4`); vid.poster = `media/poster-${v}.jpg`; vid.load();
+    if (t > 0) vid.addEventListener('loadedmetadata', () => { vid.currentTime = Math.min(t, vid.duration || t); if (playing) vid.play().catch(() => {}); }, {once: true});
   }
   function setLang(l){
     html.lang = l; html.dir = l === 'ar' ? 'rtl' : 'ltr'; btn.textContent = l === 'ar' ? 'EN' : 'عربي';
     try { localStorage.setItem('rana-lang', l); } catch {}
-    if (vid.paused) setTrailer(l);
+    setTrailer(l);
   }
   btn.addEventListener('click', () => setLang(html.lang === 'ar' ? 'en' : 'ar'));
-  tabs.forEach(t => t.addEventListener('click', () => setTrailer(t.dataset.v)));
-  /* the page speaks the same language as the portfolio (shared setting); #ar / #en only pick the trailer */
   let l = 'en'; try { if (localStorage.getItem('rana-lang') === 'ar') l = 'ar'; } catch {}
   setLang(l);
-  const h = location.hash;
-  if (h === '#ar' || h === '#en') { setTrailer(h.slice(1)); document.getElementById('trailer').scrollIntoView(); }
 })();
 </script>
 </body>
