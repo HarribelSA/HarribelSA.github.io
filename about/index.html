@@ -136,6 +136,14 @@ html[lang=ar] .card h3{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;lin
 html[lang=ar] .card .k{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;font-size:12px}
 .card p{font-size:16px;color:var(--ink2);margin:0}
 .dark.card p{color:#d8d2c6}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.tl li{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:12px 0;border-bottom:2px dashed rgba(14,13,12,.25)}
+.tl li:last-child{border-bottom:0}
+.tl li > b{font:400 30px/1 Anton,Impact,sans-serif;color:var(--red);-webkit-text-stroke:1px var(--ink)}
+.tl h3{margin:0;font:800 18px/1.3 Archivo,sans-serif}
+.tl p{margin:4px 0 0!important;font-size:16px!important;color:var(--ink2)}
+.tl-end{margin-top:16px!important;background:var(--ink);color:var(--paper);padding:14px 16px;font-weight:800;font-size:18px!important;box-shadow:5px 5px 0 var(--red)}
+@media (max-width:520px){.tl li{grid-template-columns:1fr;gap:4px}}
 .goals{counter-reset:g;display:grid;gap:14px;margin:0;padding:0;list-style:none}
 .goals li{counter-increment:g;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
 .goals li::before{content:counter(g,decimal-leading-zero);font:400 44px/.9 Anton,Impact,sans-serif;color:var(--red);-webkit-text-stroke:2px var(--ink)}
@@ -259,9 +267,23 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     </div>
   </section>
 
+  <!-- JOURNEY -->
+  <section class="ch">
+    <div class="chead"><span class="num">02</span><h2><span class="en">My journey</span><span class="ar" lang="ar">رحلتي</span> <i class="jp">道</i></h2></div>
+    <div class="panel">
+      <ol class="tl">
+        <li><b dir="ltr">2019</b><div><h3><span class="en">The first win</span><span class="ar" lang="ar">أول فوز</span></h3><p><span class="en">1st place nationwide in the Smart Applications Olympics by the Ministry of Education, while still in high school.</span><span class="ar" lang="ar">المركز الأول على مستوى المملكة في أولمبياد التطبيقات الذكية من وزارة التعليم، وأنا في الثانوي.</span></p></div></li>
+        <li><b dir="ltr">2021</b><div><h3><span class="en">High school graduation</span><span class="ar" lang="ar">التخرج من الثانوي</span></h3><p><span class="en">Then a period in entrepreneurship, plus game art and animation with DigiPen.</span><span class="ar" lang="ar">وبعدها فترة في مجال ريادة الأعمال، ودورة في فن الألعاب والتحريك مع DigiPen.</span></p></div></li>
+        <li><b dir="ltr">2024</b><div><h3><span class="en">I chose cybersecurity</span><span class="ar" lang="ar">اخترت الأمن السيبراني</span></h3><p><span class="en">The start of my cybersecurity diploma, and the real start of everything on this site.</span><span class="ar" lang="ar">بداية دبلوم الأمن السيبراني، والبداية الحقيقية لكل اللي في هذا الموقع.</span></p></div></li>
+        <li><b dir="ltr">2025–26</b><div><h3><span class="en">Two years, all in</span><span class="ar" lang="ar">سنتين بكل طاقتي</span></h3><p><span class="en">Cybersecurity Diploma, CEH, co-op training at the Ministry of Commerce, three Tuwaiq Academy bootcamps, and my XR and drone projects.</span><span class="ar" lang="ar">دبلوم الأمن السيبراني، وشهادة CEH، والتدريب التعاوني في وزارة التجارة، وثلاثة معسكرات في أكاديمية طويق، ومشاريعي في XR والدرون.</span></p></div></li>
+      </ol>
+      <p class="tl-end"><span class="en">I built all of this in about two years. And this is only the beginning.</span><span class="ar" lang="ar">كل هذا بنيته في سنتين تقريباً، وهذي مجرد البداية.</span></p>
+    </div>
+  </section>
+
   <!-- 02 FIELD -->
   <section class="ch">
-    <div class="chead"><span class="num">02</span><h2><span class="en">My field</span><span class="ar" lang="ar">مجالي واهتمامي</span> <i class="jp">専門</i></h2></div>
+    <div class="chead"><span class="num">03</span><h2><span class="en">My field</span><span class="ar" lang="ar">مجالي واهتمامي</span> <i class="jp">専門</i></h2></div>
     <div class="cols">
       <article class="panel dark card">
         <span class="k"><span class="en">MAIN FIELD</span><span class="ar" lang="ar">تخصصي الأساسي</span></span>
@@ -286,7 +308,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 
   <!-- 03 AMBITION -->
   <section class="ch">
-    <div class="chead"><span class="num">03</span><h2><span class="en">My ambition</span><span class="ar" lang="ar">طموحي</span> <i class="jp">夢</i></h2></div>
+    <div class="chead"><span class="num">04</span><h2><span class="en">My ambition</span><span class="ar" lang="ar">طموحي</span> <i class="jp">夢</i></h2></div>
     <div class="panel">
       <ol class="goals">
         <li><div><h3><span class="en">Grow into a professional penetration tester</span><span class="ar" lang="ar">أكون مختبرة اختراق محترفة</span></h3><p><span class="en">Keep sharpening my offensive security skills and help organizations find and close their gaps.</span><span class="ar" lang="ar">أطوّر مهاراتي في الأمن الهجومي باستمرار، وأساعد الجهات تكتشف ثغراتها وتسكّرها.</span></p></div></li>
@@ -299,7 +321,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 
   <!-- 04 FACTS -->
   <section class="ch">
-    <div class="chead"><span class="num">04</span><h2><span class="en">Quick facts</span><span class="ar" lang="ar">باختصار</span> <i class="jp">基本</i></h2></div>
+    <div class="chead"><span class="num">05</span><h2><span class="en">Quick facts</span><span class="ar" lang="ar">باختصار</span> <i class="jp">基本</i></h2></div>
     <div class="facts">
       <div class="fact"><small><span class="en">Based in</span><span class="ar" lang="ar">المدينة</span></small><strong><span class="en">Riyadh, Saudi Arabia</span><span class="ar" lang="ar">الرياض، السعودية</span></strong></div>
       <div class="fact"><small><span class="en">Field</span><span class="ar" lang="ar">المجال</span></small><strong><span class="en">Cybersecurity · Penetration testing</span><span class="ar" lang="ar">الأمن السيبراني · اختبار الاختراق</span></strong></div>
@@ -338,6 +360,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     {en:"Back in 2019, I took <b>1st place nationwide</b> in the <b>Smart Applications Olympics</b> by the Ministry of Education.", ar:"وفي 2019، أخذت <b>المركز الأول على مستوى المملكة</b> في <b>أولمبياد التطبيقات الذكية</b> من وزارة التعليم.", lg:"../media/smart-apps-olympics.png", r:"#1", ken:"2019 · Ministry of Education", kar:"2019 · وزارة التعليم", ten:"1st place nationwide", tar:"المركز الأول على المملكة"},
     {en:"I finished <b>three Tuwaiq Academy bootcamps</b>, and was named a <b>distinguished student</b> in my first week of the XR one.", ar:"خلّصت <b>ثلاثة معسكرات في أكاديمية طويق</b>، وصرت من <b>الطلاب المتميزين</b> من أول أسبوع في معسكر XR.", lg:"../media/tuwaiq-academy.png", r:"×3", ken:"Tuwaiq Academy", kar:"أكاديمية طويق", ten:"Foundational · Drones · XR", tar:"التأسيسي · الدرون · XR"},
     {en:"I also build <b>games and VR worlds</b> with a Saudi identity, and I draw them myself.", ar:"وكمان أبني <b>ألعاب وعوالم VR</b> بهوية سعودية، وأرسمها بنفسي.", r:"XR", ken:"Games & art", kar:"الألعاب والرسم", ten:"Unity · VR · AR · Manga art", tar:"Unity · VR · AR · رسم مانجا"},
+    {en:"I started in 2019, and chose cybersecurity in 2024. Everything here, I built in <b>about two years</b>. And it\u2019s only the beginning.", ar:"بدايتي كانت في 2019، واخترت الأمن السيبراني في 2024. وكل اللي هنا بنيته في <b>سنتين تقريباً</b>، وهذي مجرد البداية.", r:"2Y", ken:"Since 2024", kar:"من 2024", ten:"Built in two years", tar:"بنيته في سنتين"},
     {en:"And my goal is to bring both worlds together: <b>security you can play</b>, and <b>games built secure</b>.", ar:"وهدفي أجمع بين العالمين: <b>أمن سيبراني تلعبه</b>، و<b>ألعاب آمنة</b> من البداية.", r:"SEC+", ken:"My goal", kar:"هدفي", ten:"Cybersecurity × Games", tar:"الأمن السيبراني × الألعاب"},
     {en:"My dream? Take a Saudi game to the world with my own studio, <b>GABŌ</b>.", ar:"حلمي؟ أوصّل لعبة سعودية للعالم مع استوديوي <b>قابو</b>.", r:"画房", ken:"My studio", kar:"استوديوي", ten:"GABŌ · 画房", tar:"قابو · 画房"}
   ];
