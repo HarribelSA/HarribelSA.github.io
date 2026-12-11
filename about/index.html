@@ -101,6 +101,21 @@ html[lang=ar] .stamp small{font-family:"IBM Plex Sans Arabic",sans-serif;letter-
   .bubble::after{bottom:-15px;border-width:9px;border-top:16px solid var(--white)}
 }
 
+
+.snd{min-width:44px;padding:0}
+.snd .off{display:none}.snd[aria-pressed=false] .on{display:none}.snd[aria-pressed=false] .off{display:block}
+.start{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-1.5deg);display:flex;align-items:center;gap:14px;padding:14px 22px 14px 14px;background:var(--paper);color:var(--ink);border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);cursor:pointer;font-family:inherit;text-align:start}
+html[dir=rtl] .start{padding:14px 14px 14px 22px}
+.start:hover{transform:translate(-50%,-50%) rotate(0deg) scale(1.03)}
+.start:focus-visible{outline:4px solid var(--white);outline-offset:4px}
+.start-ic{flex:none;width:60px;height:60px;display:grid;place-items:center;background:var(--red);color:var(--white);border:3px solid var(--ink)}
+.start b{display:block;font:400 26px/1 Anton,Impact,sans-serif;letter-spacing:.02em}
+html[lang=ar] .start b{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;font-size:28px}
+.start small{display:block;margin-top:4px;font:700 11px "Space Mono",monospace;letter-spacing:.06em;color:var(--ink2)}
+html[lang=ar] .start small{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;font-size:13px}
+.episode.idle .talk,.episode.idle .char{filter:saturate(.85);opacity:.55}
+.ctrl .nb svg{display:block}
+html[dir=rtl] #prev svg,html[dir=rtl] #next svg{transform:scaleX(-1)}
 /* ---------- content ---------- */
 .ch{margin-top:48px}
 .chead{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
@@ -148,14 +163,16 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     <a class="logo" href="../">RANA<span>ラナ</span></a>
     <div class="tops">
       <a class="nb" href="../"><span class="en">← PORTFOLIO</span><span class="ar" lang="ar">→ الموقع</span></a>
+      <button class="nb snd" id="snd" type="button" aria-pressed="true" aria-label="Mute sound"><svg class="on" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg><svg class="off" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9l5 6M21 9l-5 6"/></svg></button>
       <button class="nb red" id="lang" type="button" aria-label="Switch language">AR</button>
     </div>
   </div>
 
   <!-- EPISODE: Rana introduces herself -->
-  <section class="episode" aria-label="Rana introduces herself">
+  <section class="episode idle" id="episode" aria-label="Rana introduces herself">
     <div class="ep-head"><span><span class="en">EPISODE 00 · MEET RANA</span><span class="ar" lang="ar">الحلقة 00 · تعرّف على رنا</span></span><span class="jp">自己紹介</span></div>
     <div class="stage">
+      <button type="button" class="start" id="start"><span class="start-ic"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M7 4.5v15l12.5-7.5z"/></svg></span><span><b><span class="en">PLAY EPISODE 00</span><span class="ar" lang="ar">شغّل الحلقة 00</span></b><small><span class="en">Rana introduces herself · sound on</span><span class="ar" lang="ar">رنا تعرّف بنفسها · مع الصوت</span></small></span></button>
       <div class="char" id="char"><svg viewBox="0 0 400 480" aria-hidden="true">
   <defs><filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.5"></feDisplacementMap></filter></defs>
   <rect width="400" height="480" fill="#D8231B"></rect>
@@ -223,9 +240,9 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     </div>
     <div class="ctrl">
       <div class="btns">
-        <button class="nb" type="button" id="prev" aria-label="Previous">‹</button>
-        <button class="nb red" type="button" id="play" aria-label="Pause">❚❚</button>
-        <button class="nb" type="button" id="next" aria-label="Next">›</button>
+        <button class="nb" type="button" id="prev" aria-label="Previous"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="nb red" type="button" id="play" aria-label="Play"><span class="i-pause" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></span><span class="i-play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M7 4.5v15l12.5-7.5z"/></svg></span></button>
+        <button class="nb" type="button" id="next" aria-label="Next"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
       <div class="dots" id="dots" role="group" aria-label="Scenes"></div>
     </div>
@@ -306,7 +323,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
       <a class="nb red" href="../#arcs"><span class="en">MY ARCS →</span><span class="ar" lang="ar">مساراتي ←</span></a>
       <a class="nb" href="../#episodes"><span class="en">PROJECTS</span><span class="ar" lang="ar">المشاريع</span></a>
       <a class="nb" href="../card/"><span class="en">CONTACT CARD</span><span class="ar" lang="ar">بطاقة التواصل</span></a>
-      <a class="nb" href="https://www.linkedin.com/in/rana-alrashidi-ab5b56230/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+      <a class="nb" href="https://www.linkedin.com/in/rana-alrashidi-ab5b56230/" target="_blank" rel="noopener">LINKEDIN <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M8 16L17 7M9 7h8v8"/></svg></a>
     </div>
   </footer>
 </div>
@@ -316,7 +333,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
   var SC = [
     {en:"Hi! I'm <b>Rana AlRashidi</b>, from Riyadh. Let me tell you about me in one minute.", ar:"أهلاً! أنا <b>رنا الرشيدي</b>، من الرياض. خلني أعرّفك عليّ في دقيقة.", r:"HI!", ken:"Episode 00", kar:"الحلقة 00", ten:"Meet Rana", tar:"تعرّف على رنا"},
     {en:"My main field is <b>cybersecurity</b>, and what I love most is <b>penetration testing</b>. And I'm a <b>game developer</b> too.", ar:"مجالي الأساسي <b>الأمن السيبراني</b>، وأكثر شي أحبه فيه <b>اختبار الاختراق</b>. وكمان أنا <b>مطوّرة ألعاب</b>.", r:"SEC", ken:"Main field", kar:"تخصصي", ten:"Penetration testing", tar:"اختبار الاختراق"},
-    {en:"I graduated with a <b>Cybersecurity Diploma</b> and earned my <b>CEH</b> certification.", ar:"تخرجت من <b>دبلوم الأمن السيبراني</b>، وحصلت على شهادة <b>CEH</b>.", r:"CEH", ken:"EC-Council · 2026", kar:"EC-Council · 2026", ten:"Certified Ethical Hacker", tar:"هاكر أخلاقي معتمد"},
+    {en:"I graduated with a <b>Cybersecurity Diploma</b> and earned my <b>CEH</b> certification.", ar:"تخرجت من <b>دبلوم الأمن السيبراني</b>، وحصلت على شهادة <b>CEH</b>.", lg:"../media/ceh-logo-dark.png", r:"CEH", ken:"EC-Council · 2026", kar:"EC-Council · 2026", ten:"Certified Ethical Hacker", tar:"هاكر أخلاقي معتمد"},
     {en:"I did my cybersecurity co-op training at the <b>Ministry of Commerce</b>.", ar:"وتدربت تدريب تعاوني في الأمن السيبراني في <b>وزارة التجارة</b>.", r:"MC", ken:"2026 · 3 months", kar:"2026 · ثلاثة أشهر", ten:"Ministry of Commerce", tar:"وزارة التجارة"},
     {en:"Back in 2019, I took <b>1st place nationwide</b> in the Ministry of Education programming challenge.", ar:"وفي 2019، أخذت <b>المركز الأول على مستوى المملكة</b> في تحدي البرمجة من وزارة التعليم.", r:"#1", ken:"2019", kar:"2019", ten:"1st place nationwide", tar:"المركز الأول على المملكة"},
     {en:"I finished <b>three Tuwaiq Academy bootcamps</b>, and was named a <b>distinguished student</b> in my first week of the XR one.", ar:"خلّصت <b>ثلاثة معسكرات في أكاديمية طويق</b>، وصرت من <b>الطلاب المتميزين</b> من أول أسبوع في معسكر XR.", lg:"../media/tuwaiq-academy.png", r:"×3", ken:"Tuwaiq Academy", kar:"أكاديمية طويق", ten:"Foundational · Drones · XR", tar:"التأسيسي · الدرون · XR"},
@@ -328,7 +345,27 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
       ring = document.getElementById('stRing'), sk = document.getElementById('stK'), stt = document.getElementById('stT'),
       dots = document.getElementById('dots'), play = document.getElementById('play');
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var i = 0, playing = !reduce, typeT = null, nextT = null;
+  var i = 0, playing = false, started = false, typeT = null, nextT = null;
+  /* ---- sound (synthesised, no files) ---- */
+  var ac = null, soundOn = true, sndBtn = document.getElementById('snd');
+  try { soundOn = localStorage.getItem('rana-sound') !== 'off'; } catch (e) {}
+  function paintSnd(){ sndBtn.setAttribute('aria-pressed', String(soundOn)); sndBtn.setAttribute('aria-label', soundOn ? 'Mute sound' : 'Turn sound on'); }
+  paintSnd();
+  function actx(){ if (!ac){ var C = window.AudioContext || window.webkitAudioContext; if (!C) return null; ac = new C(); } if (ac.state === 'suspended') ac.resume(); return ac; }
+  function env(g, t0, peak, dur){ g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(peak, t0 + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur); }
+  function noise(a, dur){ var b = a.createBuffer(1, Math.floor(a.sampleRate * dur), a.sampleRate), d = b.getChannelData(0); for (var k = 0; k < d.length; k++) d[k] = Math.random() * 2 - 1; var s = a.createBufferSource(); s.buffer = b; return s; }
+  var SFX = {
+    blip: function(a, t0){ var o = a.createOscillator(), g = a.createGain(); o.type = 'triangle'; o.frequency.value = 470 + Math.random() * 170; env(g, t0, .07, .055); o.connect(g).connect(a.destination); o.start(t0); o.stop(t0 + .07); },
+    don: function(a, t0){ var o = a.createOscillator(), g = a.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(140, t0); o.frequency.exponentialRampToValueAtTime(45, t0 + .25); env(g, t0, .55, .3); o.connect(g).connect(a.destination); o.start(t0); o.stop(t0 + .32);
+      var n = noise(a, .12), f = a.createBiquadFilter(), g2 = a.createGain(); f.type = 'lowpass'; f.frequency.value = 1200; env(g2, t0, .25, .1); n.connect(f).connect(g2).connect(a.destination); n.start(t0); },
+    whoosh: function(a, t0){ var n = noise(a, .4), f = a.createBiquadFilter(), g = a.createGain(); f.type = 'bandpass'; f.Q.value = 1.2; f.frequency.setValueAtTime(400, t0); f.frequency.exponentialRampToValueAtTime(3200, t0 + .32);
+      g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(.22, t0 + .12); g.gain.exponentialRampToValueAtTime(0.0001, t0 + .36); n.connect(f).connect(g).connect(a.destination); n.start(t0); },
+    sparkle: function(a, t0){ [880, 1175, 1568].forEach(function(hz, k){ var o = a.createOscillator(), g = a.createGain(); o.type = 'triangle'; o.frequency.value = hz; env(g, t0 + k * .07, .14, .25); o.connect(g).connect(a.destination); o.start(t0 + k * .07); o.stop(t0 + k * .07 + .3); }); },
+    tick: function(a, t0){ var o = a.createOscillator(), g = a.createGain(); o.type = 'square'; o.frequency.setValueAtTime(520, t0); o.frequency.exponentialRampToValueAtTime(980, t0 + .05); env(g, t0, .06, .07); o.connect(g).connect(a.destination); o.start(t0); o.stop(t0 + .09); }
+  };
+  function sfx(name, delay){ if (!soundOn || !started) return; var a = actx(); if (!a) return; SFX[name](a, a.currentTime + .01 + (delay || 0)); }
+  sndBtn.addEventListener('click', function(){ soundOn = !soundOn; try { localStorage.setItem('rana-sound', soundOn ? 'on' : 'off'); } catch (e) {} paintSnd(); sfx('tick'); });
+  document.querySelectorAll('.nb').forEach(function(el){ el.addEventListener('pointerdown', function(){ if (el !== sndBtn) sfx('tick'); }); });
   SC.forEach(function(_, k){ var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Scene ' + (k + 1)); b.onclick = function(){ go(k); }; dots.appendChild(b); });
   function ar(){ return document.documentElement.lang === 'ar'; }
   function clearT(){ clearTimeout(typeT); clearTimeout(nextT); }
@@ -337,6 +374,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     [].forEach.call(dots.children, function(b, n){ b.setAttribute('aria-current', n === i ? 'true' : 'false'); });
     ring.textContent = s.r; var lgEl = document.getElementById('stLg'); if (s.lg){ lgEl.src = s.lg; lgEl.alt = s.ken; lgEl.hidden = false; } else { lgEl.hidden = true; lgEl.removeAttribute('src'); } sk.textContent = a ? s.kar : s.ken; stt.textContent = a ? s.tar : s.ten;
     st.classList.remove('pop'); void st.offsetWidth; st.classList.add('pop');
+    sfx('whoosh'); sfx('don', .18); if (i === SC.length - 1) sfx('sparkle', .35);
     ch.classList.remove('nod'); void ch.offsetWidth; ch.classList.add('nod');
     if (reduce){ say.innerHTML = html; ch.classList.remove('talking'); schedule(); return; }
     // type it out, keeping <b> tags intact
@@ -346,17 +384,22 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
       if (p >= parts.length){ ch.classList.remove('talking'); schedule(); return; }
       var part = parts[p];
       if (part.charAt(0) === '<'){ out += part; p++; c = 0; step(); return; }
-      if (c < part.length){ out += part.charAt(c++); say.innerHTML = out + (/<b>[^<]*$/.test(out) ? '</b>' : ''); typeT = setTimeout(step, a ? 34 : 26); }
+      if (c < part.length){ var chr = part.charAt(c++); out += chr; if (chr !== ' ' && c % 2) sfx('blip'); say.innerHTML = out + (/<b>[^<]*$/.test(out) ? '</b>' : ''); typeT = setTimeout(step, a ? 34 : 26); }
       else { p++; c = 0; step(); }
     })();
   }
-  function schedule(){ if (playing) nextT = setTimeout(function(){ show(i + 1); }, 2600); }
-  function go(k){ show(k); }
-  function setPlay(v){ playing = v; play.textContent = v ? '❚❚' : '▶'; play.setAttribute('aria-label', v ? 'Pause' : 'Play'); if (v) show(i + 1); else clearT(); }
-  document.getElementById('next').onclick = function(){ show(i + 1); };
-  document.getElementById('prev').onclick = function(){ show(i - 1); };
+  function schedule(){ if (playing && i < SC.length - 1) nextT = setTimeout(function(){ show(i + 1); }, 2600); }
+  function wake(){ if (started) return; started = true; actx(); var s0 = document.getElementById('start'); if (s0) s0.remove(); document.getElementById('episode').classList.remove('idle'); }
+  function go(k){ wake(); show(k); }
+  var ip = play.querySelector('.i-play'), ipa = play.querySelector('.i-pause');
+  function paintPlay(){ ip.hidden = playing; ipa.hidden = !playing; play.setAttribute('aria-label', playing ? 'Pause' : 'Play'); }
+  function begin(){ if (started) return; started = true; actx(); document.getElementById('start').remove(); document.getElementById('episode').classList.remove('idle'); playing = !reduce; paintPlay(); show(0); }
+  function setPlay(v){ if (!started){ begin(); return; } playing = v; paintPlay(); if (v) show(i >= SC.length - 1 ? 0 : i + 1); else clearT(); }
+  document.getElementById('start').addEventListener('click', begin);
+  document.getElementById('next').onclick = function(){ if (!started){ started = true; actx(); var s0 = document.getElementById('start'); if (s0) s0.remove(); document.getElementById('episode').classList.remove('idle'); } show(i + 1); };
+  document.getElementById('prev').onclick = function(){ if (!started){ started = true; actx(); var s0 = document.getElementById('start'); if (s0) s0.remove(); document.getElementById('episode').classList.remove('idle'); } show(i - 1); };
   play.onclick = function(){ setPlay(!playing); };
-  if (!playing){ play.textContent = '▶'; play.setAttribute('aria-label', 'Play'); }
+  paintPlay();
 
   function set(l){
     document.documentElement.lang = l;
@@ -366,8 +409,9 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     try { localStorage.setItem('rana-lang', l); } catch (e) {}
   }
   set(document.documentElement.lang === 'ar' ? 'ar' : 'en');
-  btn.addEventListener('click', function(){ set(ar() ? 'en' : 'ar'); show(i); });
-  show(0);
+  btn.addEventListener('click', function(){ set(ar() ? 'en' : 'ar'); if (started) show(i); else preview(); });
+  function preview(){ var s = SC[0], a = ar(); say.innerHTML = a ? s.ar : s.en; ring.textContent = s.r; sk.textContent = a ? s.kar : s.ken; stt.textContent = a ? s.tar : s.ten; [].forEach.call(dots.children, function(b, n){ b.setAttribute('aria-current', n === 0 ? 'true' : 'false'); }); }
+  preview();
 })();
 </script>
 </body>
