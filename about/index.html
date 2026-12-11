@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NMXVRL7W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#D8231B">
+<meta name="description" content="About Rana AlRashidi: cybersecurity specialist (CEH) focused on penetration testing, game and XR developer and artist from Riyadh.">
+<title>Rana AlRashidi · About me</title>
+<link rel="canonical" href="https://harribelsa.github.io/about/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="About Rana AlRashidi">
+<meta property="og:description" content="Cybersecurity (penetration testing), games, XR and manga art. Who I am and where I'm headed.">
+<meta property="og:image" content="https://harribelsa.github.io/og.png">
+<meta property="og:url" content="https://harribelsa.github.io/about/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../card/icon.svg">
+<script>try{var L=localStorage.getItem('rana-lang')||((navigator.language||'').indexOf('ar')===0?'ar':'en');document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@500;700&family=Archivo:wght@400;600;800&family=Space+Mono:wght@700&family=Noto+Sans+JP:wght@900&display=swap">
+<style>
+/* Same manga language as the rest of the site: Paper #EEEAE1, Ink #0E0D0C, Manga Red #D8231B. */
+:root{color-scheme:light;--paper:#EEEAE1;--paper2:#E2DDD1;--ink:#0E0D0C;--ink2:#3A3733;--red:#D8231B;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;
+  background-image:radial-gradient(rgba(14,13,12,.09) 1.2px,transparent 1.5px);background-size:10px 10px}
+a{color:inherit}
+html[lang=ar] .en,html[lang=en] .ar{display:none}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",Archivo,sans-serif;line-height:1.8}
+.wrap{max-width:1100px;margin:0 auto;padding:max(16px,env(safe-area-inset-top)) 16px max(28px,env(safe-area-inset-bottom))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.logo{font:32px/1 Anton,Impact,sans-serif;letter-spacing:.02em;text-decoration:none}
+.logo span{font:900 15px "Noto Sans JP",sans-serif;color:var(--red);margin-inline-start:4px}
+.tops{display:flex;gap:10px;align-items:center}
+.nb{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 14px;background:var(--white);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font:700 13px/1 "Space Mono",monospace;text-decoration:none;cursor:pointer;color:var(--ink)}
+.nb.red{background:var(--red);color:var(--white)}
+.nb:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.nb:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+html[lang=ar] .nb{font-family:"IBM Plex Sans Arabic",sans-serif}
+
+/* ---------- episode (talking character) ---------- */
+.episode{position:relative;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:var(--red);overflow:hidden;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1.3px,transparent 1.6px);background-size:9px 9px}
+.episode::before{content:"";position:absolute;inset:0;opacity:.14;pointer-events:none;
+  background:repeating-conic-gradient(from 0deg at 28% 55%,var(--ink) 0deg 1deg,transparent 1deg 5deg)}
+.ep-head{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;background:var(--ink);color:var(--paper);font:700 12px "Space Mono",monospace;letter-spacing:.1em}
+.ep-head .jp{font:900 13px "Noto Sans JP",sans-serif;color:var(--red)}
+html[lang=ar] .ep-head{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;font-size:14px}
+.stage{position:relative;display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:18px;align-items:end;padding:22px 22px 0}
+.char{align-self:end;background:var(--paper);border:4px solid var(--ink);border-bottom:0;box-shadow:6px 0 0 var(--ink)}
+.char svg{display:block;width:100%;height:auto}
+.talk{align-self:center;display:grid;gap:14px;padding-bottom:22px}
+.bubble{position:relative;background:var(--white);border:4px solid var(--ink);border-radius:26px;padding:20px 22px;box-shadow:6px 6px 0 var(--ink);min-height:150px;
+  font-weight:800;font-size:clamp(18px,2.4vw,24px);line-height:1.35}
+.bubble::before,.bubble::after{content:"";position:absolute;bottom:26px;inset-inline-start:-26px;border:14px solid transparent;border-inline-end:22px solid var(--ink)}
+.bubble::after{inset-inline-start:-17px;bottom:29px;border-width:11px;border-inline-end:18px solid var(--white)}
+.bubble b{color:var(--red)}
+.caret{display:inline-block;width:.5em;height:1em;background:var(--red);vertical-align:-.12em;margin-inline-start:2px;animation:car .7s steps(1) infinite}
+@keyframes car{50%{opacity:0}}
+.stamp{justify-self:start;display:flex;align-items:center;gap:12px;background:var(--paper);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:8px 14px 8px 8px;transform:rotate(-2deg);transition:transform .3s,opacity .3s}
+html[dir=rtl] .stamp{padding:8px 8px 8px 14px}
+.stamp.pop{animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{0%{transform:scale(.4) rotate(-12deg);opacity:0}100%{transform:scale(1) rotate(-2deg);opacity:1}}
+.stamp .ring{flex:none;width:58px;height:58px;border-radius:50%;border:4px double var(--red);display:grid;place-items:center;font:400 17px/1 Anton,Impact,sans-serif;color:var(--red);text-align:center;padding:2px}
+.stamp small{display:block;font:700 11px "Space Mono",monospace;letter-spacing:.06em;color:var(--red);text-transform:uppercase}
+.stamp strong{display:block;font-size:15px;line-height:1.3}
+html[lang=ar] .stamp small{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;font-size:12px}
+.ctrl{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;background:var(--paper);border-top:4px solid var(--ink)}
+.ctrl .btns{display:flex;gap:8px}
+.ctrl .nb{min-width:48px;padding:0 12px;font-size:15px}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dots button{width:14px;height:14px;padding:0;border:2px solid var(--ink);background:var(--white);cursor:pointer}
+.dots button[aria-current="true"]{background:var(--red)}
+.char .mouth{transform-box:fill-box;transform-origin:center}
+.char.talking .mouth{animation:talk .16s ease-in-out infinite alternate}
+@keyframes talk{0%{transform:scaleY(.35) scaleX(1.15)}100%{transform:scaleY(1.25)}}
+.char .rw-l{animation:bob 4s ease-in-out infinite}.char .rw-r{animation:bob 4s ease-in-out -2s infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.char .spark{transform-box:fill-box;transform-origin:center;animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{transform:scale(.55) rotate(45deg)}}
+.char .hairsway{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.2s ease-in-out infinite}.char .hairsway.b{animation-delay:-1.6s}
+@keyframes sway{50%{transform:rotate(1.2deg)}}
+.char .rblink{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.char.nod svg{animation:nod .35s ease-out}
+@keyframes nod{40%{transform:translateY(5px)}}
+@media (max-width:720px){
+  .stage{grid-template-columns:1fr;padding:16px 14px 0;gap:0}
+  .talk{order:-1;padding-bottom:16px}
+  .char{width:min(240px,70%);justify-self:center}
+  .bubble{min-height:130px}
+  .bubble::before,.bubble::after{inset-inline-start:auto;inset-inline-end:auto;left:50%;bottom:-24px;transform:translateX(-50%);border:12px solid transparent;border-top:20px solid var(--ink)}
+  .bubble::after{bottom:-15px;border-width:9px;border-top:16px solid var(--white)}
+}
+
+/* ---------- content ---------- */
+.ch{margin-top:48px}
+.chead{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.num{flex:none;font:400 56px/.8 Anton,Impact,sans-serif;color:var(--red);-webkit-text-stroke:2px var(--ink)}
+h2{margin:0;font:400 clamp(30px,5vw,44px)/1 Anton,Impact,sans-serif;text-transform:uppercase}
+h2 .jp{white-space:nowrap;font:900 14px "Noto Sans JP",sans-serif;color:var(--red);vertical-align:middle}
+html[lang=ar] h2{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;line-height:1.2}
+.panel{background:var(--white);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:20px 22px}
+.panel p{margin:0 0 12px;font-size:17px}
+.panel p:last-child{margin-bottom:0}
+.panel b{color:var(--red)}
+.dark{background:var(--ink);color:var(--paper);box-shadow:6px 6px 0 var(--red)}
+.dark p{color:#d8d2c6}.dark b{color:#ff6b5e}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card h3{margin:0 0 6px;font:400 26px/1.05 Anton,Impact,sans-serif;text-transform:uppercase}
+html[lang=ar] .card h3{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;line-height:1.25}
+.card .k{display:inline-block;margin-bottom:10px;font:700 11px "Space Mono",monospace;letter-spacing:.08em;background:var(--red);color:var(--white);padding:4px 8px}
+html[lang=ar] .card .k{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;font-size:12px}
+.card p{font-size:16px;color:var(--ink2);margin:0}
+.dark.card p{color:#d8d2c6}
+.goals{counter-reset:g;display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.goals li{counter-increment:g;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+.goals li::before{content:counter(g,decimal-leading-zero);font:400 44px/.9 Anton,Impact,sans-serif;color:var(--red);-webkit-text-stroke:2px var(--ink)}
+.goals h3{margin:0;font:800 19px/1.3 Archivo,sans-serif}
+.goals p{margin:4px 0 0;font-size:16px;color:var(--ink2)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.fact{background:var(--white);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:12px 14px}
+.fact small{display:block;font:700 11px "Space Mono",monospace;letter-spacing:.08em;color:var(--red);text-transform:uppercase}
+html[lang=ar] .fact small{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;font-size:12px}
+.fact strong{font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:3px solid var(--ink);background:var(--white);padding:6px 12px;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+footer{margin-top:52px;display:grid;gap:14px;justify-items:center;text-align:center}
+footer .end{font:400 34px/1 Anton,Impact,sans-serif}
+html[lang=ar] footer .end{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif}
+footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+@media (min-width:720px){.wrap{padding-inline:28px}}
+@media (prefers-reduced-motion:reduce){.char *,.char svg,.stamp,.caret{animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter></defs></svg>
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="../">RANA<span>ラナ</span></a>
+    <div class="tops">
+      <a class="nb" href="../"><span class="en">← PORTFOLIO</span><span class="ar" lang="ar">→ الموقع</span></a>
+      <button class="nb red" id="lang" type="button" aria-label="Switch language">AR</button>
+    </div>
+  </div>
+
+  <!-- EPISODE: Rana introduces herself -->
+  <section class="episode" aria-label="Rana introduces herself">
+    <div class="ep-head"><span><span class="en">EPISODE 00 · MEET RANA</span><span class="ar" lang="ar">الحلقة 00 · تعرّف على رنا</span></span><span class="jp">自己紹介</span></div>
+    <div class="stage">
+      <div class="char" id="char"><svg viewBox="0 0 400 480" aria-hidden="true">
+  <defs><filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.5"></feDisplacementMap></filter></defs>
+  <rect width="400" height="480" fill="#D8231B"></rect>
+  <g filter="url(#wob)" stroke="#0E0D0C" stroke-linejoin="round" stroke-linecap="round">
+    <path class="spark" d="M44.0 237.0L47.8 244.7L56.4 246.0L50.2 252.0L51.6 260.5L44.0 256.5L36.4 260.5L37.8 252.0L31.6 246.0L40.2 244.7Z" fill="#EEEAE1" stroke="#0E0D0C" stroke-width="3" stroke-linejoin="round"></path><path class="spark" d="M358.0 252.0L360.9 258.0L367.5 258.9L362.8 263.5L363.9 270.1L358.0 267.0L352.1 270.1L353.2 263.5L348.5 258.9L355.1 258.0Z" fill="#EEEAE1" stroke="#0E0D0C" stroke-width="3" stroke-linejoin="round"></path><circle cx="30" cy="292" r="4" fill="#EEEAE1" stroke-width="2"></circle><circle cx="372" cy="232" r="4" fill="#EEEAE1" stroke-width="2"></circle>
+    <g class="rw-l"><g transform="rotate(-12 66 104)">
+      <path d="M14 104C4 104 4 126 16 128M118 104C128 104 128 126 116 128" fill="none" stroke-width="6"></path>
+      <rect x="14" y="80" width="104" height="50" rx="22" fill="#EEEAE1" stroke-width="4"></rect>
+      <rect x="32" y="90" width="14" height="30" rx="7" fill="#0E0D0C" stroke-width="2"></rect><rect x="59" y="90" width="14" height="30" rx="7" fill="#0E0D0C" stroke-width="2"></rect><rect x="86" y="90" width="14" height="30" rx="7" fill="#0E0D0C" stroke-width="2"></rect>
+      <circle cx="66" cy="112" r="3.5" fill="#D8231B" stroke="none"></circle>
+      <text x="66" y="148" text-anchor="middle" font-family="Space Mono, monospace" font-weight="700" font-size="9" letter-spacing="1.5" fill="#EEEAE1" stroke="none">META QUEST</text>
+    </g></g>
+    <g class="rw-r">
+      <path d="M298 62l64 38M362 62l-64 38" fill="none" stroke-width="7"></path>
+      <rect x="314" y="70" width="32" height="22" rx="6" fill="#0E0D0C" stroke-width="3"></rect>
+      <circle cx="330" cy="81" r="5" fill="#D8231B" stroke-width="2"></circle>
+      <g fill="#EEEAE1" stroke-width="2.5"><ellipse class="spin" cx="298" cy="58" rx="20" ry="4.5"></ellipse><ellipse class="spin" cx="362" cy="58" rx="20" ry="4.5"></ellipse><ellipse class="spin" cx="298" cy="104" rx="20" ry="4.5"></ellipse><ellipse class="spin" cx="362" cy="104" rx="20" ry="4.5"></ellipse></g>
+      <path d="M322 100l-8 24M338 100l8 24" stroke="#EEEAE1" stroke-width="2" stroke-dasharray="3 4" fill="none"></path>
+    </g>
+    <g class="hairsway">
+      <path d="M118 150C104 196 120 226 98 262C80 292 100 316 82 346C70 368 84 392 104 400L300 400C320 392 332 368 318 346C300 316 322 292 302 262C280 226 296 196 282 150C268 96 240 70 200 70C160 70 132 96 118 150Z" fill="#0E0D0C" stroke-width="4"></path>
+      <g stroke="#EEEAE1" stroke-width="2.5" fill="none" opacity=".55"><path d="M112 218q-10 30 4 52"></path><path d="M98 296q-8 22 6 40"></path><path d="M290 214q10 30-4 52"></path><path d="M302 296q8 22-6 40"></path></g>
+    </g>
+    <path d="M182 250h36v52h-36z" fill="#f2cdb0" stroke-width="3.5"></path>
+    <path d="M182 262q18 14 36 0v-12h-36z" fill="#d9a888" stroke="none"></path>
+    <path d="M60 480C62 410 86 352 140 336C158 330 170 318 182 300C192 312 208 312 218 300C230 318 242 330 260 336C314 352 338 410 340 480Z" fill="#0E0D0C" stroke-width="4"></path>
+    <path d="M168 304C176 324 224 324 232 304" fill="none" stroke="#3a3733" stroke-width="7"></path>
+    <path d="M118 410C160 402 240 402 282 410L286 440C240 432 160 432 114 440Z" fill="#EEEAE1" stroke-width="3.5"></path>
+    <path d="M114 440C160 432 240 432 286 440L292 480H108Z" fill="#D8231B" stroke-width="3.5"></path>
+    <path d="M186 452l-12 12 12 12M214 452l12 12-12 12" fill="none" stroke="#0E0D0C" stroke-width="5"></path>
+    <path d="M110 380q8 40 2 100M290 380q-8 40-2 100" fill="none" stroke="#3a3733" stroke-width="3"></path>
+    <g class="hairsway b">
+      <path d="M132 176C120 222 136 262 118 296C104 322 120 344 112 372C130 360 140 334 148 304C158 268 150 222 156 186Z" fill="#0E0D0C" stroke-width="3.5"></path>
+      <path d="M268 176C280 222 264 262 282 296C296 322 280 344 288 372C270 360 260 334 252 304C242 268 250 222 244 186Z" fill="#0E0D0C" stroke-width="3.5"></path>
+    </g>
+    <ellipse cx="128" cy="200" rx="13" ry="18" fill="#f2cdb0" stroke-width="3.5"></ellipse>
+    <ellipse cx="272" cy="200" rx="13" ry="18" fill="#f2cdb0" stroke-width="3.5"></ellipse>
+    <path d="M130 168C130 226 162 262 200 264C238 262 270 226 270 168C270 120 240 98 200 98C160 98 130 120 130 168Z" fill="#f2cdb0" stroke-width="4"></path>
+    <path d="M136 150C150 158 170 156 190 150C202 158 226 160 264 150C262 166 260 172 256 178C240 170 220 170 206 164C190 172 168 174 144 178C140 170 137 160 136 150Z" fill="#d9a888" stroke="none"></path>
+    <path d="M124 160C120 110 156 78 200 78C246 78 282 110 276 162C268 170 262 166 258 156C256 172 248 178 240 170C236 154 230 150 226 150C226 164 220 174 210 170C206 158 202 150 198 146C196 160 188 172 176 172C176 160 172 152 168 150C164 162 156 176 146 174C150 164 148 156 146 150C142 162 134 168 124 160Z" fill="#0E0D0C" stroke-width="4"></path>
+    <path d="M200 80C196 58 214 40 232 48" fill="none" stroke="#0E0D0C" stroke-width="5"></path>
+    <g stroke="#EEEAE1" stroke-width="2.5" fill="none" opacity=".6"><path d="M160 100q20-12 44-10"></path><path d="M226 98q14 4 24 16"></path></g>
+    <path class="spark" d="M250.0 91.0L253.8 98.7L262.4 100.0L256.2 106.0L257.6 114.5L250.0 110.5L242.4 114.5L243.8 106.0L237.6 100.0L246.2 98.7Z" fill="#D8231B" stroke="#0E0D0C" stroke-width="3" stroke-linejoin="round"></path>
+    <g class="rblink">
+      <ellipse cx="166" cy="200" rx="25" ry="23" fill="#fff" stroke-width="3.5"></ellipse>
+      <ellipse cx="234" cy="200" rx="25" ry="23" fill="#fff" stroke-width="3.5"></ellipse>
+      <circle cx="168" cy="202" r="14" fill="#D8231B" stroke-width="3"></circle><circle cx="168" cy="202" r="7.5" fill="#fff" stroke-width="2.5"></circle>
+      <circle cx="232" cy="202" r="14" fill="#D8231B" stroke-width="3"></circle><circle cx="232" cy="202" r="7.5" fill="#fff" stroke-width="2.5"></circle>
+      <path d="M138 196C144 176 186 170 194 190" fill="none" stroke-width="7"></path>
+      <path d="M262 196C256 176 214 170 206 190" fill="none" stroke-width="7"></path>
+      <path d="M139 194l-8 -4M140 188l-6 -7M261 194l8 -4M260 188l6 -7" fill="none" stroke-width="3.5"></path>
+      <g fill="#0E0D0C" stroke="none"><circle cx="150" cy="226" r="1.8"></circle><circle cx="158" cy="229" r="1.8"></circle><circle cx="167" cy="230" r="1.8"></circle><circle cx="176" cy="229" r="1.8"></circle><circle cx="250" cy="226" r="1.8"></circle><circle cx="242" cy="229" r="1.8"></circle><circle cx="233" cy="230" r="1.8"></circle><circle cx="224" cy="229" r="1.8"></circle></g>
+    </g>
+    <circle cx="200" cy="224" r="2" fill="#b5826a" stroke="none"></circle>
+    <ellipse class="mouth" cx="200" cy="243" rx="5" ry="6" fill="#7a1410" stroke-width="3"></ellipse>
+    <ellipse cx="160" cy="236" rx="13" ry="10" fill="#ff8a7a" opacity=".6" stroke="none"></ellipse>
+    <ellipse cx="240" cy="236" rx="13" ry="10" fill="#ff8a7a" opacity=".6" stroke="none"></ellipse>
+  </g>
+  <text x="380" y="150" font-family="Noto Sans JP, sans-serif" font-weight="900" font-size="22" fill="#0E0D0C" writing-mode="vertical-rl">ラナ</text>
+</svg></div>
+      <div class="talk">
+        <div class="bubble" aria-live="polite"><span id="say"></span><span class="caret" aria-hidden="true"></span></div>
+        <div class="stamp" id="stamp"><span class="ring" id="stRing"></span><span><small id="stK"></small><strong id="stT"></strong></span></div>
+      </div>
+    </div>
+    <div class="ctrl">
+      <div class="btns">
+        <button class="nb" type="button" id="prev" aria-label="Previous">‹</button>
+        <button class="nb red" type="button" id="play" aria-label="Pause">❚❚</button>
+        <button class="nb" type="button" id="next" aria-label="Next">›</button>
+      </div>
+      <div class="dots" id="dots" role="group" aria-label="Scenes"></div>
+    </div>
+  </section>
+
+  <!-- 01 WHO -->
+  <section class="ch">
+    <div class="chead"><span class="num">01</span><h2><span class="en">Who I am</span><span class="ar" lang="ar">مين أنا</span> <i class="jp">私</i></h2></div>
+    <div class="panel">
+      <p class="en">I'm <b>Rana AlRashidi</b>, from Riyadh. I've loved technology since I was a little girl, and one question has always driven me: <b>how does this work?</b> That question is why I take systems apart to understand them, and why I build new ones.</p>
+      <p class="ar" lang="ar">أنا <b>رنا الرشيدي</b>، من الرياض. أحب التقنية من يوم كنت صغيرة، ودايماً كان يحرّكني سؤال واحد: <b>كيف يشتغل هذا؟</b> وهذا السؤال هو السبب إني أفكك الأنظمة عشان أفهمها، وأبني أنظمة جديدة.</p>
+      <p class="en">My main field is <b>cybersecurity</b>. I hold a Cybersecurity Diploma and the <b>CEH</b> certification, and I trained at the Ministry of Commerce. Alongside it, I'm a <b>game and XR developer</b> and an artist: I draw by hand and digitally in an anime/manga style, model in 3D, and build VR and AR worlds.</p>
+      <p class="ar" lang="ar">مجالي الأساسي هو <b>الأمن السيبراني</b>. خريجة دبلوم الأمن السيبراني وحاصلة على شهادة <b>CEH</b>، وتدربت في وزارة التجارة. وجنبه أنا <b>مطوّرة ألعاب وواقع ممتد</b> ورسّامة: أرسم باليد ورقمياً بأسلوب الأنمي والمانجا، وأصمم مجسمات ثلاثية الأبعاد، وأبني عوالم واقع افتراضي ومعزز.</p>
+    </div>
+  </section>
+
+  <!-- 02 FIELD -->
+  <section class="ch">
+    <div class="chead"><span class="num">02</span><h2><span class="en">My field</span><span class="ar" lang="ar">مجالي واهتمامي</span> <i class="jp">専門</i></h2></div>
+    <div class="cols">
+      <article class="panel dark card">
+        <span class="k"><span class="en">MAIN FIELD</span><span class="ar" lang="ar">تخصصي الأساسي</span></span>
+        <h3><span class="en">Penetration testing</span><span class="ar" lang="ar">اختبار الاختراق</span></h3>
+        <p class="en">Inside cybersecurity, what pulls me most is <b>penetration testing</b>: thinking like an attacker to find the weak points before a real attacker does, then writing clear reports that help fix them. I've done it hands-on with Nmap, Nessus, Metasploit and Burp Suite, in my Win10 VAPT report and during my training at the Ministry of Commerce.</p>
+        <p class="ar" lang="ar">داخل الأمن السيبراني، أكثر شي يشدني هو <b>اختبار الاختراق</b>: أفكر بعقلية المهاجم عشان ألقى نقاط الضعف قبل ما يلقاها مهاجم حقيقي، وأكتب تقارير واضحة تساعد على إصلاحها. اشتغلت عليه عملياً بـ Nmap وNessus وMetasploit وBurp Suite، في تقرير VAPT على ويندوز 10 وخلال تدريبي في وزارة التجارة.</p>
+      </article>
+      <article class="panel card">
+        <span class="k"><span class="en">ALSO</span><span class="ar" lang="ar">وجنبه</span></span>
+        <h3><span class="en">Games, XR & art</span><span class="ar" lang="ar">الألعاب والواقع الممتد والرسم</span></h3>
+        <p class="en">I build games and VR/AR worlds in Unity, and I give them a <b>Saudi identity</b>: our stories, places and culture. Drawing is where every idea starts for me, so my characters and worlds are hand-made.</p>
+        <p class="ar" lang="ar">أبني ألعاب وعوالم واقع افتراضي ومعزز في Unity، وأعطيها <b>هوية سعودية</b>: قصصنا وأماكننا وثقافتنا. والرسم هو المكان اللي تبدأ منه كل فكرة عندي، عشان كذا شخصياتي وعوالمي من رسمي.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 03 AMBITION -->
+  <section class="ch">
+    <div class="chead"><span class="num">03</span><h2><span class="en">My ambition</span><span class="ar" lang="ar">طموحي</span> <i class="jp">夢</i></h2></div>
+    <div class="panel">
+      <ol class="goals">
+        <li><div><h3><span class="en">Grow into a professional penetration tester</span><span class="ar" lang="ar">أكون مختبرة اختراق محترفة</span></h3><p><span class="en">Keep sharpening my offensive security skills and help organizations find and close their gaps.</span><span class="ar" lang="ar">أطوّر مهاراتي في الأمن الهجومي باستمرار، وأساعد الجهات تكتشف ثغراتها وتسكّرها.</span></p></div></li>
+        <li><div><h3><span class="en">Take a Saudi game to the world</span><span class="ar" lang="ar">أوصّل لعبة سعودية للعالم</span></h3><p><span class="en">Make games with a real Saudi identity that players everywhere want to play.</span><span class="ar" lang="ar">أصنع ألعاب بهوية سعودية حقيقية يبي يلعبها الناس في كل مكان.</span></p></div></li>
+        <li><div><h3><span class="en">Make my studio GABŌ known worldwide</span><span class="ar" lang="ar">أخلي استوديو قابو معروف عالمياً</span></h3><p><span class="en">GABŌ (画房) means "atelier". I want it to grow the Saudi games market and stand among studios worldwide.</span><span class="ar" lang="ar">قابو (画房) معناها "مرسم". أبيه يكبّر سوق الألعاب السعودي ويكون له مكان بين الاستوديوهات في العالم.</span></p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 04 FACTS -->
+  <section class="ch">
+    <div class="chead"><span class="num">04</span><h2><span class="en">Quick facts</span><span class="ar" lang="ar">باختصار</span> <i class="jp">基本</i></h2></div>
+    <div class="facts">
+      <div class="fact"><small><span class="en">Based in</span><span class="ar" lang="ar">المدينة</span></small><strong><span class="en">Riyadh, Saudi Arabia</span><span class="ar" lang="ar">الرياض، السعودية</span></strong></div>
+      <div class="fact"><small><span class="en">Field</span><span class="ar" lang="ar">المجال</span></small><strong><span class="en">Cybersecurity · Penetration testing</span><span class="ar" lang="ar">الأمن السيبراني · اختبار الاختراق</span></strong></div>
+      <div class="fact"><small><span class="en">Also</span><span class="ar" lang="ar">وكمان</span></small><strong><span class="en">Game & XR development · Art</span><span class="ar" lang="ar">تطوير الألعاب وXR · الرسم</span></strong></div>
+      <div class="fact"><small><span class="en">Certified</span><span class="ar" lang="ar">الشهادات</span></small><strong>CEH · <span class="en">Cybersecurity Diploma</span><span class="ar" lang="ar">دبلوم الأمن السيبراني</span></strong></div>
+      <div class="fact"><small><span class="en">Languages</span><span class="ar" lang="ar">اللغات</span></small><strong><span class="en">Arabic · English</span><span class="ar" lang="ar">العربية · الإنجليزية</span></strong></div>
+    </div>
+    <h3 style="margin:28px 0 12px;font:700 13px 'Space Mono',monospace;letter-spacing:.1em"><span class="en">WHEN I'M NOT CODING</span><span class="ar" lang="ar" style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:16px;letter-spacing:0">لما ما أبرمج</span></h3>
+    <div class="tags">
+      <span><span class="en">Drawing anime & manga</span><span class="ar" lang="ar">رسم الأنمي والمانجا</span></span>
+      <span><span class="en">Japanese & Saudi culture</span><span class="ar" lang="ar">الثقافة اليابانية والسعودية</span></span>
+      <span><span class="en">Story & co-op games</span><span class="ar" lang="ar">ألعاب القصص والتعاونية</span></span>
+      <span><span class="en">Fun VR games</span><span class="ar" lang="ar">ألعاب VR الممتعة</span></span>
+    </div>
+  </section>
+
+  <footer>
+    <div class="end"><span class="en">See what I've built</span><span class="ar" lang="ar">شوف وش بنيت</span></div>
+    <div class="row">
+      <a class="nb red" href="../#arcs"><span class="en">MY ARCS →</span><span class="ar" lang="ar">مساراتي ←</span></a>
+      <a class="nb" href="../#episodes"><span class="en">PROJECTS</span><span class="ar" lang="ar">المشاريع</span></a>
+      <a class="nb" href="../card/"><span class="en">CONTACT CARD</span><span class="ar" lang="ar">بطاقة التواصل</span></a>
+      <a class="nb" href="https://www.linkedin.com/in/rana-alrashidi-ab5b56230/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+    </div>
+  </footer>
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('lang');
+  var SC = [
+    {en:"Hi! I'm <b>Rana AlRashidi</b>, from Riyadh. Let me tell you about me in one minute.", ar:"أهلاً! أنا <b>رنا الرشيدي</b>، من الرياض. خلني أعرّفك عليّ في دقيقة.", r:"HI!", ken:"Episode 00", kar:"الحلقة 00", ten:"Meet Rana", tar:"تعرّف على رنا"},
+    {en:"My main field is <b>cybersecurity</b>, and what I love most is <b>penetration testing</b>.", ar:"مجالي الأساسي <b>الأمن السيبراني</b>، وأكثر شي أحبه فيه <b>اختبار الاختراق</b>.", r:"SEC", ken:"Main field", kar:"تخصصي", ten:"Penetration testing", tar:"اختبار الاختراق"},
+    {en:"I graduated with a <b>Cybersecurity Diploma</b> and earned my <b>CEH</b> certification.", ar:"تخرجت من <b>دبلوم الأمن السيبراني</b>، وحصلت على شهادة <b>CEH</b>.", r:"CEH", ken:"EC-Council · 2026", kar:"EC-Council · 2026", ten:"Certified Ethical Hacker", tar:"هاكر أخلاقي معتمد"},
+    {en:"I did my cybersecurity co-op training at the <b>Ministry of Commerce</b>.", ar:"وتدربت تدريب تعاوني في الأمن السيبراني في <b>وزارة التجارة</b>.", r:"MC", ken:"2026 · 3 months", kar:"2026 · ثلاثة أشهر", ten:"Ministry of Commerce", tar:"وزارة التجارة"},
+    {en:"Back in 2019, I took <b>1st place nationwide</b> in the Ministry of Education programming challenge.", ar:"وفي 2019، أخذت <b>المركز الأول على مستوى المملكة</b> في تحدي البرمجة من وزارة التعليم.", r:"#1", ken:"2019", kar:"2019", ten:"1st place nationwide", tar:"المركز الأول على المملكة"},
+    {en:"I finished <b>three Tuwaiq Academy bootcamps</b>, and was named a <b>distinguished student</b> in my first week of the XR one.", ar:"خلّصت <b>ثلاثة معسكرات في أكاديمية طويق</b>، وصرت من <b>الطلاب المتميزين</b> من أول أسبوع في معسكر XR.", r:"×3", ken:"Tuwaiq Academy", kar:"أكاديمية طويق", ten:"Foundational · Drones · XR", tar:"التأسيسي · الدرون · XR"},
+    {en:"I also build <b>games and VR worlds</b> with a Saudi identity, and I draw them myself.", ar:"وكمان أبني <b>ألعاب وعوالم VR</b> بهوية سعودية، وأرسمها بنفسي.", r:"XR", ken:"Games & art", kar:"الألعاب والرسم", ten:"Unity · VR · AR · Manga art", tar:"Unity · VR · AR · رسم مانجا"},
+    {en:"My dream? Take a Saudi game to the world with my own studio, <b>GABŌ</b>.", ar:"حلمي؟ أوصّل لعبة سعودية للعالم مع استوديوي <b>قابو</b>.", r:"画房", ken:"My studio", kar:"استوديوي", ten:"GABŌ · 画房", tar:"قابو · 画房"}
+  ];
+  var say = document.getElementById('say'), ch = document.getElementById('char'), st = document.getElementById('stamp'),
+      ring = document.getElementById('stRing'), sk = document.getElementById('stK'), stt = document.getElementById('stT'),
+      dots = document.getElementById('dots'), play = document.getElementById('play');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var i = 0, playing = !reduce, typeT = null, nextT = null;
+  SC.forEach(function(_, k){ var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Scene ' + (k + 1)); b.onclick = function(){ go(k); }; dots.appendChild(b); });
+  function ar(){ return document.documentElement.lang === 'ar'; }
+  function clearT(){ clearTimeout(typeT); clearTimeout(nextT); }
+  function show(k){
+    clearT(); i = (k + SC.length) % SC.length; var s = SC[i], a = ar(), html = a ? s.ar : s.en;
+    [].forEach.call(dots.children, function(b, n){ b.setAttribute('aria-current', n === i ? 'true' : 'false'); });
+    ring.textContent = s.r; sk.textContent = a ? s.kar : s.ken; stt.textContent = a ? s.tar : s.ten;
+    st.classList.remove('pop'); void st.offsetWidth; st.classList.add('pop');
+    ch.classList.remove('nod'); void ch.offsetWidth; ch.classList.add('nod');
+    if (reduce){ say.innerHTML = html; ch.classList.remove('talking'); schedule(); return; }
+    // type it out, keeping <b> tags intact
+    var parts = html.split(/(<[^>]+>)/), out = '', p = 0, c = 0;
+    ch.classList.add('talking');
+    (function step(){
+      if (p >= parts.length){ ch.classList.remove('talking'); schedule(); return; }
+      var part = parts[p];
+      if (part.charAt(0) === '<'){ out += part; p++; c = 0; step(); return; }
+      if (c < part.length){ out += part.charAt(c++); say.innerHTML = out + (/<b>[^<]*$/.test(out) ? '</b>' : ''); typeT = setTimeout(step, a ? 34 : 26); }
+      else { p++; c = 0; step(); }
+    })();
+  }
+  function schedule(){ if (playing) nextT = setTimeout(function(){ show(i + 1); }, 2600); }
+  function go(k){ show(k); }
+  function setPlay(v){ playing = v; play.textContent = v ? '❚❚' : '▶'; play.setAttribute('aria-label', v ? 'Pause' : 'Play'); if (v) show(i + 1); else clearT(); }
+  document.getElementById('next').onclick = function(){ show(i + 1); };
+  document.getElementById('prev').onclick = function(){ show(i - 1); };
+  play.onclick = function(){ setPlay(!playing); };
+  if (!playing){ play.textContent = '▶'; play.setAttribute('aria-label', 'Play'); }
+
+  function set(l){
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+    btn.textContent = l === 'ar' ? 'EN' : 'AR';
+    btn.setAttribute('aria-label', l === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+    try { localStorage.setItem('rana-lang', l); } catch (e) {}
+  }
+  set(document.documentElement.lang === 'ar' ? 'ar' : 'en');
+  btn.addEventListener('click', function(){ set(ar() ? 'en' : 'ar'); show(i); });
+  show(0);
+})();
+</script>
+</body>
+</html>
