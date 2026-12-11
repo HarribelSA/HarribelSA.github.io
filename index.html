@@ -677,7 +677,6 @@ body:has(.world:not([hidden])) #scrollRana{display:none}
         <article class="tr" data-cursor="drone"><span class="lv">BOOTCAMP · 2026</span><span class="who">Tuwaiq Academy</span><img class="orglogo" src="media/tuwaiq-academy-light.png" alt="Tuwaiq Academy" loading="lazy"><h3>Drone Programming Bootcamp</h3><p>Flight programming and simulation with PX4, ROS 2 and Gazebo.</p></article>
         <article class="tr" data-cursor="xr"><span class="lv">BOOTCAMP</span><span class="who">Tuwaiq Academy</span><img class="orglogo" src="media/tuwaiq-academy-light.png" alt="Tuwaiq Academy" loading="lazy"><h3>Emerging Tech & Virtual Worlds</h3><p>Building VR and AR experiences in Unity.</p></article>
         <article class="tr"><span class="lv">BOOTCAMP · 2025</span><span class="who">Tuwaiq Academy</span><img class="orglogo" src="media/tuwaiq-academy-light.png" alt="Tuwaiq Academy" loading="lazy"><h3>Tuwaiq Foundational Bootcamp</h3><p>80-hour foundational bootcamp, evening track: where my Tuwaiq journey began.</p></article>
-        <article class="tr" data-cursor="cyber"><span class="lv">PROGRAM</span><span class="who">Tuwaiq Academy</span><img class="orglogo" src="media/tuwaiq-academy-light.png" alt="Tuwaiq Academy" loading="lazy"><h3>CyberYard</h3><p>Intensive hands-on cybersecurity program.</p></article>
         <article class="tr"><span class="lv">PROGRAM · 2025</span><span class="who">Takad Association</span><h3>AI & Cybersecurity</h3><p>Where machine learning meets system defense.</p></article>
         <article class="tr" data-cursor="art"><span class="lv">COURSE · 2023</span><span class="who">DigiPen Institute of Technology</span><h3>2D Game Art & Animation Studio</h3><p>Drawing and animating characters and worlds for games.</p></article>
       </div>
@@ -911,7 +910,6 @@ body:has(.world:not([hidden])) #scrollRana{display:none}
     <div class="wsec"><h3>Certs & training</h3><div class="grid3">
       <div class="box"><img class="orglogo" src="media/ceh-logo-light.png" alt="C|EH Certified Ethical Hacker" loading="lazy"><h4>CEH</h4><p>Certified Ethical Hacker · EC-Council · 2026</p></div>
       <div class="box"><h4>Cybersecurity Diploma</h4><p>Learning Academy</p></div>
-      <div class="box"><img class="orglogo" src="media/tuwaiq-academy-light.png" alt="Tuwaiq Academy" loading="lazy"><h4>CyberYard</h4><p>Tuwaiq Academy</p></div>
       <div class="box"><h4>AI & Cybersecurity</h4><p>Takad Association · 2025</p></div>
     </div></div>
     <div style="height:60px"></div>
@@ -1000,7 +998,6 @@ const B = [
   {lg:'media/moc-logo-light.png', t:'Cybersecurity Co-op Training', o:'Ministry of Commerce · 2026', s:'MC', c:'cyber', h:'certs/ministry-of-commerce-coop.pdf'},
   {lg:'media/tuwaiq-academy-light.png', t:'Drone Programming Bootcamp', o:'Tuwaiq · 2026', s:'UAV', c:'drone', h:'certs/tuwaiq-drone-programming.pdf'},
   {lg:'media/tuwaiq-academy-light.png', t:'Emerging Tech & Virtual Worlds', o:'Tuwaiq Academy', s:'XR', c:'xr'},
-  {lg:'media/tuwaiq-academy-light.png', t:'CyberYard Program', o:'Tuwaiq Academy', s:'SEC', c:'cyber'},
   {lg:'media/tuwaiq-academy-light.png', t:'Tuwaiq Foundational Bootcamp', o:'Tuwaiq Academy · 2025', s:'BASE', h:'certs/tuwaiq-foundational-bootcamp.pdf'},
   {t:'AI & Cybersecurity', o:'Takad · 2025', s:'AI'},
   {t:'Object-Oriented Programming', o:'2025', s:'OOP'},
@@ -1194,7 +1191,7 @@ function frame(now){
 const L = [
   ['p','$ ','whoami'],['o','rana alrashidi | CEH | VAPT | CTF builder'],
   ['p','$ ','nmap -sV -T4 lab.target'],['d','Starting Nmap scan...'],['o','22/tcp   open  ssh'],['o','80/tcp   open  http'],['w','445/tcp  open  smb   <- review'],
-  ['p','$ ','cat certs.txt'],['o','[+] Certified Ethical Hacker (CEH) - 2026'],['o','[+] Cybersecurity Diploma / CyberYard / Takad'],
+  ['p','$ ','cat certs.txt'],['o','[+] Certified Ethical Hacker (CEH) - 2026'],['o','[+] Cybersecurity Diploma / Takad'],
   ['p','$ ','./report --vapt win10'],['r','[!] findings logged -> RPTVR-Win10-1.pdf'],
   ['p','$ ','echo $MOTTO'],['o','think like the system, break it like a hacker.'],
 ];
@@ -1965,7 +1962,7 @@ const AR_RAW = {
  'Web gaming platform':'منصة ألعاب ويب','An interactive web-based gaming platform.':'منصة ألعاب تفاعلية على الويب.','My Little Laboratory':'مختبري الصغير','1st place nationwide':'المركز الأول على مستوى المملكة','Educational app that won 1st place nationwide in the Smart Applications Olympics (Ministry of Education).':'تطبيق تعليمي فاز بالمركز الأول على مستوى المملكة في أولمبياد التطبيقات الذكية (وزارة التعليم).','Education App':'تطبيق تعليمي',
  '2D Game Art & Animation':'فن الألعاب 2D والتحريك','Drawing and animating 2D game assets.':'رسم عناصر الألعاب ثنائية الأبعاد وتحريكها.','2D Art':'فن 2D','Animation':'تحريك','Animation Studio':'استوديو التحريك','Animation studio project.':'مشروع استوديو التحريك.','E-commerce store':'متجر إلكتروني','An e-commerce project.':'مشروع تجارة إلكترونية.','E-Commerce':'تجارة إلكترونية',
  'Chapter five':'الفصل الخامس','Skills and the moves that come with them.':'المهارات والحركات اللي تجي معها.','Ethical Hacking':'الاختراق الأخلاقي','Pen Testing':'اختبار الاختراق','Vuln Assessment':'تقييم الثغرات','Network Security':'أمن الشبكات','Security tools':'أدوات الأمن','Game & XR dev':'تطوير الألعاب وXR','3D & art':'ثلاثي الأبعاد والفن','Drones & vision':'الدرون والرؤية الحاسوبية','Arabic · Native':'العربية · اللغة الأم','English · Professional':'الإنجليزية · مهنية','3D Modeling':'النمذجة ثلاثية الأبعاد','UI/UX':'UI/UX',
- 'Chapter six':'الفصل السادس','Certifications. Stamped ones open the certificate.':'الشهادات.','Certified Ethical Hacker (CEH)':'هاكر أخلاقي معتمد (CEH)','CyberYard Program':'برنامج CyberYard','Object-Oriented Programming':'البرمجة الكائنية','Intro to 2D Game Art & Animation':'مقدمة في فن الألعاب 2D والتحريك','DigiPen Animation Studio':'استوديو التحريك DigiPen','Business Model Canvas':'نموذج العمل التجاري','Social Development Bank · 2022':'بنك التنمية الاجتماعية · 2022','Tuwaiq · 2026':'طويق · 2026','Takad · 2025':'تكاد · 2025',
+ 'Chapter six':'الفصل السادس','Certifications. Stamped ones open the certificate.':'الشهادات.','Certified Ethical Hacker (CEH)':'هاكر أخلاقي معتمد (CEH)','Object-Oriented Programming':'البرمجة الكائنية','Intro to 2D Game Art & Animation':'مقدمة في فن الألعاب 2D والتحريك','DigiPen Animation Studio':'استوديو التحريك DigiPen','Business Model Canvas':'نموذج العمل التجاري','Social Development Bank · 2022':'بنك التنمية الاجتماعية · 2022','Tuwaiq · 2026':'طويق · 2026','Takad · 2025':'تكاد · 2025',
  'ACHIEVEMENT UNLOCKED · 2019':'إنجاز مفتوح · 2019','Smart Applications Olympics by the Ministry of Education, Saudi Arabia, for the educational app "My Little Laboratory". The episode where it all started.':'أولمبياد التطبيقات الذكية من وزارة التعليم، السعودية، عن التطبيق التعليمي «مختبري الصغير». الحلقة اللي بدأ منها كل شي.',
  'NEXT CHAPTER':'الفصل القادم',"Let's build":'خلّنا نبني','the next one':'القادم','together':'سوا','Copy email':'نسخ الإيميل','Copied':'تم النسخ','Selected, press Ctrl+C':'تم التحديد، اضغط Ctrl+C','Riyadh, Saudi Arabia · © 2026 Rana AlRashidi · Vol. 01 — to be continued':'الرياض، السعودية · © 2026 رنا الرشيدي · المجلد 01 — يتبع',
  'VOL.01 /':'المجلد 01 /','Exit arc':'خروج من المسار','I design experiences that make training feel real: a co-op firefighting simulator you play in a headset, and mobile apps that scan the room and place 3D objects and info on top of it.':'أصمم تجارب تخلي التدريب كأنه حقيقي: محاكي إطفاء تعاوني تلعبه بالنظارة، وتطبيقات جوال تمسح المكان وتحط فوقه مجسمات ومعلومات.',
