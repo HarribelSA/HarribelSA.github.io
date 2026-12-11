@@ -331,6 +331,10 @@ section.ch{padding-block:clamp(56px,8vw,100px);border-bottom:var(--border)}
 .orglogo{display:block;height:30px;width:auto;max-width:100%;margin:2px 0 4px}
 .bd .orglogo{height:24px;margin:0 auto}
 .box .orglogo{height:34px;margin-bottom:10px}
+.olym{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:4px}
+.olym img{height:84px;width:auto;background:#fff;border:3px solid var(--ink);padding:6px;box-shadow:4px 4px 0 var(--ink)}
+.olym a{background:var(--ink);color:var(--paper);font:700 .78rem var(--f-mono);padding:9px 12px;text-decoration:none;box-shadow:4px 4px 0 var(--red)}
+.olym a:hover{background:var(--red)}
 /* ---------- certificates in arcs ---------- */
 .certlink{margin-top:10px;background:var(--red);color:var(--paper);border:2px solid currentColor;font:700 .72rem var(--f-mono);padding:6px 10px;cursor:zoom-in}
 :root[lang="ar"] .certlink{font-family:var(--f-body)}
@@ -625,7 +629,7 @@ body:has(.world:not([hidden])) #scrollRana{display:none}
         <article class="pn a redbg">
           <span class="yr">2019</span>
           <h3>The first win</h3>
-          <p>In high school, I built an educational app called "My Little Laboratory" and took 1st place nationwide in the Ministry of Education programming challenge.</p>
+          <p>In high school, I built an educational app called "My Little Laboratory" and took 1st place nationwide in the Smart Applications Olympics by the Ministry of Education.</p>
           <svg class="art" viewBox="0 0 80 80" fill="none" stroke="#EEEAE1" stroke-width="4" stroke-linejoin="round"><path d="M22 10h36v18a18 18 0 0 1-36 0z"/><path d="M22 16H10q0 16 14 18M58 16h12q0 16-14 18M40 46v12M28 70h24l-4-12H32z"/></svg>
           <span class="cap">EP.01</span>
         </article>
@@ -791,7 +795,8 @@ body:has(.world:not([hidden])) #scrollRana{display:none}
         <div style="display:grid;gap:12px">
           <span class="unlocked">ACHIEVEMENT UNLOCKED · 2019</span>
           <h3>1st place nationwide</h3>
-          <p>Programming Challenge, Ministry of Education, Saudi Arabia, for the educational app "My Little Laboratory". The episode where it all started.</p>
+          <p>Smart Applications Olympics by the Ministry of Education, Saudi Arabia, for the educational app "My Little Laboratory". The episode where it all started.</p>
+          <div class="olym"><img src="media/smart-apps-olympics.png" alt="Smart Applications Olympics" loading="lazy"><a href="https://x.com/moe_qsm/status/1101055141082476544" target="_blank" rel="noopener" data-cursor="link">See the Ministry of Education post on X ↗</a></div>
         </div>
       </div>
     </div>
@@ -985,7 +990,7 @@ const P = [
   {w:'code', t:'Smart Chip', s:'Python project', d:'A Python project, open on GitHub.', tags:['Python'], l:[['GitHub',GH+'Smart_chip']], y:'2026'},
   {w:'code', t:'SignSA', s:'Sign language recognition', d:'Real-time Arabic and English sign language recognition with hand tracking and machine learning.', tags:['Python','MediaPipe','OpenCV','Scikit-learn','PyQt5'], l:[]},
   {w:'code', t:'Games90', s:'Web gaming platform', d:'An interactive web-based gaming platform.', tags:['HTML','CSS','JavaScript'], l:[]},
-  {w:'code', t:'My Little Laboratory', s:'1st place nationwide', d:'Educational app that won 1st place in the Ministry of Education programming challenge.', tags:['Education App'], l:[], y:'2019'},
+  {w:'code', t:'My Little Laboratory', s:'1st place nationwide', d:'Educational app that won 1st place nationwide in the Smart Applications Olympics (Ministry of Education).', tags:['Education App'], l:[], y:'2019'},
   {w:'art', t:'2D Game Art & Animation', s:'DigiPen', d:'Drawing and animating 2D game assets.', tags:['2D Art','Animation'], l:[], y:'2023'},
   {w:'art', t:'Animation Studio', s:'DigiPen', d:'Animation studio project.', tags:['Animation'], l:[], y:'2023'},
   {w:'biz', t:'Eizbtak', s:'E-commerce store', d:'An e-commerce project.', tags:['E-Commerce'], l:[]},
@@ -1923,7 +1928,7 @@ const AR_RAW = {
  'Cybersecurity':'الأمن السيبراني','Game Dev':'تطوير الألعاب','3D Modeling':'النمذجة ثلاثية الأبعاد','Drone Programming':'برمجة الدرون',
  'Chapter one':'الفصل الأول','Origin Story':'قصة البداية',
  "I've loved technology since I was a little girl, and I'm passionate about games, design and cybersecurity. My achievements started in high school, but long before that I was teaching myself and building my skills. One question has always driven me: how does this work? That curiosity took me from a first award-winning app to hacking systems, building virtual worlds and programming drones.":'أحب التقنية من يوم كنت صغيرة، وشغوفة بالألعاب والتصميم والأمن السيبراني. إنجازاتي بدأت في الثانوي، بس قبلها بكثير كنت أشتغل على نفسي وأبني مهاراتي. ودايماً كان يحرّكني سؤال واحد: كيف يشتغل هذا؟ الفضول هذا أخذني من أول تطبيق فاز بجائزة إلى اختراق الأنظمة وبناء العوالم الافتراضية وبرمجة الدرون.',
- 'The first win':'أول فوز','In high school, I built an educational app called "My Little Laboratory" and took 1st place nationwide in the Ministry of Education programming challenge.':'في الثانوي برمجت تطبيقاً تعليمياً اسمه «مختبري الصغير» وحصدت المركز الأول على مستوى المملكة في تحدي البرمجة من وزارة التعليم.',
+ 'The first win':'أول فوز','In high school, I built an educational app called "My Little Laboratory" and took 1st place nationwide in the Smart Applications Olympics by the Ministry of Education.':'في الثانوي برمجت تطبيقاً تعليمياً اسمه «مختبري الصغير» وحصدت المركز الأول على مستوى المملكة في أولمبياد التطبيقات الذكية من وزارة التعليم.',
  'EP.01':'حلقة 01','Business mind':'عقلية ريادية','Business Model Canvas training with the Social Development Bank.':'تدريب نموذج العمل التجاري مع بنك التنمية الاجتماعية.',
  'Ink & motion':'حبر وحركة','2D Game Art & Animation and Animation Studio at DigiPen.':'فن الألعاب ثنائية الأبعاد والتحريك، واستوديو التحريك في DigiPen.',
  'Code & AI':'برمجة وذكاء اصطناعي','Object-Oriented Programming, and AI & Cybersecurity with Takad Association.':'البرمجة الكائنية، والذكاء الاصطناعي والأمن السيبراني مع جمعية تكاد.',
@@ -1957,11 +1962,11 @@ const AR_RAW = {
  'CTF Challenge #1':'تحدي CTF رقم 1','My first CTF challenge':'أول تحدي CTF لي','A Capture The Flag challenge I designed and built for my training organization. Live and playable.':'تحدي Capture The Flag صممته وبنيته لجهة التدريب. منشور وتقدر تلعبه.','Play it live ↗':'العبه مباشرة ↗',
  'VAPT Report: Win10':'تقرير VAPT: ويندوز 10','Vulnerability assessment & pentest':'تقييم ثغرات واختبار اختراق','A vulnerability assessment and penetration testing report on a Windows 10 environment: scanning, findings and recommendations.':'تقرير تقييم ثغرات واختبار اختراق على بيئة ويندوز 10: الفحص، النتائج، والتوصيات.',
  'Python project':'مشروع بايثون','A Python project, open on GitHub.':'مشروع بايثون، مفتوح على GitHub.','Sign language recognition':'التعرف على لغة الإشارة','Real-time Arabic and English sign language recognition with hand tracking and machine learning.':'التعرف على لغة الإشارة العربية والإنجليزية لحظياً بتتبع اليد وتعلّم الآلة.',
- 'Web gaming platform':'منصة ألعاب ويب','An interactive web-based gaming platform.':'منصة ألعاب تفاعلية على الويب.','My Little Laboratory':'مختبري الصغير','1st place nationwide':'المركز الأول على مستوى المملكة','Educational app that won 1st place in the Ministry of Education programming challenge.':'تطبيق تعليمي فاز بالمركز الأول في تحدي البرمجة من وزارة التعليم.','Education App':'تطبيق تعليمي',
+ 'Web gaming platform':'منصة ألعاب ويب','An interactive web-based gaming platform.':'منصة ألعاب تفاعلية على الويب.','My Little Laboratory':'مختبري الصغير','1st place nationwide':'المركز الأول على مستوى المملكة','Educational app that won 1st place nationwide in the Smart Applications Olympics (Ministry of Education).':'تطبيق تعليمي فاز بالمركز الأول على مستوى المملكة في أولمبياد التطبيقات الذكية (وزارة التعليم).','Education App':'تطبيق تعليمي',
  '2D Game Art & Animation':'فن الألعاب 2D والتحريك','Drawing and animating 2D game assets.':'رسم عناصر الألعاب ثنائية الأبعاد وتحريكها.','2D Art':'فن 2D','Animation':'تحريك','Animation Studio':'استوديو التحريك','Animation studio project.':'مشروع استوديو التحريك.','E-commerce store':'متجر إلكتروني','An e-commerce project.':'مشروع تجارة إلكترونية.','E-Commerce':'تجارة إلكترونية',
  'Chapter five':'الفصل الخامس','Skills and the moves that come with them.':'المهارات والحركات اللي تجي معها.','Ethical Hacking':'الاختراق الأخلاقي','Pen Testing':'اختبار الاختراق','Vuln Assessment':'تقييم الثغرات','Network Security':'أمن الشبكات','Security tools':'أدوات الأمن','Game & XR dev':'تطوير الألعاب وXR','3D & art':'ثلاثي الأبعاد والفن','Drones & vision':'الدرون والرؤية الحاسوبية','Arabic · Native':'العربية · اللغة الأم','English · Professional':'الإنجليزية · مهنية','3D Modeling':'النمذجة ثلاثية الأبعاد','UI/UX':'UI/UX',
  'Chapter six':'الفصل السادس','Certifications. Stamped ones open the certificate.':'الشهادات.','Certified Ethical Hacker (CEH)':'هاكر أخلاقي معتمد (CEH)','CyberYard Program':'برنامج CyberYard','Object-Oriented Programming':'البرمجة الكائنية','Intro to 2D Game Art & Animation':'مقدمة في فن الألعاب 2D والتحريك','DigiPen Animation Studio':'استوديو التحريك DigiPen','Business Model Canvas':'نموذج العمل التجاري','Social Development Bank · 2022':'بنك التنمية الاجتماعية · 2022','Tuwaiq · 2026':'طويق · 2026','Takad · 2025':'تكاد · 2025',
- 'ACHIEVEMENT UNLOCKED · 2019':'إنجاز مفتوح · 2019','Programming Challenge, Ministry of Education, Saudi Arabia, for the educational app "My Little Laboratory". The episode where it all started.':'تحدي البرمجة، وزارة التعليم، السعودية، عن التطبيق التعليمي «مختبري الصغير». الحلقة اللي بدأ منها كل شي.',
+ 'ACHIEVEMENT UNLOCKED · 2019':'إنجاز مفتوح · 2019','Smart Applications Olympics by the Ministry of Education, Saudi Arabia, for the educational app "My Little Laboratory". The episode where it all started.':'أولمبياد التطبيقات الذكية من وزارة التعليم، السعودية، عن التطبيق التعليمي «مختبري الصغير». الحلقة اللي بدأ منها كل شي.',
  'NEXT CHAPTER':'الفصل القادم',"Let's build":'خلّنا نبني','the next one':'القادم','together':'سوا','Copy email':'نسخ الإيميل','Copied':'تم النسخ','Selected, press Ctrl+C':'تم التحديد، اضغط Ctrl+C','Riyadh, Saudi Arabia · © 2026 Rana AlRashidi · Vol. 01 — to be continued':'الرياض، السعودية · © 2026 رنا الرشيدي · المجلد 01 — يتبع',
  'VOL.01 /':'المجلد 01 /','Exit arc':'خروج من المسار','I design experiences that make training feel real: a co-op firefighting simulator you play in a headset, and mobile apps that scan the room and place 3D objects and info on top of it.':'أصمم تجارب تخلي التدريب كأنه حقيقي: محاكي إطفاء تعاوني تلعبه بالنظارة، وتطبيقات جوال تمسح المكان وتحط فوقه مجسمات ومعلومات.',
  'AR · PLANE FOUND':'AR · تم رصد السطح','AR SCANNER · META QUEST · MOVE YOUR CURSOR':'ماسح AR · ميتا كويست · حرّك المؤشر','Put on the headset':'البس النظارة',
@@ -2104,7 +2109,8 @@ const AR_RAW = {
  "Issued":"تاريخ الإصدار",
  "5 Feb 2026":"5 فبراير 2026",
  "Renewable":"التجديد",
- "1 Mar 2027":"1 مارس 2027"
+ "1 Mar 2027":"1 مارس 2027",
+ "See the Ministry of Education post on X ↗":"شوف إعلان وزارة التعليم على X ↗"
 };
 const AR = {}; for (const k in AR_RAW) AR[k.toLowerCase()] = AR_RAW[k];
 const MON = {Jan:'يناير',Feb:'فبراير',Mar:'مارس',Apr:'أبريل',May:'مايو',Jun:'يونيو',Jul:'يوليو',Aug:'أغسطس',Sep:'سبتمبر',Oct:'أكتوبر',Nov:'نوفمبر',Dec:'ديسمبر'};
