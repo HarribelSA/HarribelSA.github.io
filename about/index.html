@@ -218,7 +218,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 </svg></div>
       <div class="talk">
         <div class="bubble" aria-live="polite"><span id="say"></span><span class="caret" aria-hidden="true"></span></div>
-        <div class="stamp" id="stamp"><span class="ring" id="stRing"></span><span><small id="stK"></small><strong id="stT"></strong></span></div>
+        <div class="stamp" id="stamp"><span class="ring" id="stRing"></span><span><img id="stLg" alt="" hidden style="display:block;height:22px;width:auto;margin-bottom:4px"><small id="stK"></small><strong id="stT"></strong></span></div>
       </div>
     </div>
     <div class="ctrl">
@@ -319,7 +319,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     {en:"I graduated with a <b>Cybersecurity Diploma</b> and earned my <b>CEH</b> certification.", ar:"تخرجت من <b>دبلوم الأمن السيبراني</b>، وحصلت على شهادة <b>CEH</b>.", r:"CEH", ken:"EC-Council · 2026", kar:"EC-Council · 2026", ten:"Certified Ethical Hacker", tar:"هاكر أخلاقي معتمد"},
     {en:"I did my cybersecurity co-op training at the <b>Ministry of Commerce</b>.", ar:"وتدربت تدريب تعاوني في الأمن السيبراني في <b>وزارة التجارة</b>.", r:"MC", ken:"2026 · 3 months", kar:"2026 · ثلاثة أشهر", ten:"Ministry of Commerce", tar:"وزارة التجارة"},
     {en:"Back in 2019, I took <b>1st place nationwide</b> in the Ministry of Education programming challenge.", ar:"وفي 2019، أخذت <b>المركز الأول على مستوى المملكة</b> في تحدي البرمجة من وزارة التعليم.", r:"#1", ken:"2019", kar:"2019", ten:"1st place nationwide", tar:"المركز الأول على المملكة"},
-    {en:"I finished <b>three Tuwaiq Academy bootcamps</b>, and was named a <b>distinguished student</b> in my first week of the XR one.", ar:"خلّصت <b>ثلاثة معسكرات في أكاديمية طويق</b>، وصرت من <b>الطلاب المتميزين</b> من أول أسبوع في معسكر XR.", r:"×3", ken:"Tuwaiq Academy", kar:"أكاديمية طويق", ten:"Foundational · Drones · XR", tar:"التأسيسي · الدرون · XR"},
+    {en:"I finished <b>three Tuwaiq Academy bootcamps</b>, and was named a <b>distinguished student</b> in my first week of the XR one.", ar:"خلّصت <b>ثلاثة معسكرات في أكاديمية طويق</b>، وصرت من <b>الطلاب المتميزين</b> من أول أسبوع في معسكر XR.", lg:"../media/tuwaiq-academy.png", r:"×3", ken:"Tuwaiq Academy", kar:"أكاديمية طويق", ten:"Foundational · Drones · XR", tar:"التأسيسي · الدرون · XR"},
     {en:"I also build <b>games and VR worlds</b> with a Saudi identity, and I draw them myself.", ar:"وكمان أبني <b>ألعاب وعوالم VR</b> بهوية سعودية، وأرسمها بنفسي.", r:"XR", ken:"Games & art", kar:"الألعاب والرسم", ten:"Unity · VR · AR · Manga art", tar:"Unity · VR · AR · رسم مانجا"},
     {en:"And my goal is to bring both worlds together: <b>security you can play</b>, and <b>games built secure</b>.", ar:"وهدفي أجمع بين العالمين: <b>أمن سيبراني تلعبه</b>، و<b>ألعاب آمنة</b> من البداية.", r:"SEC+", ken:"My goal", kar:"هدفي", ten:"Cybersecurity × Games", tar:"الأمن السيبراني × الألعاب"},
     {en:"My dream? Take a Saudi game to the world with my own studio, <b>GABŌ</b>.", ar:"حلمي؟ أوصّل لعبة سعودية للعالم مع استوديوي <b>قابو</b>.", r:"画房", ken:"My studio", kar:"استوديوي", ten:"GABŌ · 画房", tar:"قابو · 画房"}
@@ -335,7 +335,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
   function show(k){
     clearT(); i = (k + SC.length) % SC.length; var s = SC[i], a = ar(), html = a ? s.ar : s.en;
     [].forEach.call(dots.children, function(b, n){ b.setAttribute('aria-current', n === i ? 'true' : 'false'); });
-    ring.textContent = s.r; sk.textContent = a ? s.kar : s.ken; stt.textContent = a ? s.tar : s.ten;
+    ring.textContent = s.r; var lgEl = document.getElementById('stLg'); if (s.lg){ lgEl.src = s.lg; lgEl.alt = s.ken; lgEl.hidden = false; } else { lgEl.hidden = true; lgEl.removeAttribute('src'); } sk.textContent = a ? s.kar : s.ken; stt.textContent = a ? s.tar : s.ten;
     st.classList.remove('pop'); void st.offsetWidth; st.classList.add('pop');
     ch.classList.remove('nod'); void ch.offsetWidth; ch.classList.add('nod');
     if (reduce){ say.innerHTML = html; ch.classList.remove('talking'); schedule(); return; }
