@@ -72,6 +72,13 @@ a{color:inherit}
 .btn.main{grid-column:1/-1;background:var(--red);color:var(--white);justify-content:center;font:22px/1 Anton,Impact,sans-serif;letter-spacing:.04em}
 .ico{flex:none;width:30px;height:30px;display:grid;place-items:center;background:var(--ink);color:var(--paper);font:700 13px "Space Mono",monospace}
 
+.bio{margin:22px 0 0;padding:16px 16px 14px;display:grid;gap:14px}
+.bio p{margin:0;font-size:16px;line-height:1.6}
+.bio p b{color:var(--red)}
+.btn.about{background:var(--ink);color:var(--paper)}
+.btn.about small{color:#cfc9bd}
+.btn.about .ico{background:var(--red)}
+.btn.about svg{width:18px;height:18px}
 .ticker{overflow:hidden;background:var(--red);border:4px solid var(--ink);color:var(--paper);margin:0 0 26px}
 .ticker div{display:flex;gap:22px;width:max-content;padding:10px 0;font:20px/1 Anton,Impact,sans-serif;letter-spacing:.04em;animation:run 22s linear infinite}
 .ticker i{font-style:normal;color:var(--ink)}
@@ -308,8 +315,13 @@ html[lang=ar] .i-go{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;letter
     <div class="name">
       <h1>RANA<em>ALRASHIDI</em></h1>
       <div class="arn ar" lang="ar">رنا الرشيدي</div>
-      <p><span class="en">CYBERSECURITY SPECIALIST (CEH)<br>GAME &amp; XR DEVELOPER · RIYADH, KSA</span><span class="ar" lang="ar">أخصائية أمن سيبراني (CEH)<br>مطوّرة ألعاب وواقع ممتد · الرياض</span></p>
+      <p><span class="en">CYBERSECURITY SPECIALIST (CEH) · PENETRATION TESTING<br>GAME &amp; XR DEVELOPER · RIYADH, KSA</span><span class="ar" lang="ar">أخصائية أمن سيبراني (CEH) · اختبار الاختراق<br>مطوّرة ألعاب وواقع ممتد · الرياض</span></p>
     </div>
+  </section>
+
+  <section class="panel bio">
+    <p><span class="en">I test systems the way attackers do, and I build games and VR worlds with a Saudi identity. My goal: <b>protect my own game myself</b>, by combining cybersecurity with my game development skills.</span><span class="ar" lang="ar">أختبر الأنظمة بعقلية المهاجم، وأبني ألعاب وعوالم VR بهوية سعودية. وهدفي <b>أحمي لعبتي بنفسي</b>، وأجمع بين الأمن السيبراني ومهاراتي في تطوير الألعاب.</span></p>
+    <a class="btn about" href="../about/"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span><span><span class="en">More about me</span><span class="ar" lang="ar">اعرف عني أكثر</span><small><span class="en">Story, field and ambition</span><span class="ar" lang="ar">قصتي ومجالي وطموحي</span></small></span></a>
   </section>
 
   <nav class="cta" aria-label="Contact">
@@ -330,7 +342,7 @@ html[lang=ar] .i-go{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;letter
 
   <h2><span class="en">EPISODES</span><span class="ar" lang="ar">الحلقات</span> <span>エピソード</span></h2>
   <div class="eps">
-    <article class="ep panel hl"><div class="k"><span class="en">EP.01 · 2019 · 1ST PLACE NATIONWIDE</span><span class="ar" lang="ar">الحلقة ٠١ · ٢٠١٩ · المركز الأول على مستوى المملكة</span></div><h3><span class="en">MY LITTLE LABORATORY</span><span class="ar" lang="ar">مختبري الصغير</span></h3><p><span class="en">Educational app — won first place in a Ministry of Education programming challenge.</span><span class="ar" lang="ar">تطبيق تعليمي حصد المركز الأول في تحدي البرمجة بوزارة التعليم.</span></p></article>
+    <article class="ep panel hl"><div class="k"><span class="en">EP.01 · 2019 · 1ST PLACE NATIONWIDE</span><span class="ar" lang="ar">الحلقة ٠١ · ٢٠١٩ · المركز الأول على مستوى المملكة</span></div><h3><span class="en">MY LITTLE LABORATORY</span><span class="ar" lang="ar">مختبري الصغير</span></h3><p><span class="en">Educational app that won 1st place nationwide in the Smart Applications Olympics by the Ministry of Education.</span><span class="ar" lang="ar">تطبيق تعليمي حصد المركز الأول على مستوى المملكة في أولمبياد التطبيقات الذكية من وزارة التعليم.</span></p></article>
     <article class="ep panel"><div class="k"><span class="en">EP.02 · AI · VISION</span><span class="ar" lang="ar">الحلقة ٠٢ · ذكاء اصطناعي</span></div><h3><span class="en">SIGNSA</span><span class="ar" lang="ar">SignSA</span></h3><p><span class="en">Real-time Arabic and English sign-language recognition.</span><span class="ar" lang="ar">التعرّف الفوري على لغة الإشارة بالعربية والإنجليزية.</span></p></article>
     <article class="ep panel"><div class="k"><span class="en">EP.03 · DRONES · CV</span><span class="ar" lang="ar">الحلقة ٠٣ · درونز · رؤية حاسوبية</span></div><h3><span class="en">DRONE NAJM</span><span class="ar" lang="ar">درون نجم</span></h3><p><span class="en">Computer-vision traffic accident detection from a drone.</span><span class="ar" lang="ar">رصد الحوادث المرورية بالرؤية الحاسوبية من طائرة درون.</span></p></article>
     <article class="ep panel"><div class="k"><span class="en">EP.04 · UNITY · XR</span><span class="ar" lang="ar">الحلقة ٠٤ · Unity · واقع ممتد</span></div><h3><span class="en">VR SIMULATORS &amp; GAMES</span><span class="ar" lang="ar">محاكيات VR وألعاب</span></h3><p><span class="en">Immersive VR/AR experiences and Unity games for Meta Quest.</span><span class="ar" lang="ar">تجارب واقع افتراضي ومعزّز وألعاب Unity لنظارات Meta Quest.</span></p></article>
