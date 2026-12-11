@@ -258,6 +258,12 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
         <p class="en">I build games and VR/AR worlds in Unity, and I give them a <b>Saudi identity</b>: our stories, places and culture. Drawing is where every idea starts for me, so my characters and worlds are hand-made.</p>
         <p class="ar" lang="ar">أبني ألعاب وعوالم واقع افتراضي ومعزز في Unity، وأعطيها <b>هوية سعودية</b>: قصصنا وأماكننا وثقافتنا. والرسم هو المكان اللي تبدأ منه كل فكرة عندي، عشان كذا شخصياتي وعوالمي من رسمي.</p>
       </article>
+      <article class="panel card" style="grid-column:1/-1;background:var(--red);color:var(--white)">
+        <span class="k" style="background:var(--ink)"><span class="en">MY GOAL</span><span class="ar" lang="ar">هدفي</span></span>
+        <h3><span class="en">Where the two meet</span><span class="ar" lang="ar">أجمع بين الاثنين</span></h3>
+        <p class="en" style="color:#ffe9e4">Cybersecurity and games aren't two separate paths for me. My goal is to bring them together: <b style="color:var(--white)">cybersecurity training you can play</b>, like the CTF challenge I designed, games and VR simulations that teach people to spot attacks, and <b style="color:var(--white)">games built secure</b> from the start.</p>
+        <p class="ar" lang="ar" style="color:#ffe9e4">الأمن السيبراني والألعاب مو طريقين منفصلين عندي. هدفي أجمع بينهم: <b style="color:var(--white)">تدريب أمن سيبراني تلعبه</b>، مثل تحدي CTF اللي صممته، وألعاب ومحاكاة VR تعلّم الناس يكتشفون الهجمات، و<b style="color:var(--white)">ألعاب آمنة</b> من أول يوم تنبني فيه.</p>
+      </article>
     </div>
   </section>
 
@@ -267,6 +273,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     <div class="panel">
       <ol class="goals">
         <li><div><h3><span class="en">Grow into a professional penetration tester</span><span class="ar" lang="ar">أكون مختبرة اختراق محترفة</span></h3><p><span class="en">Keep sharpening my offensive security skills and help organizations find and close their gaps.</span><span class="ar" lang="ar">أطوّر مهاراتي في الأمن الهجومي باستمرار، وأساعد الجهات تكتشف ثغراتها وتسكّرها.</span></p></div></li>
+        <li><div><h3><span class="en">Bring cybersecurity and games together</span><span class="ar" lang="ar">أجمع بين الأمن السيبراني والألعاب</span></h3><p><span class="en">Build games and XR experiences that make security skills fun to learn, and keep games safe for the people who play them.</span><span class="ar" lang="ar">أبني ألعاب وتجارب XR تخلي تعلّم الأمن السيبراني ممتع، وأحمي الألعاب واللي يلعبونها.</span></p></div></li>
         <li><div><h3><span class="en">Take a Saudi game to the world</span><span class="ar" lang="ar">أوصّل لعبة سعودية للعالم</span></h3><p><span class="en">Make games with a real Saudi identity that players everywhere want to play.</span><span class="ar" lang="ar">أصنع ألعاب بهوية سعودية حقيقية يبي يلعبها الناس في كل مكان.</span></p></div></li>
         <li><div><h3><span class="en">Make my studio GABŌ known worldwide</span><span class="ar" lang="ar">أخلي استوديو قابو معروف عالمياً</span></h3><p><span class="en">GABŌ (画房) means "atelier". I want it to grow the Saudi games market and stand among studios worldwide.</span><span class="ar" lang="ar">قابو (画房) معناها "مرسم". أبيه يكبّر سوق الألعاب السعودي ويكون له مكان بين الاستوديوهات في العالم.</span></p></div></li>
       </ol>
@@ -280,6 +287,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
       <div class="fact"><small><span class="en">Based in</span><span class="ar" lang="ar">المدينة</span></small><strong><span class="en">Riyadh, Saudi Arabia</span><span class="ar" lang="ar">الرياض، السعودية</span></strong></div>
       <div class="fact"><small><span class="en">Field</span><span class="ar" lang="ar">المجال</span></small><strong><span class="en">Cybersecurity · Penetration testing</span><span class="ar" lang="ar">الأمن السيبراني · اختبار الاختراق</span></strong></div>
       <div class="fact"><small><span class="en">Also</span><span class="ar" lang="ar">وكمان</span></small><strong><span class="en">Game & XR development · Art</span><span class="ar" lang="ar">تطوير الألعاب وXR · الرسم</span></strong></div>
+      <div class="fact" style="background:var(--red);color:var(--white)"><small style="color:var(--white)"><span class="en">Goal</span><span class="ar" lang="ar">الهدف</span></small><strong><span class="en">Cybersecurity × Games</span><span class="ar" lang="ar">الأمن السيبراني × الألعاب</span></strong></div>
       <div class="fact"><small><span class="en">Certified</span><span class="ar" lang="ar">الشهادات</span></small><strong>CEH · <span class="en">Cybersecurity Diploma</span><span class="ar" lang="ar">دبلوم الأمن السيبراني</span></strong></div>
       <div class="fact"><small><span class="en">Languages</span><span class="ar" lang="ar">اللغات</span></small><strong><span class="en">Arabic · English</span><span class="ar" lang="ar">العربية · الإنجليزية</span></strong></div>
     </div>
@@ -307,12 +315,13 @@ footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
   var btn = document.getElementById('lang');
   var SC = [
     {en:"Hi! I'm <b>Rana AlRashidi</b>, from Riyadh. Let me tell you about me in one minute.", ar:"أهلاً! أنا <b>رنا الرشيدي</b>، من الرياض. خلني أعرّفك عليّ في دقيقة.", r:"HI!", ken:"Episode 00", kar:"الحلقة 00", ten:"Meet Rana", tar:"تعرّف على رنا"},
-    {en:"My main field is <b>cybersecurity</b>, and what I love most is <b>penetration testing</b>.", ar:"مجالي الأساسي <b>الأمن السيبراني</b>، وأكثر شي أحبه فيه <b>اختبار الاختراق</b>.", r:"SEC", ken:"Main field", kar:"تخصصي", ten:"Penetration testing", tar:"اختبار الاختراق"},
+    {en:"My main field is <b>cybersecurity</b>, and what I love most is <b>penetration testing</b>. And I'm a <b>game developer</b> too.", ar:"مجالي الأساسي <b>الأمن السيبراني</b>، وأكثر شي أحبه فيه <b>اختبار الاختراق</b>. وكمان أنا <b>مطوّرة ألعاب</b>.", r:"SEC", ken:"Main field", kar:"تخصصي", ten:"Penetration testing", tar:"اختبار الاختراق"},
     {en:"I graduated with a <b>Cybersecurity Diploma</b> and earned my <b>CEH</b> certification.", ar:"تخرجت من <b>دبلوم الأمن السيبراني</b>، وحصلت على شهادة <b>CEH</b>.", r:"CEH", ken:"EC-Council · 2026", kar:"EC-Council · 2026", ten:"Certified Ethical Hacker", tar:"هاكر أخلاقي معتمد"},
     {en:"I did my cybersecurity co-op training at the <b>Ministry of Commerce</b>.", ar:"وتدربت تدريب تعاوني في الأمن السيبراني في <b>وزارة التجارة</b>.", r:"MC", ken:"2026 · 3 months", kar:"2026 · ثلاثة أشهر", ten:"Ministry of Commerce", tar:"وزارة التجارة"},
     {en:"Back in 2019, I took <b>1st place nationwide</b> in the Ministry of Education programming challenge.", ar:"وفي 2019، أخذت <b>المركز الأول على مستوى المملكة</b> في تحدي البرمجة من وزارة التعليم.", r:"#1", ken:"2019", kar:"2019", ten:"1st place nationwide", tar:"المركز الأول على المملكة"},
     {en:"I finished <b>three Tuwaiq Academy bootcamps</b>, and was named a <b>distinguished student</b> in my first week of the XR one.", ar:"خلّصت <b>ثلاثة معسكرات في أكاديمية طويق</b>، وصرت من <b>الطلاب المتميزين</b> من أول أسبوع في معسكر XR.", r:"×3", ken:"Tuwaiq Academy", kar:"أكاديمية طويق", ten:"Foundational · Drones · XR", tar:"التأسيسي · الدرون · XR"},
     {en:"I also build <b>games and VR worlds</b> with a Saudi identity, and I draw them myself.", ar:"وكمان أبني <b>ألعاب وعوالم VR</b> بهوية سعودية، وأرسمها بنفسي.", r:"XR", ken:"Games & art", kar:"الألعاب والرسم", ten:"Unity · VR · AR · Manga art", tar:"Unity · VR · AR · رسم مانجا"},
+    {en:"And my goal is to bring both worlds together: <b>security you can play</b>, and <b>games built secure</b>.", ar:"وهدفي أجمع بين العالمين: <b>أمن سيبراني تلعبه</b>، و<b>ألعاب آمنة</b> من البداية.", r:"SEC+", ken:"My goal", kar:"هدفي", ten:"Cybersecurity × Games", tar:"الأمن السيبراني × الألعاب"},
     {en:"My dream? Take a Saudi game to the world with my own studio, <b>GABŌ</b>.", ar:"حلمي؟ أوصّل لعبة سعودية للعالم مع استوديوي <b>قابو</b>.", r:"画房", ken:"My studio", kar:"استوديوي", ten:"GABŌ · 画房", tar:"قابو · 画房"}
   ];
   var say = document.getElementById('say'), ch = document.getElementById('char'), st = document.getElementById('stamp'),
